@@ -1,0 +1,19 @@
+uuid: 5efb5646-2cde-4b6d-9aed-7d282d7c1dee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.promotion
+id: paragraph.promotion.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: promotion
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,32 @@
+uuid: fbe97a24-b93f-486f-ab4a-6bbabfb76c09
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_panels
+    - node.type.home
+  module:
+    - entity_reference_revisions
+id: node.home.field_panels
+field_name: field_panels
+entity_type: node
+bundle: home
+label: Panels
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 1
+    target_bundles: null
+    target_bundles_drag_drop:
+      promotion:
+        weight: 3
+        enabled: false
+      content:
+        weight: 4
+        enabled: false
+field_type: entity_reference_revisions

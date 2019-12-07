@@ -1,0 +1,30 @@
+uuid: c4b85c19-564c-4a1b-aa58-b8b1d8c61e4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.signature_events.body
+    - node.type.signature_events
+  module:
+    - text
+    - user
+id: node.signature_events.teaser
+targetEntityType: node
+bundle: signature_events
+mode: teaser
+content:
+  body:
+    label: hidden
+    type: text_summary_or_trimmed
+    weight: 101
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    region: content
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden: {  }

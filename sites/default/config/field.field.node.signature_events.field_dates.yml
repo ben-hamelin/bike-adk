@@ -1,0 +1,21 @@
+uuid: 5bd27da8-3657-4581-9d31-89e09d938a0c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_dates
+    - node.type.signature_events
+  module:
+    - datetime
+id: node.signature_events.field_dates
+field_name: field_dates
+entity_type: node
+bundle: signature_events
+label: Dates
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,29 @@
+uuid: eba973b3-e767-4ff6-b068-5a0fdab112d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.50_50_promotion.field_promotions
+    - paragraphs.paragraphs_type.50_50_promotion
+  module:
+    - paragraphs
+id: paragraph.50_50_promotion.default
+targetEntityType: paragraph
+bundle: 50_50_promotion
+mode: default
+content:
+  field_promotions:
+    type: entity_reference_paragraphs
+    weight: 0
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true

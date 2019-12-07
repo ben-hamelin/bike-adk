@@ -1,0 +1,54 @@
+uuid: 7060791d-7b8d-4c1d-b201-9c06806baed6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.promotion.field_image
+    - field.field.paragraph.promotion.field_link
+    - field.field.paragraph.promotion.field_sub_title
+    - field.field.paragraph.promotion.field_title
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.promotion
+  module:
+    - image
+    - link
+id: paragraph.promotion.default
+targetEntityType: paragraph
+bundle: promotion
+mode: default
+content:
+  field_image:
+    weight: 3
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+    type: image_image
+    region: content
+  field_link:
+    weight: 2
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+    type: link_default
+    region: content
+  field_sub_title:
+    weight: 1
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
+    region: content
+  field_title:
+    weight: 0
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
+    region: content
+hidden:
+  created: true
+  status: true

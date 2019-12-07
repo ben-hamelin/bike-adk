@@ -1,0 +1,9 @@
+uuid: c104754c-150c-4259-bc44-57ef35c2e702
+langcode: en
+status: true
+dependencies: {  }
+id: promotion
+label: Promotion
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

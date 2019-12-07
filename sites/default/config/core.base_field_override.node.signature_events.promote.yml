@@ -1,0 +1,22 @@
+uuid: 584f77df-20a9-455d-b92d-ee0a12c5368d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.signature_events
+id: node.signature_events.promote
+field_name: promote
+entity_type: node
+bundle: signature_events
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

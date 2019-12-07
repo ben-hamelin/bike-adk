@@ -1,0 +1,37 @@
+uuid: 10915208-212e-4b12-b19f-a3f0d372bef5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_promotions
+    - paragraphs.paragraphs_type.50_50_promotion
+    - paragraphs.paragraphs_type.promotion
+  module:
+    - entity_reference_revisions
+id: paragraph.50_50_promotion.field_promotions
+field_name: field_promotions
+entity_type: paragraph
+bundle: 50_50_promotion
+label: Promotions
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 0
+    target_bundles:
+      promotion: promotion
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 4
+        enabled: false
+      content:
+        weight: 5
+        enabled: false
+      promotion:
+        enabled: true
+        weight: 6
+field_type: entity_reference_revisions

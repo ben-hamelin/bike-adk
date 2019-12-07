@@ -1,0 +1,22 @@
+uuid: 63bf4c61-1570-4cee-9820-7a7f8981a98b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.signature_events
+  module:
+    - text
+id: node.signature_events.body
+field_name: body
+entity_type: node
+bundle: signature_events
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+field_type: text_with_summary
