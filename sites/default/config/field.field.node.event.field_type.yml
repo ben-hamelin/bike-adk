@@ -1,0 +1,21 @@
+uuid: e5250078-f66a-4326-90d1-9a6ea717c1b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_type
+    - node.type.event
+  module:
+    - options
+id: node.event.field_type
+field_name: field_type
+entity_type: node
+bundle: event
+label: Type
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,30 @@
+uuid: 55c5e1bf-52ba-4740-9bf0-d38c4521bb5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.sponsors.field_logo
+    - node.type.sponsors
+  module:
+    - image
+    - user
+id: node.sponsors.default
+targetEntityType: node
+bundle: sponsors
+mode: default
+content:
+  field_logo:
+    weight: 101
+    label: above
+    settings:
+      image_style: ''
+      image_link: ''
+    third_party_settings: {  }
+    type: image
+    region: content
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden: {  }

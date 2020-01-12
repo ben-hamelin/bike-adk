@@ -1,0 +1,38 @@
+uuid: 2a60ba55-7144-47d0-a39f-b87dde5bbefc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_panels
+    - node.type.signature_events
+  module:
+    - entity_reference_revisions
+id: node.signature_events.field_panels
+field_name: field_panels
+entity_type: node
+bundle: signature_events
+label: Panels
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 1
+    target_bundles: null
+    target_bundles_drag_drop:
+      ride_with_gps_embed:
+        weight: 5
+        enabled: false
+      50_50_promotion:
+        weight: 6
+        enabled: false
+      content:
+        weight: 7
+        enabled: false
+      promotion:
+        weight: 8
+        enabled: false
+field_type: entity_reference_revisions

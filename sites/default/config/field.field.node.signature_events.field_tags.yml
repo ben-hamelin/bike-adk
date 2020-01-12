@@ -1,0 +1,29 @@
+uuid: d25fe524-c712-4d51-ad30-6765fc6675e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tags
+    - node.type.signature_events
+    - taxonomy.vocabulary.tags
+id: node.signature_events.field_tags
+field_name: field_tags
+entity_type: node
+bundle: signature_events
+label: Tags
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tags: tags
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

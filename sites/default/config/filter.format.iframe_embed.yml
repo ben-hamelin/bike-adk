@@ -1,0 +1,17 @@
+uuid: 765e9940-72e4-4045-8e8c-20e74ca9b513
+langcode: en
+status: true
+dependencies: {  }
+name: 'Iframe Embed'
+format: iframe_embed
+weight: 0
+filters:
+  filter_html:
+    id: filter_html
+    provider: filter
+    status: true
+    weight: -10
+    settings:
+      allowed_html: '<iframe src style scrolling width height>'
+      filter_html_help: false
+      filter_html_nofollow: false
