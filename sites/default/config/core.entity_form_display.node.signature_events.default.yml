@@ -4,9 +4,13 @@ status: true
 dependencies:
   config:
     - field.field.node.signature_events.body
-    - field.field.node.signature_events.field_dates
+    - field.field.node.signature_events.field_amenities
+    - field.field.node.signature_events.field_date
+    - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
+    - field.field.node.signature_events.field_gallery
     - field.field.node.signature_events.field_panels
+    - field.field.node.signature_events.field_sponsors
     - field.field.node.signature_events.field_tags
     - image.style.thumbnail
     - node.type.signature_events
@@ -23,7 +27,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 5
+    weight: 8
     settings:
       rows: 9
       summary_rows: 3
@@ -37,41 +41,63 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
-  field_dates:
-    weight: 6
+  field_amenities:
+    weight: 9
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+    type: text_textarea
+    region: content
+  field_date:
+    weight: 7
     settings: {  }
     third_party_settings: {  }
     type: datetime_default
     region: content
+  field_faqs:
+    type: entity_reference_paragraphs
+    weight: 26
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+    region: content
   field_featured_image:
-    weight: 7
+    weight: 5
     settings:
       progress_indicator: throbber
       preview_image_style: thumbnail
     third_party_settings: {  }
     type: image_image
     region: content
-  field_panels:
-    weight: 8
+  field_gallery:
+    weight: 10
     settings:
-      title: Paragraph
-      title_plural: Paragraphs
-      edit_mode: closed
-      add_mode: dropdown
-      form_display_mode: default
-      default_paragraph_type: _none
+      progress_indicator: throbber
+      preview_image_style: thumbnail
     third_party_settings: {  }
-    type: entity_reference_paragraphs
+    type: image_image
     region: content
-  field_tags:
-    weight: 26
+  field_sponsors:
+    weight: 27
     settings:
       match_operator: CONTAINS
+      match_limit: 10
       size: 60
       placeholder: ''
-      match_limit: 10
     third_party_settings: {  }
     type: entity_reference_autocomplete
+    region: content
+  field_tags:
+    weight: 6
+    settings: {  }
+    third_party_settings: {  }
+    type: options_buttons
     region: content
   path:
     type: path
@@ -105,5 +131,6 @@ content:
     region: content
     third_party_settings: {  }
 hidden:
+  field_panels: true
   promote: true
   sticky: true

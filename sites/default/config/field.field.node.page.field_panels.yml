@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_panels
     - node.type.page
+    - paragraphs.paragraphs_type.faqs
   module:
     - entity_reference_revisions
 id: node.page.field_panels
@@ -21,7 +22,8 @@ settings:
   handler: 'default:paragraph'
   handler_settings:
     negate: 1
-    target_bundles: null
+    target_bundles:
+      faqs: faqs
     target_bundles_drag_drop:
       50_50_promotion:
         weight: 4
@@ -31,5 +33,14 @@ settings:
         enabled: false
       promotion:
         weight: 6
+        enabled: false
+      faq:
+        weight: 9
+        enabled: false
+      faqs:
+        enabled: true
+        weight: 10
+      ride_with_gps_embed:
+        weight: 12
         enabled: false
 field_type: entity_reference_revisions

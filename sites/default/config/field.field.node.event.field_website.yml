@@ -1,0 +1,19 @@
+uuid: 0d0e699c-0c0d-4b4d-8a73-ccdda07c6c70
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_website
+    - node.type.event
+id: node.event.field_website
+field_name: field_website
+entity_type: node
+bundle: event
+label: Website
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,17 +1,17 @@
-uuid: 22d26fc6-f47c-4460-854c-5bc59c85ebcf
+uuid: 37c44a65-cded-42ee-8b69-1f7edd1d3390
 langcode: en
 status: true
 dependencies:
   config:
-    - field.storage.node.field_dates
+    - field.storage.node.field_date
     - node.type.event
   module:
     - datetime
-id: node.event.field_dates
-field_name: field_dates
+id: node.event.field_date
+field_name: field_date
 entity_type: node
 bundle: event
-label: Dates
+label: Date
 description: ''
 required: true
 translatable: true

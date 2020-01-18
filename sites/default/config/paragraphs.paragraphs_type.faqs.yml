@@ -1,0 +1,9 @@
+uuid: 84ab5e60-7af3-4b34-a3d0-d78491bec528
+langcode: en
+status: true
+dependencies: {  }
+id: faqs
+label: FAQs
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

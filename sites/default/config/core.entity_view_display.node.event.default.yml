@@ -4,14 +4,16 @@ status: true
 dependencies:
   config:
     - field.field.node.event.body
-    - field.field.node.event.field_dates
-    - field.field.node.event.field_panels
+    - field.field.node.event.field_date
+    - field.field.node.event.field_featured_image
+    - field.field.node.event.field_promoted
     - field.field.node.event.field_tags
     - field.field.node.event.field_type
+    - field.field.node.event.field_website
     - node.type.event
   module:
     - datetime
-    - entity_reference_revisions
+    - image
     - options
     - text
     - user
@@ -27,8 +29,8 @@ content:
     settings: {  }
     third_party_settings: {  }
     region: content
-  field_dates:
-    weight: 104
+  field_date:
+    weight: 106
     label: above
     settings:
       format_type: medium
@@ -36,14 +38,24 @@ content:
     third_party_settings: {  }
     type: datetime_default
     region: content
-  field_panels:
-    weight: 103
+  field_featured_image:
+    weight: 108
     label: above
     settings:
-      view_mode: default
-      link: ''
+      image_style: ''
+      image_link: ''
     third_party_settings: {  }
-    type: entity_reference_revisions_entity_view
+    type: image
+    region: content
+  field_promoted:
+    weight: 109
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    type: boolean
     region: content
   field_tags:
     weight: 102
@@ -59,6 +71,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     type: list_default
+    region: content
+  field_website:
+    weight: 107
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
     region: content
   links:
     weight: 100

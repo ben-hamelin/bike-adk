@@ -1,0 +1,29 @@
+uuid: 926a258b-1924-4fb1-93d8-4ea226173d4e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.faqs.field_items
+    - paragraphs.paragraphs_type.faqs
+  module:
+    - paragraphs
+id: paragraph.faqs.default
+targetEntityType: paragraph
+bundle: faqs
+mode: default
+content:
+  field_items:
+    type: entity_reference_paragraphs
+    weight: 0
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true
