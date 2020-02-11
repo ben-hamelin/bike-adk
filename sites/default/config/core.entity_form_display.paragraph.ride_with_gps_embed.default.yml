@@ -4,6 +4,7 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.ride_with_gps_embed.field_embed
+    - field.field.paragraph.ride_with_gps_embed.field_title
     - paragraphs.paragraphs_type.ride_with_gps_embed
   module:
     - text
@@ -19,6 +20,14 @@ content:
       placeholder: ''
     third_party_settings: {  }
     type: text_textarea
+    region: content
+  field_title:
+    weight: 0
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
     region: content
 hidden:
   created: true
