@@ -30,34 +30,18 @@
   {% import _self as menus %}
   {% if items %}
     {% if menu_level == 0 %}
-      <ul class="first-tier">
+      <ul class="adwMenu">
     {% else %}
-      <ul class="second-tier">
+      <ul>
     {% endif %}
     {% for item in items %}
 
-      <li{{ item.attributes }}>
-        {% if menu_level == 0 %}
-          {% if item.below %}
-            <a href="javascript:void(0);" class="main-menu-dropdown-toggle"><span class="menu-label">{{ item.title }}</span></a>
-           <div class="main-menu-dropdown">
-             <div class="main-menu-dropdown-links-promo-container">
-              <div class="main-menu-dropdown-links">
-                {{ menus.menu_links(item.below, attributes, menu_level + 1,directory) }}
-          {% else %}
-            {{ link(item.title, item.url) }}
-          {% endif %}
-          {% else %}
-            {{ link(item.title, item.url) }}
+      <li {% if menu_level == 0 %} class="tierMenu" {% endif %}>
+        {{ link(item.title, item.url) }}
+        {% if item.below %}
+          <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+          {{ menus.menu_links(item.below, attributes, menu_level + 1,directory) }}
         {% endif %}
-        {% if menu_level == 0 %}
-          {% if item.below %}
-            </div> <!-- end .main-menu-dropdown-links -->
-
-             </div>
-           </div>
-            {% endif %}
-          {% endif %}
       </li>
     {% endfor %}
     </ul>
