@@ -5,7 +5,9 @@ core: 8.x
 
 libraries:
   - bikeadk/custom-css
+  - bikeadk/header-js
   - bikeadk/custom-js
+  - bikeadk/googlefonts
 
 # Define regions
 regions:
@@ -13,5 +15,5 @@ regions:
   content: 'Main content'
   footer: 'Footer'
 
-#libraries-override:
-#  core/modernizr: false
+libraries-override:
+  core/modernizr: false
