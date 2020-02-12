@@ -5,7 +5,7 @@
   jQuery(document).ready(function(){
     "use strict";
 
-    $('.panel__new-product-row__wrapper').slick({
+    jQuery('.panel__new-product-row__wrapper').slick({
       dots: true,
       speed: 300,
       slidesToShow: 1,

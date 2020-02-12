@@ -5,7 +5,7 @@
   jQuery(document).ready(function(){
     "use strict";
 
-    $('.promo-slider--controller').slick({
+    jQuery('.promo-slider--controller').slick({
       dots: true,
       speed: 300,
       slidesToShow: 1,

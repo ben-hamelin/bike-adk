@@ -5,12 +5,12 @@
   /*--SLICK SLIDER-------------------------------------------------*/
   /*---------------------------------------------------------------*/
 
-  $(document).ready(function(){
-		
-		
-		
+  jQuery(document).ready(function(){
+
+
+
 		// --- media-slider :: Mobile
-    $('.paragraph-media-gallery--mobile-controller').slick({
+    jQuery('.paragraph-media-gallery--mobile-controller').slick({
       lazyLoad: 'ondemand',
       dots: false,
       infinite: false,
@@ -32,11 +32,11 @@
         }
       ]
     });
-		
-    
+
+
 
     // --- media-slider :: Desktop
-    $('.paragraph-media-gallery--controller').slick({
+    jQuery('.paragraph-media-gallery--controller').slick({
       dots: false,
       infinite: false,
       speed: 300,
@@ -61,6 +61,6 @@
     });
 
   });
-  
+
 
 })(jQuery);

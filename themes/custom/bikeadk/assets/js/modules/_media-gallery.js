@@ -12,7 +12,7 @@
     "use strict";
 
     // --- grouped promos :: Full Width
-    $('.media-gallery--controller').slick({
+    jQuery('.media-gallery--controller').slick({
       dots: false,
       speed: 300,
       slidesToShow: 1,
