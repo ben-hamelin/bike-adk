@@ -1,0 +1,17 @@
+name: Bike Adirondacks
+description: A custom Drupal 8 theme developed by bh and gs.
+type: theme
+core: 8.x
+
+libraries:
+  - bikeadk/custom-css
+  - bikeadk/custom-js
+
+# Define regions
+regions:
+  header: 'Header'
+  content: 'Main content'
+  footer: 'Footer'
+
+#libraries-override:
+#  core/modernizr: false
