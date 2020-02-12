@@ -12,11 +12,44 @@
  * @see template_preprocess_region()
  */
 #}
-{% set attributes = attributes.addClass('clearfix') %}
 
 
+<!--Footer-->
+<footer class="footer">
+  <div class="globalWidth">
+    <div class="footer__columns">
 
- <!-- Footer -->
-  <footer role="contentinfo" class="site-footer clearfix">
-	{{ content }}
-  </footer> <!-- /footer.site-footer.clearfix -->
+      <!--logo/addy-->
+      <div class="footer__ind-column footer__addy">
+
+        <a href="/" title="" class="footer__addy__logo">
+          {% include directory ~ '/includes/logo-svg.twig' %}
+        </a>
+
+        <div class="footer__addy__address">1234 Street, Town, NY 12345</div>
+        <div class="footer__addy__phone"><a href="tel:518-555-5555" title="">518 555 5555</a></div>
+        <div class="footer__addy__email"><a href="mailto:name@example.com" title="">name@example.com</a></div>
+      </div>
+      <!--end logo/addy-->
+
+      <!--form item-->
+      <div class="footer__ind-column footer__signup">
+        <h3>Sign up for the latest updates</h3>
+        <form>
+          <span style="display:block; width:100%; padding:20px; background:rgba(0,0,0,.3);">placeholder for dev....</span>
+        </form>
+      </div>
+      <!--end form item-->
+
+      <!--social-->
+      <div class="footer__ind-column footer__social">
+        <a href="/" title=""><i class="fab fa-facebook-f"></i></a>
+        <a href="/" title=""><i class="fab fa-instagram"></i></a>
+        <a href="/" title=""><i class="fab fa-twitter"></i></a>
+      </div>
+      <!--end social-->
+
+    </div>
+  </div>
+</footer>
+<!--END Footer-->

@@ -1,0 +1,22 @@
+uuid: 47d26479-568a-4e05-a6cf-e232cb74667e
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - bikeadk
+_core:
+  default_config_hash: 8I8iACSa0sKO3k3jlvUG1ge52rfcKX7USJAQYnzuBgg
+id: bikeadk_help
+theme: bikeadk
+region: content
+weight: -1
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  provider: help
+  label_display: '0'
+visibility: {  }

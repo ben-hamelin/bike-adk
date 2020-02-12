@@ -1,0 +1,127 @@
+{#
+/**
+ * @file
+ * Bartik's theme implementation to display a header region.
+ *
+ * Available variables:
+ * - content: The content for this region, typically blocks.
+ * - attributes: HTML attributes for the region div.
+ * - region: The name of the region variable as defined in the theme's
+ *   .info.yml file.
+ *
+ * @see template_preprocess_region()
+ */
+#}
+
+<!--Navigation/Top Bar-->
+<header class="cf">
+  <div class="navigation">
+
+    <div class="navigation__lower__bar">
+      <div class="globalWidth header-spacer">
+
+        <div class="headerLogo">
+          <a href="/" title="" class="header__addy__logo">
+            {% include directory ~ '/includes/logo-svg.twig' %}
+          </a>
+        </div>
+
+        <div class="mobileBtnWrapper">
+          <div class="mobileBtnWrapper__icon">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+
+        <nav id="mainMenu" role="navigation" class="menuContainer">
+          <ul class="adwMenu">
+
+            <li class="tierMenu">
+              <a href="#" tabindex="0" title="">Item</a>
+              <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+              <ul>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link A</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link B</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link C</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link D</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link E</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link F</a></li>
+              </ul>
+            </li>
+
+            <li class="tierMenu">
+              <a href="#" tabindex="0">Item</a>
+              <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+              <ul class="subMenu">
+                <li>
+                  <a href="#" title="" tabindex="0">Extra Long Tier 2 Link A</a>
+                  <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+                  <ul class="subMenu">
+                    <li>
+                      <a href="#" title="" tabindex="0">Tier 2 Link A</a>
+                      <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+                      <ul class="subMenu">
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link A</a></li>
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link B</a></li>
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link C</a></li>
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link D</a></li>
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link E</a></li>
+                        <li><a href="#" title="" tabindex="0">Tier 2 Link F</a></li>
+                      </ul>
+                    </li>
+                    <li><a href="#" title="" tabindex="0">Tier 2 Link B</a></li>
+                    <li><a href="#" title="" tabindex="0">Tier 2 Link C</a></li>
+                    <li><a href="#" title="" tabindex="0">Tier 2 Link D</a></li>
+                    <li><a href="#" title="" tabindex="0">Tier 2 Link E</a></li>
+                    <li><a href="#" title="" tabindex="0">Tier 2 Link F</a></li>
+                  </ul>
+                </li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link B</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link C</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link D</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link E</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link F</a></li>
+              </ul>
+            </li>
+
+            <li class="tierMenu empty">
+              <a href="#" tabindex="0">Item</a>
+            </li>
+
+            <li class="tierMenu">
+              <a href="#" title="" tabindex="0">Item</a>
+              <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
+              <ul>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link A</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link B</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link C</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link D</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link E</a></li>
+                <li><a href="#" title="" tabindex="0">Tier 2 Link F</a></li>
+              </ul>
+            </li>
+
+          </ul>
+        </nav>
+        {{ content }}
+
+
+        <!--Search-->
+        <div class="nav-search">
+          <a href="JavaScript:Void(0);" title="Site Search"  class="searchPanel_open">
+            <i class="fal fa-search"></i>
+          </a>
+        </div>
+        <!--END Search-->
+
+      </div>
+    </div>
+
+  </div>
+</header>
+<!--END Navigation/Top Bar-->
+

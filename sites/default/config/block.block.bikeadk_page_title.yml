@@ -1,0 +1,20 @@
+uuid: e95b8681-8066-45c7-9dc9-62940f810f8a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bikeadk
+_core:
+  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
+id: bikeadk_page_title
+theme: bikeadk
+region: content
+weight: -3
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  provider: core
+  label_display: '0'
+visibility: {  }

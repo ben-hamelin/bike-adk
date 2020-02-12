@@ -1,0 +1,22 @@
+uuid: ec4b1fd0-09f1-4640-9d8d-3ed4c88b8ca5
+langcode: en
+status: true
+dependencies:
+  theme:
+    - bikeadk
+_core:
+  default_config_hash: X9I1OB0W3WlWtrK-CNcg6hNWwa8wficanpH8pYnDZDE
+id: bikeadk_local_tasks
+theme: bikeadk
+region: content
+weight: -2
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  provider: core
+  label_display: '0'
+  primary: true
+  secondary: true
+visibility: {  }
