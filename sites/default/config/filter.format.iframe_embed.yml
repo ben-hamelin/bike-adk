@@ -12,6 +12,6 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<iframe src style scrolling width height>'
+      allowed_html: '<iframe src style scrolling width height><div id><script src type>'
       filter_html_help: false
       filter_html_nofollow: false
