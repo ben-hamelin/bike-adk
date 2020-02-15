@@ -214,8 +214,7 @@
               <div class="faq-panel light-panel">
 
                 <h2>Faqs</h2>
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus ullamcorper, massa id pharetra placerat, nibh orci venenatis lacus, in ultrices mauris urna sed ante. Etiam elementum rutrum dolor quis dignissim. Aenean consectetur lacinia pretium. Quisque nisl urna, faucibus vitae purus sodales, tempor vestibulum nisl.</p>
-
+                
                 {{ content.field_faqs }}
 
               </div>
@@ -238,7 +237,7 @@
             <div class="tab__content" id="tab__7" role="tabpanel">
               <h2>Gallery</h2>
               <div class="photos-grid">
-                {{ content.field_gallery }}
+                {{ remove_comments(content.field_gallery|render) }}
               </div>
             </div>
             <!--END Tab: Photo Grid-->

@@ -39,6 +39,6 @@
 
 {% for item in items %}
 <picture data-fancybox="gallery" data-caption="" href="">
-  {{ item.content }}
+  {{ remove_comments(item.content|render) }}
 </picture>
 {% endfor %}

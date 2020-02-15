@@ -4,6 +4,7 @@ module:
   allowed_formats: 0
   automated_cron: 0
   big_pipe: 0
+  bikeadk_misc: 0
   block: 0
   block_content: 0
   breakpoint: 0
