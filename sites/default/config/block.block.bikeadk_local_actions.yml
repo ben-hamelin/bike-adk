@@ -9,7 +9,7 @@ _core:
 id: bikeadk_local_actions
 theme: bikeadk
 region: content
-weight: 0
+weight: 1
 provider: null
 plugin: local_actions_block
 settings:

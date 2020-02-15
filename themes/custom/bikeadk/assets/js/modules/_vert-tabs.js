@@ -26,3 +26,10 @@ tabToggle.on('click', openTab);
 jQuery(document).ready(function() {
     tabToggle.first().trigger('click');
 });
+
+// BEN CUSTOM
+function openRegistration() {
+  if (document.getElementById('registration_action') != null) {
+    document.getElementById('registration_action').click();
+  }
+}

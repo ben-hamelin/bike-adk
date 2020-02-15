@@ -43,6 +43,11 @@ panels-js:
     assets/js/modules/_promos-slider.js: {}
     assets/js/modules/_new-products.js: {}
 
+vert-tabs-js:
+  version: 1.x
+  js:
+    assets/js/modules/_vert-tabs.js: {}
+
 # example of an external library include
 # to load it, the following would need to be in .info.yml under libraries:
 # - bikeadk/googlefonts

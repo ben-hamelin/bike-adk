@@ -1,0 +1,8 @@
+uuid: 5289312e-4ef6-41cd-9364-6baf59b1c147
+langcode: en
+status: true
+dependencies: {  }
+id: full
+label: Full
+locked: false
+pattern: 'F j, Y'

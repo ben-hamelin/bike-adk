@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.signature_events.field_routes
     - field.field.node.signature_events.field_sponsors
     - field.field.node.signature_events.field_tags
+    - image.style.gallery_thumb
     - node.type.signature_events
   module:
     - datetime
@@ -44,8 +45,8 @@ content:
     weight: 106
     label: hidden
     settings:
-      format_type: medium
       timezone_override: ''
+      format_type: full
     third_party_settings: {  }
     type: datetime_default
     region: content
@@ -62,7 +63,7 @@ content:
     weight: 103
     label: hidden
     settings:
-      image_style: ''
+      image_style: 1440x1000
       image_link: ''
     third_party_settings: {  }
     type: image
@@ -71,7 +72,7 @@ content:
     weight: 108
     label: hidden
     settings:
-      image_style: ''
+      image_style: gallery_thumb
       image_link: ''
     third_party_settings: {  }
     type: image

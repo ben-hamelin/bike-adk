@@ -9,7 +9,7 @@ _core:
 id: bikeadk_local_tasks
 theme: bikeadk
 region: content
-weight: -2
+weight: 2
 provider: null
 plugin: local_tasks_block
 settings:

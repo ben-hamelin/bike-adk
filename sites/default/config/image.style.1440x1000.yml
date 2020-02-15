@@ -1,0 +1,15 @@
+uuid: d2ba38ee-ae1f-4ab2-8a3c-bb72cb964382
+langcode: en
+status: true
+dependencies: {  }
+name: 1440x1000
+label: 1440x1000
+effects:
+  98e37d4a-f462-41ae-be4a-da66fc3b5cf0:
+    uuid: 98e37d4a-f462-41ae-be4a-da66fc3b5cf0
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 1440
+      height: 1000
+      anchor: center-center
