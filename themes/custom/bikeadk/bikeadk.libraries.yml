@@ -48,6 +48,11 @@ vert-tabs-js:
   js:
     assets/js/modules/_vert-tabs.js: {}
 
+event-search:
+  version: 1.x
+  js:
+    assets/js/modules/_new-events.js: {}
+
 # example of an external library include
 # to load it, the following would need to be in .info.yml under libraries:
 # - bikeadk/googlefonts

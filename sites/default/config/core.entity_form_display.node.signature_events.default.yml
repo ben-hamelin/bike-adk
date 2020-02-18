@@ -19,6 +19,7 @@ dependencies:
   module:
     - datetime
     - image
+    - image_widget_crop
     - paragraphs
     - path
     - text
@@ -72,10 +73,17 @@ content:
   field_featured_image:
     weight: 5
     settings:
-      progress_indicator: throbber
+      show_default_crop: true
+      warn_multiple_usages: true
       preview_image_style: thumbnail
+      crop_preview_image_style: crop_thumbnail
+      crop_list:
+        - 1440x1000
+      progress_indicator: throbber
+      crop_types_required: {  }
+      show_crop_area: false
     third_party_settings: {  }
-    type: image_image
+    type: image_widget_crop
     region: content
   field_gallery:
     weight: 11

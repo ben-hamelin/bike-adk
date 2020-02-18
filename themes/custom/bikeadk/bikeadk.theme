@@ -6,6 +6,7 @@ function bikeadk_preprocess_page(&$variables) {
   if ($variables['is_front']) {
     // front page special stuff
   }
+
 }
 
 /**
