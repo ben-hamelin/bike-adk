@@ -36,3 +36,15 @@ function bikeadk_preprocess_image(&$variables) {
   }
   */
 }
+
+/**
+ * Implements hook_theme_suggestions_fieldset_alter()
+ */
+function bikeadk_theme_suggestions_fieldset_alter(array &$suggestions, array $variables) {
+  if (strpos($variables['element']['#title'], 'Road') !== FALSE) {
+    $suggestions[] = 'fieldset__road_tags';
+  }
+  else if (strpos($variables['element']['#title'], 'Gravel') !== FALSE) {
+    $suggestions[] = 'fieldset__gravel_tags';
+  }
+}

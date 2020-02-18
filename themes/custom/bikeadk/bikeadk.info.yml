@@ -13,6 +13,7 @@ libraries:
 regions:
   header: 'Header'
   content: 'Main content'
+  search_form: 'Search Forms'
   footer: 'Footer'
 
 libraries-override:
