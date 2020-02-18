@@ -1,0 +1,778 @@
+// File Name: _adw-menu.scss
+// Description: 
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+
+/*
+
+01 - General Styles
+02 - Mobile Button
+03 - Base Nav Styles
+04 - Main Nav
+05 - Sidenat Nav
+
+*/
+
+
+/*****************************************
+
+01 - GENERAL      
+
+*****************************************/
+
+.accessibility-hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/*****************************************
+
+02 - MOBILE BTN TRIGGER      
+
+*****************************************/
+
+.mobileBtnWrapper {
+  position: absolute;
+  top: 28px;
+  right: 7%;
+  line-height: 0;
+}
+
+.mobileBtnWrapper__icon {
+  width: 35px;
+  height: 25px;
+  position: relative;
+  -webkit-transform: rotate(0deg);
+  transform: rotate(0deg);
+  -webkit-transition: .5s ease-in-out;
+  transition: .5s ease-in-out;
+  cursor: pointer;
+  span {
+    display: block;
+    position: absolute;
+    height: 3px;
+    width: 50%;
+    background: $white;
+    opacity: 1;
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+    -webkit-transition: .25s ease-in-out;
+    transition: .25s ease-in-out;
+  }
+  &.open span {
+    background: $white;
+  }
+  span {
+    &:nth-child(even) {
+      left: 50%;
+      border-radius: 0 9px 9px 0;
+    }
+    &:nth-child(odd) {
+      left: 0px;
+      border-radius: 9px 0 0 9px;
+    }
+    &:nth-child(1), &:nth-child(2) {
+      top: 0px;
+    }
+    &:nth-child(3), &:nth-child(4) {
+      top: 10px;
+    }
+    &:nth-child(5), &:nth-child(6) {
+      top: 20px;
+    }
+  }
+  &.open span {
+    &:nth-child(1), &:nth-child(6) {
+      -webkit-transform: rotate(45deg);
+      transform: rotate(45deg);
+    }
+    &:nth-child(2), &:nth-child(5) {
+      -webkit-transform: rotate(-45deg);
+      transform: rotate(-45deg);
+    }
+    &:nth-child(1) {
+      left: 5px;
+      top: 7px;
+    }
+    &:nth-child(2) {
+      left: calc(50% - 5px);
+      top: 7px;
+    }
+    &:nth-child(3) {
+      left: -50%;
+      opacity: 0;
+    }
+    &:nth-child(4) {
+      left: 100%;
+      opacity: 0;
+    }
+    &:nth-child(5) {
+      left: 5px;
+      top: 15px;
+    }
+    &:nth-child(6) {
+      left: calc(50% - 5px);
+      top: 15px;
+    }
+  }
+}
+
+/*****************************************
+
+03 - BASE STYLE      
+
+*****************************************/
+
+ul.adwMenu {
+  display: block;
+  font-size: 0;
+  text-align: left;
+  ul {
+    padding: 0;
+  }
+  li {
+    display: block;
+    position: relative;
+    .openChild {
+      display: block;
+      position: absolute;
+      right: 0;
+      top: 0;
+      width: 45px;
+      @include material-google;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: normal;
+      text-align: center;
+      vertical-align: top;
+      cursor: pointer;
+      border: none;
+      padding: 0;
+      border-radius: 0;
+      background: none;
+      -webkit-appearance: none;
+      -webkit-tap-highlight-color: transparent;      
+      &:before {
+        display: block;
+        position: relative;
+        content: "add_box";
+        top: 16px;
+        color: #ccc;
+        font-size: 17px;
+      }
+      &:hover {
+        color: #FFF;
+      }
+      &:focus {
+        outline: none;
+        &:before {
+          color: $white;
+        }
+      }
+    }
+    &.over > .openChild {
+      background: none;
+      &:before {
+        content: "indeterminate_check_box";
+        color: #AAA;
+      }
+    }
+    ul li {
+      .openChild {
+        color: #aaa;
+        top: 1px;
+        &:before {
+          top: 13px;
+          color: #AAA;
+        }
+        &:hover {
+          //background: #aaa;
+        }
+      }
+      &.over > .openChild {
+        background: #aaa;
+      }
+      .openChild:hover:before, &.over > .openChild:before {
+        color: $white;
+      }
+    }
+    > a {
+      display: block;
+      padding: 15px 45px 13px 0;
+      text-rendering: auto;
+      line-height: 1rem;
+      text-decoration: none;
+      border-top: 1px solid #e4e4e4;
+      -webkit-transition: all .3s ease;
+      transition: all .5s ease;
+      font-size: 14px;
+      font-family: $font-family__primary-condensed;
+      font-weight: normal;
+      color: $white;
+      text-transform:uppercase;
+      &:before {
+        content: "\f178";
+				@include fa-5-solid;
+        padding: 0 5px 0 0;
+        font-size: 13px;
+        color: $bike-green;
+        font-weight: normal;
+      }
+    }
+    &.first > a {
+      border-top: none;
+    }
+    > a:hover {
+      text-decoration: none;
+      color: #454545;
+    }
+  }
+  > li > ul {
+    display: none;
+    background: #246F80;
+    > li {
+      display: block;
+      position: relative;
+      width: 100%;
+      a:before {
+				content: "\f178";
+        padding: 0 5px 0 0;
+        font-size: 11px;
+        color: $white;
+      }
+      > ul > li {
+        a {
+          border-top: 1px solid #BDBDBD;
+          background: #DBDBDB;
+          color: #505050;
+          &:hover {
+            color: $white;
+            background: #999;
+          }
+          &:before {
+            color: $white;
+          }
+        }
+        
+      }
+      
+    }
+  }
+}
+
+
+
+nav {
+  
+  
+/*****************************************
+
+04 - MAIN NAV (horizontal desktop)      
+
+*****************************************/
+  
+  
+  &#mainMenu {
+    display: none;
+    padding: 0;
+    text-align: left;
+    width: 100%;
+    ul.adwMenu {
+      padding: 10px 0 30px;
+      li.over > .openChild {
+        background: none;
+        &:before {
+          color: $gray__light;
+        }
+      }
+    }
+    li > a:before {
+      content: none;
+      padding: 0;
+    }
+    ul.adwMenu {
+      li > a {
+        font-size: 15px;
+        color: $white;
+        border-top: 1px solid #036565;
+        text-transform:uppercase;
+        &:hover {
+          color: rgba(255,255,255,.4);
+        }
+      }
+      > li > ul > li {
+        a {
+          display: block;
+          padding: 13px 45px 12px 10px;
+          color: $white;
+          border-top: 1px solid $bike-green-dark;
+          text-transform: none;
+          font-size: 14px;
+          text-transform:uppercase;
+          &:hover {
+            background: $bike-green-dark;
+            color: $white;
+          }
+        }
+        > ul > li {
+          a {
+            background: #043a3a;
+            color: $white;
+            border-top: 1px solid $bike-green-dark;
+            &:hover {
+              background: #111;
+              color: $white;
+            } 
+          }
+        }
+        
+        > ul > li > ul > li {
+          a {
+            background: #222;
+            color: $white;
+            border-top: 1px solid $bike-green-dark;
+            &:hover {
+              background: #000;
+              color: $white;
+            } 
+          }
+        }
+        
+      }
+    }
+  }
+  
+  
+/*****************************************
+
+05 - SIDEBAR NAV (always vertical)      
+
+*****************************************/
+  
+  
+  &.sidebarMenu ul li {
+    > a {
+      padding: 14px 45px 14px 0;
+      font-size: 15px;
+      font-family: $font-family__primary-condensed;
+      font-weight: 700;
+      &:hover {
+        color: $brand-blue;
+      }
+      &.subNav-active {
+        color: $brand-green;
+        font-size: 15px;
+        &:before {
+          display: none;
+        }
+      }
+    }
+    ul li > a {
+      padding: 14px 45px 14px 15px;
+    }
+    a {
+      background: none;
+      &:hover {
+        background: none;
+      }
+    }
+    &.over > .openChild {
+      background: $brand-blue;
+    }
+    .openChild {
+			height:100% !important;
+			line-height: 1rem !important;
+      top:1px !important;
+      &:hover {
+        background: $brand-blue;
+      }
+      &:before {
+        color: $brand-green;
+        top: 16px;
+      }
+      &:hover:before {
+        color: $white;
+      }
+    }
+    ul li {
+      a {
+        background: $brand-blue;
+        color: $white;
+        border-top: 1px solid $white;
+        font-family: $font-family__primary-condensed;
+        font-weight: 700;
+        font-size: 13px;
+        &:hover {
+          background: #112952;
+          color: $white;
+        }
+      }
+      &.over > .openChild {
+        background: $brand-blue;
+      }
+      .openChild {
+        background: $brand-blue;
+        &:hover {
+          background: #222222;
+        }
+        &:before {
+          color: $white;
+          top: 14px;
+        }
+        &:hover:before {
+          color: $white;
+        }
+      }
+      ul li {
+        a {
+          background: $dark;
+          color: $white;
+          border-top: 1px solid #FFF;
+          &:hover {
+            background: $black;
+          }
+        }
+        &.over > .openChild {
+          background: #CCC;
+        }
+        .openChild {
+          &:hover {
+            background: #AAA;
+          }
+          &:before {
+            color: $white;
+          }
+          &:hover:before {
+            color: #c2dee7;
+          }
+        }
+        ul li a {
+          background: #CCC;
+          color: #0070a6;
+          border-top: 1px solid #AAA;
+          &:hover {
+            background: #BBB;
+            color: #0070a6;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+
+/* ======================================================= */
+/*                        MEDIA QUERIES                    */
+/* ======================================================= */
+
+@media only screen and (min-width: 600px) {
+  /* 01 - Mobile Navigation Toggle */
+  .mobileBtnWrapper {
+    right: 7%;
+  }
+  /* 04 - Main Nav */
+  nav#mainMenu {
+    padding: 0;
+    ul.adwMenu {
+      padding: 10px 0 30px;
+    }
+  }
+}
+
+/*****************************************/
+
+@media only screen and (min-width: 1100px) {
+  .mobileBtnWrapper {
+    right: 0;
+  }
+}
+
+/*****************************************/
+
+@media only screen and (min-width: 1200px) {
+  /* 01 - Mobile Navigation Toggle */
+  .mobileBtnWrapper {
+    display: none;
+  }
+  /* 04 - Main Nav */
+  nav#mainMenu {
+    display: inline-block !important;
+    padding: 0;
+    right: 0;
+    margin: 0;
+    border: none;
+    overflow: visible !important;
+    -webkit-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+    ul.adwMenu {
+      display: inline-block;
+      padding: 0;
+			margin-left: -20px;
+      li {
+        display: inline-block;
+        > a {
+          margin: 0;
+          border-top: none;
+          //color: $white;
+          &:hover {
+            background: $bike-green;;
+            color: $white;
+          }
+          &:focus {
+            background: none;
+            color: $brand-green;
+          }
+        }
+        
+        ul li .openChild {
+          display:none;
+        }
+        
+        
+      }
+    }
+  }
+  .navigation.offset nav#mainMenu ul.adwMenu li > a {
+    //color: $color__primary;
+  }
+  .navigation.offset nav#mainMenu ul.adwMenu li > a:hover,
+  .navigation.offset nav#mainMenu ul.adwMenu li > a:focus {
+    color: #FFF;
+  }
+  nav#mainMenu ul.adwMenu {
+    li.empty.last > a {
+      padding: 15px 0;
+    }
+    > li ul {
+      position: absolute;
+      text-align: left;
+      border-right: none;
+      border-left: none;
+      border-bottom: none;
+      //border-top: 3px solid $brand-green;
+      background: $bike-green;
+      //top: 47px;
+      //left: 5px;
+    } 
+  }
+  .navigation.offset nav#mainMenu ul.adwMenu > li > ul > li a,
+  nav#mainMenu ul.adwMenu > li > ul > li a {
+    width: auto;
+    margin: 0;
+    white-space: nowrap;
+    color: $white;
+    border-bottom: 1px solid #378496;
+    //border-right: 1px solid $gray__line;
+    //border-left: 1px solid $gray__line;
+    border-top: none;
+    background: $bike-green;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: normal;
+  }
+  .navigation.offset nav#mainMenu ul.adwMenu > li > ul > li a:hover,
+  .navigation.offset nav#mainMenu ul.adwMenu > li > ul > li a:focus {
+    background: $brand-blue;
+    color: #white !important;
+  }
+  nav#mainMenu ul.adwMenu {
+    > li > ul > li a:hover {
+      background: $bike-green-dark;
+      color: #white;
+    }
+    li {
+      .openChild:active {
+        background-color: none;
+      }
+      &.tierMenu {
+        > a {
+          //margin: 0 5px 0 20px;
+          padding: 0 40px 0 20px;
+          font-size: 16px;
+          font-weight:normal;
+          height: 60px;
+          line-height: 60px;
+          text-transform:uppercase;
+        }
+        &.empty {
+          > a {
+            padding: 0 20px 0 20px;
+          }
+          &.last > a {
+            margin: 0 0 0 20px;
+          }
+        }
+      }
+    }
+    > li {
+      > ul > li > ul,
+			> ul > li > ul > li > ul{
+        position: relative;
+        text-align: left;
+        border: none;
+        background: #f3f3f3;
+				top:0;
+				left:0;
+      }
+      &.tierMenu {
+        > ul > li a {
+          padding: 10px 20px 10px 15px;
+        }
+        &.last ul {
+          right: 0;
+          text-align: right;
+        }
+      }
+      > ul > li > ul > li a {
+        background: #f3f3f3;
+        &:hover {
+          color: #fff;
+          background: #ccc;
+        }
+        &:before {
+          color: #999;
+        }
+      }
+    }
+  }
+	
+	nav#mainMenu ul.adwMenu > li.tierMenu > ul > li a, 
+	nav#mainMenu ul.adwMenu > li.tierMenu > ul > li > ul li a {
+		padding: 15px 45px 15px 20px;
+	}
+	
+	nav#mainMenu ul.adwMenu > li.tierMenu > ul.subMenu > li a, 
+	nav#mainMenu ul.adwMenu > li.tierMenu > ul > li > ul.subMenu li a {
+		padding: 15px 45px 15px 20px;
+	}
+
+  ul.adwMenu li .openChild,
+	ul.adwMenu li ul li .openChild {
+    &:before {
+      top: 0;
+      color: #378496;
+    }
+    &:hover {
+      background: none;
+    }
+  }
+	nav#mainMenu ul.adwMenu li ul li {
+		display:block;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li ul li a {
+		background:#111;
+		display:block;
+		border-top: none;
+		border-bottom: 1px solid #444;
+		border-right: 1px solid #444;
+		border-left: 1px solid #444;
+		cursor: pointer;
+		&:hover {
+			background:#666;
+		}
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li ul li ul li a {
+		background:$white;
+		border-top: none;
+		display:block;
+		border-bottom: 1px solid rgba(255,255,255,.1);
+		border-right: 1px solid rgba(255,255,255,.1);
+		border-left: 1px solid rgba(255,255,255,.1);
+		cursor: pointer;
+		&:hover {
+			background: $bike-green-dark;
+		}
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li.over > .openChild:before {
+    color: #999;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li > .openChild:hover:before {
+    color: $bike-gold;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li > .openChild:before {
+    color: $white;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li ul li.over > .openChild:before {
+    color: #AAA;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li ul li > .openChild:hover:before {
+    color: $bike-gold;
+	}
+	
+	nav#mainMenu ul.adwMenu li ul li ul li > .openChild:before {
+    color: $white;
+	}
+	
+
+	
+  nav#mainMenu ul.adwMenu li.over > .openChild {
+    background: none;
+  }
+  ul.adwMenu li .openChild {
+    width: 30px;
+    height: 60px;
+    line-height: 60px;
+    right: 8px;
+    top: 2px;
+  }
+	
+	ul.adwMenu li ul li .openChild {
+		/*top:-7px;
+		height:40px;*/
+		top: 0;
+    height: 34px;
+    line-height: 34px;
+    background: #fff;
+    right: 1px;
+	}
+	
+	ul.adwMenu li ul li .openChild:active,
+	ul.adwMenu li ul li .openChild:hover {
+    background: #fff;
+	}
+	
+	ul.adwMenu li ul li ul li .openChild {
+    background: #444;
+	}
+	
+	ul.adwMenu li ul li ul li .openChild:active,
+	ul.adwMenu li ul li ul li .openChild:hover {
+    background: #444;
+	}
+	
+	nav#mainMenu ul.adwMenu li.over > .openChild {
+    background: none;
+  }
+
+  nav#mainMenu ul.adwMenu > li.grid-nav {
+    ul {
+      width: 900px;
+      position: fixed;
+      top: auto;
+      border-left: 1px solid $gray__line;
+      background: $gray__line;
+    }
+    > ul {
+      li {
+        width: 33.3333%;
+      }
+      > li a {
+        border-left: none;
+      }
+    }
+  }
+}

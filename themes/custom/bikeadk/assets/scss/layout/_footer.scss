@@ -1,0 +1,122 @@
+// File Name: _footer.scss
+// Description: global footer styles
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+
+footer {
+  position:relative;
+	background:$bike-green;
+  padding-top:60px;
+  padding-bottom:60px;
+  
+  .footer__columns {
+    display: flex;
+    flex-flow: row wrap;
+    color:$white;
+    margin: 0 -15px;
+  }
+  
+  .footer__ind-column {
+    padding: 0 15px;
+  }
+  
+  .footer__addy {
+    font-size:15px;
+    color:$white;
+    order:2;
+    flex:0 0 50%;
+    width:50%;
+    
+    @media only screen and (min-width: 960px) {
+      width:calc(100% / 3);
+      flex:0 0 33.333333%;
+      order:1;
+    }
+    
+    a {
+      color:$white;
+      display:block;
+      font-weight:normal;
+      opacity:1;
+      transition: all 0.3s ease;
+      &:hover {
+        opacity:.45
+      }
+    }
+    
+    .footer__addy__logo {
+      margin-bottom:15px;
+      svg {
+        fill:$white;
+        width:75px;
+        height:37px;
+      }
+    }
+    
+    .footer__addy__address {
+      margin-bottom:6px;
+    }
+    
+    .footer__addy__phone {
+      margin-bottom:6px;
+    }
+    
+    .footer__addy__email {
+      margin-bottom:0;
+    }
+    
+  }
+  
+  .footer__signup {
+    order:1;
+    flex:0 0 100%;
+    width:100%;
+    margin-bottom:40px;
+    @media only screen and (min-width: 960px) {
+      width:calc(100% / 3);
+      flex:0 0 33.333333%;
+      order:2;
+      margin-bottom:0;
+    }
+    
+    h3 {
+      font-size:20px;
+      font-family:$font-family__primary-condensed;
+      font-weight:700;
+      line-height: 1.5;
+      color:$white;
+    }
+    
+  }
+  
+  
+  .footer__social {
+    text-align:right;
+    order:3;
+    flex:0 0 50%;
+    width:50%;
+    
+    @media only screen and (min-width: 960px) {
+      width:calc(100% / 3);
+      flex:0 0 33.333333%;
+      order:3;
+    }
+    
+    a {
+      display:inline-block;
+      vertical-align:middle;
+      color:$white;
+      font-weight:normal;
+      font-size:20px;
+      padding-left:10px;
+      opacity:1;
+      transition: all 0.3s ease;
+      &:hover {
+        opacity:.45
+      }
+    }
+  }
+  
+}

@@ -1,0 +1,344 @@
+/*
+----------------------
+Find a Ride
+----------------------
+*/
+
+.find-a-ride__panel {
+  display:flex;
+  flex-flow: row wrap;
+  background: $bike-green;
+  justify-content: flex-end;
+  align-items: center;
+  
+  
+  &__message {
+    flex:0 0 100%;
+    width:100%;
+    padding-top:60px;
+    padding-bottom:60px;
+    padding-right: 7%;
+    padding-left: 7%;
+    @media only screen and (min-width: 1000px) {
+      padding-top:80px;
+      padding-bottom:80px;
+      padding-right: 50px;
+      padding-left: 50px;
+      max-width:500px;
+      flex:0 0 50%;
+      width:50%;
+      text-align: right;
+    }
+    h1 {
+      color:$white;
+      margin-bottom:0;
+      @media only screen and (min-width: 1000px) {
+        font-size:36px;
+      }
+    }
+  }
+  
+  &__options {
+    flex:0 0 100%;
+    width:100%;
+    min-height:275px;
+    display: flex;
+    align-items: center;
+    @media only screen and (min-width: 1000px) {
+      flex:0 0 50%;
+      width:50%;
+      min-height:500px;
+    }
+  }
+  
+  
+  
+  .find-a-ride__panel__options {
+    position:relative;
+    picture {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      background:$dark;
+    }
+    img {
+      position:absolute;
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      opacity: .5;
+    }
+    &__title {
+      color:$bike-green;
+      font-family:$font-family__primary-condensed;
+      font-weight:700;
+      font-size:18px;
+    }
+  }
+  
+}
+
+
+
+
+
+.card {
+    //width: 500px;
+    //margin: 50px auto;
+    clear: both;
+    display: block;
+    padding: 0px 0px;
+    //background-color: #009BFF;
+    //border-radius: 4px;
+    column-count: 2;
+    column-gap: 0px;
+    max-width: 500px;
+    padding-top: 20px;
+    padding-bottom: 20px; 
+}
+.card::after {
+    clear: both;
+    display: block;
+    content: "";
+}
+.card .checkbox-container {
+    //float: left;
+    //width: 50%;
+    box-sizing: border-box;
+    margin: 5px 0;
+    //text-align:center;
+    //padding: 40px 0px;
+}
+
+.input-title {
+    clear: both;
+    padding: 0 0px 0px 30px;
+    font-size: 15px;
+    color: #666666;
+    font-weight: 300;
+    display:inline-block;
+}
+
+
+
+
+/* Styling Checkbox Starts */
+.checkbox-label {
+    display:inline-block;
+    position: relative;
+    margin: auto;
+    cursor: pointer;
+    //font-size: 22px;
+    //line-height: 24px;
+    //height: 24px;
+    //width: 24px;
+    clear: both;
+}
+
+.checkbox-label input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.checkbox-label .checkbox-custom {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 24px;
+    width: 24px;
+    background-color: transparent;
+    //border-radius: 5px;
+    transition: all 0.3s ease-out;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -ms-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+    border: 1px solid $bike-green-mute;
+}
+
+
+.checkbox-label input:checked ~ .checkbox-custom {
+    background-color: $bike-green;
+    //border-radius: 5px;
+    -webkit-transform: rotate(0deg) scale(1);
+    -ms-transform: rotate(0deg) scale(1);
+    transform: rotate(0deg) scale(1);
+    opacity:1;
+    border: 1px solid $bike-green;
+}
+
+
+.checkbox-label .checkbox-custom::after {
+    position: absolute;
+    content: "";
+    left: 12px;
+    top: 12px;
+    height: 0px;
+    width: 0px;
+    //border-radius: 5px;
+    border: solid #FFF;
+    border-width: 0 3px 3px 0;
+    -webkit-transform: rotate(0deg) scale(0);
+    -ms-transform: rotate(0deg) scale(0);
+    transform: rotate(0deg) scale(0);
+    opacity:1;
+    transition: all 0.3s ease-out;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -ms-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+}
+
+
+.checkbox-label input:checked ~ .checkbox-custom::after {
+  -webkit-transform: rotate(45deg) scale(1);
+  -ms-transform: rotate(45deg) scale(1);
+  transform: rotate(45deg) scale(1);
+  opacity:1;
+  left: 8px;
+  top: 3px;
+  width: 6px;
+  height: 12px;
+  border: solid #FFF;
+  border-width: 0 2px 2px 0;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+
+
+/* For Ripple Effect */
+.checkbox-label .checkbox-custom::before {
+    position: absolute;
+    content: "";
+    left: 10px;
+    top: 10px;
+    width: 0px;
+    height: 0px;
+    //border-radius: 5px;
+    border: 2px solid #FFFFFF;
+    -webkit-transform: scale(0);
+    -ms-transform: scale(0);
+    transform: scale(0);    
+}
+
+.checkbox-label input:checked ~ .checkbox-custom::before {
+    left: -3px;
+    top: -3px;
+    width: 24px;
+    height: 24px;
+    //border-radius: 5px;
+    -webkit-transform: scale(3);
+    -ms-transform: scale(3);
+    transform: scale(3);
+    opacity:0;
+    z-index: 999;
+    transition: all 0.3s ease-out;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    -ms-transition: all 0.3s ease-out;
+    -o-transition: all 0.3s ease-out;
+}
+
+
+
+dl{
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+dt{
+  color:$white;
+  font-family:$font-family__primary-condensed;
+  font-weight:700;
+  font-size:24px;
+  padding:20px 7% 20px 7%;
+  position:relative;
+  text-align:left;
+  transition: all .5s;
+  @media only screen and (min-width: 1000px) {
+    font-size:30px;
+    padding:30px 0 30px 50px;
+  }
+  
+  svg {
+    fill:$white;
+    display:inline-block;
+    vertical-align:middle;
+    width:60px;
+    margin-right:8px;
+    @media only screen and (min-width: 1000px) {
+      width:100px;
+    }
+  }
+  span {
+    display:inline-block;
+    vertical-align:middle;
+  }
+}
+
+dt:hover{
+  cursor:pointer;
+}
+
+dt + dd{
+  max-height:0;
+}
+
+dd{
+  background:$white;
+  margin:0;
+  overflow:hidden;
+  transition: all .5s;
+  
+  form {
+    padding: 40px 7% 40px 7%;
+    @media only screen and (min-width: 1000px) {
+      max-width: 500px;
+      padding: 50px 0 50px 50px;
+    }
+  }
+    
+}
+
+dt.open{
+  color:$white;
+}
+dt.open + dd{
+  max-height:500vh;
+}
+dt.hide{
+  display:none;
+}
+
+.switch__ride {
+  padding: 30px 0 30px 50px;
+  color:$bike-green;
+  cursor:pointer;
+  &:hover {
+    color:$bike-green-mute;
+  }
+  @media only screen and (min-width: 1000px) {
+    padding: 20px 0 20px 7%;
+  }
+  
+  svg {
+    width:40px;
+    fill:$bike-green;
+    display:inline-block;
+    vertical-align:middle;
+    margin-right:8px;
+  }
+  
+  span {
+    font-weight:700;
+    font-size: 14px;
+    display:inline-block;
+    vertical-align:middle;
+  }
+}
+
+

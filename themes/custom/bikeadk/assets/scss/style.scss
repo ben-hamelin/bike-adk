@@ -1,0 +1,117 @@
+// --------------------------------------------------
+// STYLES
+// --------------------------------------------------
+// This is our main SCSS file that imports everything
+// that gets compiled into style.css
+
+// Import order:
+// 1.  Encoding
+// 2.  Resets
+// 3.  Helpers
+// 4.  Vendors
+// 5.  Base
+// 6.  Layout
+// 7.  Components
+// 8.  Modules
+// 9.  Drupal
+// 10. Print 
+
+//
+// 01. Encoding
+// --------------------------------------------------
+@charset "UTF-8";
+
+
+//
+// 02. Resets
+// --------------------------------------------------
+// Import our global variables first (reset)
+@import "resets/reset";
+
+
+//
+// 03. Helpers
+// --------------------------------------------------
+
+@import "helpers/imports";
+@import "helpers/variables";
+@import "helpers/functions";
+@import "helpers/placeholders";
+@import "helpers/mixins";
+@import "helpers/helpers";
+@import "helpers/animate"; 
+
+ 
+//
+// 04. Vendors
+// --------------------------------------------------
+
+//Font-Awesome
+$fa-font-path: "../fonts/fontawesome-5.10.2/webfonts";
+@import "vendors/fontawesome-5.10.2/fontawesome";
+@import "vendors/fontawesome-5.10.2/solid";
+@import "vendors/fontawesome-5.10.2/light";
+@import "vendors/fontawesome-5.10.2/brands";
+
+//ADW
+@import "vendors/adw-menu/adw-menu";
+
+//
+// 05. Base
+// --------------------------------------------------
+// Client site globals
+
+@import "base/base";
+@import "base/typography";
+@import "base/spacing";
+
+
+//
+// 06. Layouts
+// --------------------------------------------------
+@import "layout/header";
+@import "layout/footer";
+@import "layout/forms";
+@import "layout/grid";
+@import "layout/sidebar";
+@import "layout/main";
+@import "layout/page-title";
+
+//
+// 07. Components
+// --------------------------------------------------
+
+@import "components/buttons";
+
+//
+// 08. Modules
+// --------------------------------------------------
+// Functional Blocks
+
+@import "modules/home";
+@import "modules/promo-slider";
+@import "modules/featured-img";
+@import "modules/bike-sponors";
+@import "modules/bike-full-width";
+@import "modules/bike-new-products";
+@import "modules/bike-split-promo";
+@import "modules/instagram-feed";
+@import "modules/bike-listings";
+@import "modules/bike-media-gallery";
+@import "modules/bike-faq";
+@import "modules/bike-tabs";
+@import "modules/bike-grid-gallery";
+@import "modules/bike-find-ride";
+@import "modules/bike-feat-events";
+
+
+
+//
+// 09. Drupal
+// --------------------------------------------------
+@import "drupal/admin";
+
+//
+// 10. Print
+// --------------------------------------------------
+@import "base/print";

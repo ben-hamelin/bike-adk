@@ -1,0 +1,224 @@
+/*
+----------------------
+News Section
+----------------------
+*/
+
+.panel-listing {
+  padding-top:0;
+  padding-bottom:30px;
+  
+  h2 {
+    margin-bottom:30px;
+  }
+  
+  .panel-listing__ind-item {
+    width:100%;
+    display:flex;
+    flex-flow: row wrap;
+    margin-bottom:50px;
+    
+    &:last-of-type {
+      margin-bottom:0;
+    }
+    
+    &__content {
+      flex: 1;
+      max-width:100%;
+      order:2;
+      
+      @media only screen and (min-width: 840px) {
+         order:1;
+      }
+    }
+    
+    picture {
+      flex: 0 0 100%;
+      width:100%;
+      margin-bottom:20px;
+      order:1;
+      
+      @media only screen and (min-width: 840px) {
+        order:1;
+        flex: 0 0 40%;
+        width:40%;
+        padding-right:30px;
+        margin-bottom:0;
+      }
+      
+      img {
+        width:100%;
+        max-width:100%;
+        height:auto; 
+      }
+      
+    }
+    
+  }
+  
+  h3 {
+    margin-bottom: 5px;
+    color:$bike-green-dark;
+    display: inline-block;
+    vertical-align: baseline;
+    font-size:24px;
+    padding-right:5px;
+  }
+  
+  .panel-listing__ind-item__content__date {
+    font-weight: 700;
+    line-height: 1.2em;
+    display: inline-block;
+    vertical-align: baseline;
+    font-size:24px;
+    font-family:$font-family__primary-condensed;
+    color:$bike-green-mute;
+    padding-right:5px;
+  }
+  
+  .panel-listing__ind-item__content__tags {
+    display:inline-block;
+    line-height: 1.5;
+    a {
+      font-weight: 600;
+      font-style:italic;
+      color:$bike-green;
+      font-size:18px;
+      white-space: nowrap;
+      &:hover {
+        color:$bike-green-dark;
+      }
+      &:after {
+        display:inline-block;
+        content:','
+      }
+      &:last-of-type {
+        &:after {
+          display:none;
+        }
+      }
+    }
+    
+  }
+  
+  .panel-listing__ind-item__content__text {
+    line-height: 1.6;
+    margin-top: 10px;
+    p {
+      &:last-of-type {
+        margin:0;
+      }
+    }
+  }
+  
+  .panel-listing__ind-item__content {
+    .brand-button {
+      margin-top:25px;
+    }
+  }
+  
+  .panel-listing__load-more {
+    //text-align:center;
+    margin-top:50px;
+  }
+  
+}
+
+.panel-listing--events {
+    padding-top:50px;
+    padding-bottom:50px;
+
+    @media only screen and (min-width: 600px) {
+      padding-top:60px;
+      padding-bottom:60px;
+    }
+
+    @media only screen and (min-width: 1000px) {
+      padding-top:100px;
+      padding-bottom:100px;
+    }
+  }
+
+
+//-----------------------------------
+
+
+.fancybox-slide>* {
+  background-color:$bike-green-dark !important;
+  padding:50px 30px !important;
+  @media only screen and (min-width: 840px) {
+    padding:30px !important;
+  }
+}
+
+.module__wrapper {
+  color:$white;
+  display:flex;
+  flex-flow: row wrap;
+  
+  picture {
+    flex:0 0 100%;
+    width:100%;
+    margin-bottom:20px;
+    
+    @media only screen and (min-width: 840px) {
+      flex:0 0 40%;
+      width:40%;
+      padding-right:30px;
+      margin-bottom:0;
+    }
+    
+    img {
+      width:100%;
+      max-width:100%;
+      height:auto;
+    }
+  }
+  
+  &__content {
+    flex:0 0 100%;
+    
+    @media only screen and (min-width: 840px) {
+      flex:1;
+    }
+    
+    h2 {
+      color:$white;
+      padding-right: 30px;
+      margin-bottom: 12px;
+    }
+    
+    &__tags {
+      display:inline-block;
+      line-height:1.5;
+      margin-bottom:12px;
+      a {
+        font-weight: 600;
+        font-style:italic;
+        color:$white;
+        font-size:18px;
+        white-space: nowrap;
+        &:hover {
+          color:$bike-green-mute;
+        }
+        &:after {
+          display:inline-block;
+          content:','
+        }
+        &:last-of-type {
+          &:after {
+            display:none;
+          }
+        }
+      }
+    }
+  
+    &__text {
+      line-height:1.5;
+      font-size:16px;
+      font-family: "Nunito", sans-serif;
+    }
+    
+  }
+  
+}

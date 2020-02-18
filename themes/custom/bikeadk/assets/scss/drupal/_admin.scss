@@ -1,0 +1,21 @@
+// File Name: _admin.scss
+// Description: Admin and editor styles (fonts, pseudo elements, etc.)
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+@charset "UTF-8";
+/* CSS Document */
+
+#toolbar-administration, #toolbar-administration * {
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.toolbar-tray a:hover,
+.toolbar-tray a:active,
+.toolbar-tray a:focus,
+.toolbar-tray a.is-active {
+    color: $brand-red;
+    text-decoration: none;
+}

@@ -1,0 +1,38 @@
+// File Name: _sidebar.scss
+// Description: General global sidebar styles
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+.sidebar-element {
+	margin:0 0 50px;
+	&:last-of-type {
+		margin:0;
+	}
+}
+
+
+/*Nav*/
+/*--------------------------------------------*/
+.sidebar-nav {
+	display:none;
+	@media only screen and (min-width: 1200px) {
+		display:block;
+	}
+	.sidebar-nav__title {
+		margin:0 0 20px;
+		a {
+			font-family: $font-family__san-serif;
+			font-weight: 600;
+			font-size: 20px;
+			color:$dark;
+			&:hover {
+				color:$brand-green;
+			}
+		}
+	}
+}
+
+
+/*Promo: Standard*/
+/*--------------------------------------------*/

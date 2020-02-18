@@ -1,0 +1,149 @@
+/*
+----------------------
+Newest Products
+----------------------
+*/
+
+.panel__new-product-row {
+  padding-top:50px;
+  padding-bottom:50px;
+  
+  @media only screen and (min-width: 600px) {
+    padding-top:60px;
+    padding-bottom:60px;
+  }
+  
+  @media only screen and (min-width: 1000px) {
+    padding-top:100px;
+    padding-bottom:100px;
+  }
+  
+  &__title {
+    margin-bottom:20px;
+    h2 {
+      color:$bike-green-dark;
+      font-family:$font-family__serif;
+      font-size: 32px;
+      display:inline-block;
+      vertical-align: middle;
+      margin-right:20px;
+    }
+  }
+  
+  &__wrapper {
+    display: block;
+    //flex-flow: row wrap;
+    margin: 0 -20px;
+  }
+  
+  &__ind-product {
+    //flex:0 0 100%;
+    //max-width:100%;
+    padding: 0 20px 40px;
+    
+    @media only screen and (min-width: 600px) {
+      //flex:0 0 50%;
+      //max-width:50%;
+    }
+    
+    @media only screen and (min-width: 960px) {
+      //flex:0 0 33.3333%;
+      //max-width:33.3333%;
+      padding: 0 20px 20px;
+    }
+    
+    a {
+      display:block;
+      width:100%;
+      
+      .panel__new-product-row__ind-product__img {
+        img  {
+          width:100%;
+          max-width:100%;
+          height:auto;
+        }
+      }
+      
+      .panel__new-product-row__ind-product__meta {
+        display: flex;
+        flex-flow: row wrap;
+        margin-top:15px;
+        color:$bike-green;
+        font-family:$font-family__primary-condensed;
+        font-weight:700;
+        
+        &__name {
+          flex: 1;
+          text-align: left;
+        }
+        
+        &__price {
+          flex: 1;
+          text-align: right;
+        }
+        
+      }
+      
+      &:hover {
+        .panel__new-product-row__ind-product__meta {
+          color:$bike-gold;
+        }
+      }
+      
+    }
+    
+  }
+  
+  
+  &__all {
+    margin-right:20px;
+    text-align:left;
+    @media only screen and (min-width: 960px) {
+      text-align:right;
+    }
+  }
+  
+  
+  
+  
+  .fa-chevron-circle-left.slick-arrow {
+    display:none !important;
+  }
+  
+  .fa-chevron-circle-right.slick-arrow {
+    position: absolute;
+    top: 50%;
+    right: -5px;
+    transform: translateY(-50%);
+    font-size: 36px;
+    background: $white;
+    padding: 5px 5px 4px 4px;
+    z-index: 2;
+    border-radius: 50%;
+    transition: all .6s ease;
+    color:$bike-green;
+    cursor: pointer;
+    &:hover {
+      color:$bike-gold;
+    }
+  }
+  
+  .slick-dots {
+    bottom: -10px;
+    left: 10px;
+    text-align:left;
+    margin:0;
+    
+    li button:before {
+      font-size: 8px;
+    }
+    
+    
+  }
+  
+  
+  
+  
+  
+  
+}

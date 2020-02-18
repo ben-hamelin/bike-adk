@@ -1,0 +1,49 @@
+/*
+----------------------
+Media Gallery/Grid
+----------------------
+*/
+
+.photos-grid {
+  line-height: 0;
+  margin: 0 -15px;
+  column-count: 1;
+  column-gap: 0px;
+  
+  @media only screen and (min-width: 400px) {
+    column-count: 2;
+  }
+
+  @media only screen and (min-width: 800px) {
+    column-count: 3;
+  }
+
+  @media only screen and (min-width: 1000px) {
+    column-count: 4;
+  }
+  
+}
+
+.photos-grid img {
+  width: 100% !important;
+  height: auto !important;
+  max-width:100% !important;
+}
+
+.photos-grid picture {
+  display: inline-block;
+  width: 100%;
+  line-height: 0;
+  border: 15px solid #FFFFFF;
+  vertical-align: top;
+}
+
+//----------------------------------
+
+.photos-grid--small {
+  margin: 0 5px;
+}
+
+.photos-grid--small picture {
+  border: 5px solid #FFFFFF;
+}
