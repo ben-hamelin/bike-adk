@@ -1,55 +1,14 @@
 <!--Promo Slider-->
 <section class="promo-slider">
-
   <!--Partner Gallery-->
   <div class="promo-slider--controller">
-
-    <div class="promo-slider__ind-element">
-
-      <div class="promo-slider__ind-element__info">
-        <div class="globalWidth">
-
-          <div class="promo-slider__ind-element__info--wrapper">
-            <h2>Great Camp Experience</h2>
-            <div class="promo-slider__ind-element__info__date">September 23, 2020</div>
-            <a href="/" title=""  class="brand-button">Learn More</a>
-          </div>
-
-        </div>
-      </div>
-
-      <picture>
-        <img src="assets/img/general/1.jpg" alt="">
-      </picture>
-
-    </div>
-
-    <div class="promo-slider__ind-element">
-
-      <div class="promo-slider__ind-element__info">
-        <div class="globalWidth">
-
-          <div class="promo-slider__ind-element__info--wrapper">
-            <h2>Great Camp Experience</h2>
-            <div class="promo-slider__ind-element__info__date">September 23, 2020</div>
-            <a href="/" title=""  class="brand-button">Learn More</a>
-          </div>
-
-        </div>
-      </div>
-
-      <picture>
-        <img src="assets/img/general/9.jpg" alt="">
-      </picture>
-
-    </div>
-
+    {{ content.field_slideshow }}
   </div>
   <!--END Partner Gallery-->
 
   <div class="promo-slider__alert">
     <div class="globalWidth">
-      <div class="promo-slider__alert__event">Next Event: <a href="/" title="">Event Name</a></div>
+      <div class="promo-slider__alert__event">Next Event: <a href="/events/weekender-paul-smiths-college">Weekender at Paul Smith's College</a></div>
       <div class="promo-slider__alert__count-down">
         <div id="timer">
           <div id="days"></div>
@@ -75,10 +34,8 @@
   <section class="content-region content-region--home">
     <div class="globalWidth">
 
-      <h1>Bike ADK is awesome</h1>
-      <p>You're disgusting. My text is long and beautiful, as, it has been well documented, are various other parts of my website. Lorem Ipsum is the single greatest threat. We are not - we are not keeping up with other websites. I think my strongest asset maybe by far is my temperament. I have a placeholding temperament.</p>
-      <p>The best taco bowls are made in Trump Tower Grill. I love Hispanics! Lorem Ipsum is FAKE TEXT! An 'extremely credible source' has called my office and told me that Lorem Ipsum’s birth certificate is a fraud. You're disgusting.</p>
-
+      <h1>Bike Adirondacks</h1>
+      {{ content.body }}
     </div>
   </section>
   <!--END Content Region-->
@@ -98,7 +55,7 @@
 
         <!--Background Image-->
         <div class="panel-split-promo__ind-item__img">
-          <img src="assets/img/general/4.jpg" alt="">
+          <img src="/{{ directory }}/assets/img/general/4.jpg" alt="">
         </div>
         <!--END Background Image-->
 
@@ -124,7 +81,7 @@
 
         <!--Background Image-->
         <div class="panel-split-promo__ind-item__img">
-          <img src="assets/img/general/8.jpg" alt="">
+          <img src="/{{ directory }}/assets/img/general/8.jpg" alt="">
         </div>
         <!--END Background Image-->
 
@@ -169,7 +126,7 @@
 
     <!--Background Image-->
     <div class="panel__full__image">
-      <img src="assets/img/general/b300_mtbMarqueeImage.jpeg" alt="">
+      <img src="/{{ directory }}/assets/img/general/b300_mtbMarqueeImage.jpeg" alt="">
     </div>
     <!--END Background Image-->
 
@@ -194,115 +151,6 @@
   <!--%%%%%%%%%%%%%-->
 
 
-  <!--Newest Products-->
-  <section class="panel__new-product-row">
-    <div class="globalWidth">
-
-
-      <!--Title w/CTA-->
-      <div class="panel__new-product-row__title">
-        <h2>Newest Products</h2>
-        <a href="/" title="" class="brand-button--arrow">Go to store</a>
-      </div>
-      <!--ENDTitle w/CTA-->
-
-
-      <!-------->
-
-
-      <!--Row Wrapper-->
-      <div class="panel__new-product-row__wrapper sequence-anim-parent">
-
-        <!--Ind Product Item-->
-        <div class="panel__new-product-row__ind-product sequence-anim-item pop-in">
-          <a href="/" title="">
-
-            <!--Product Image-->
-            <div class="panel__new-product-row__ind-product__img">
-              <img src="assets/img/store.png" alt="">
-            </div>
-            <!--END Product Image-->
-
-            <!--Product Meta-->
-            <div class="panel__new-product-row__ind-product__meta">
-              <div class="panel__new-product-row__ind-product__meta__name">Product Name</div>
-              <div class="panel__new-product-row__ind-product__meta__price">$25</div>
-            </div>
-            <!--END Product Meta-->
-
-          </a>
-        </div>
-        <!--END Ind Product Item-->
-
-
-        <!--•••••-->
-
-
-        <!--Ind Product Item-->
-        <div class="panel__new-product-row__ind-product sequence-anim-item pop-in">
-          <a href="/" title="">
-
-            <!--Product Image-->
-            <div class="panel__new-product-row__ind-product__img">
-              <img src="assets/img/store.png" alt="">
-            </div>
-            <!--END Product Image-->
-
-            <!--Product Meta-->
-            <div class="panel__new-product-row__ind-product__meta">
-              <div class="panel__new-product-row__ind-product__meta__name">Product Name</div>
-              <div class="panel__new-product-row__ind-product__meta__price">$25</div>
-            </div>
-            <!--END Product Meta-->
-
-          </a>
-        </div>
-        <!--END Ind Product Item-->
-
-
-        <!--•••••-->
-
-
-        <!--Ind Product Item-->
-        <div class="panel__new-product-row__ind-product sequence-anim-item pop-in">
-          <a href="/" title="">
-
-            <!--Product Image-->
-            <div class="panel__new-product-row__ind-product__img">
-              <img src="assets/img/store.png" alt="">
-            </div>
-            <!--END Product Image-->
-
-            <!--Product Meta-->
-            <div class="panel__new-product-row__ind-product__meta">
-              <div class="panel__new-product-row__ind-product__meta__name">Product Name</div>
-              <div class="panel__new-product-row__ind-product__meta__price">$25</div>
-            </div>
-            <!--END Product Meta-->
-
-          </a>
-        </div>
-        <!--END Ind Product Item-->
-
-      </div>
-      <!--END Row Wrapper-->
-
-
-      <!-------->
-
-
-      <div class="panel__new-product-row__all">
-        <a href="/" title="" class="brand-button--arrow">See all</a>
-      </div>
-
-    </div>
-  </section>
-  <!--END Newest Products-->
-
-
-  <!--%%%%%%%%%%%%%-->
-
-
   <!--Event Support/Full Width Promo-->
   <!--Default shows image from mobile up. If needed appended "no-image-mobile" tag can remove mobile image-->
   <!--Default green background from mobile up. If needed appended "white-mobile-bg" tag will flip color and styles-->
@@ -310,7 +158,7 @@
 
     <!--Background Image-->
     <div class="panel__full__image">
-      <img src="assets/img/general/downhillmountainbike.jpg" alt="">
+      <img src="/{{ directory }}/assets/img/general/downhillmountainbike.jpg" alt="">
     </div>
     <!--END Background Image-->
 
@@ -343,85 +191,85 @@
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
         <!--Ind Sponsor Item-->
         <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-          <a href="/" title=""><img src="assets/img/sponsors/Saranac-Lake.png" alt=""></a>
+          <a href="/" title=""><img src="/{{ directory }}/assets/img/sponsors/Saranac-Lake.png" alt=""></a>
         </div>
         <!--END Ind Sponsor Item-->
 
