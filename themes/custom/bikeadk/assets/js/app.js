@@ -40,10 +40,8 @@
     -------------------------------------------------------------------*/
     $(function(){
       $("dt").click(function(e){
-        console.log('clicked something = ' + e.target.parentElement.classList);
         // Figure out road vs mtn
         if (e.target.parentElement.classList != null) {
-          console.log(e.target.parentElement.classList.toString());
           if (e.target.parentElement.classList.toString().indexOf('road') !== -1) {
             chooseType('road');
           }
