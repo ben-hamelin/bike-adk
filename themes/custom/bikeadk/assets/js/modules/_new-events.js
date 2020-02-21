@@ -40,4 +40,18 @@
         }
       ]
     });
+
   });
+
+// Handle the hidden form field for mountain vs. road
+function chooseType(type) {
+  if (jQuery('#edit-field-type').length) {
+
+    // mtn is 6, road is 5. If term ids change this needs to change.
+    if (type == 'mountain') {
+      jQuery('#edit-field-type').val('6');
+    } else {
+      jQuery('#edit-field-type').val('5');
+    }
+  }
+}

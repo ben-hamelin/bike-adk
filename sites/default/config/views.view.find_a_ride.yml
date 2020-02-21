@@ -14,10 +14,12 @@ dependencies:
     - system.menu.main
     - taxonomy.vocabulary.tags
   content:
+    - 'taxonomy_term:tags:12ee4016-cfaa-4986-9dfb-19f0abb7cc4c'
     - 'taxonomy_term:tags:1522a21b-b310-4c5d-b2a2-7bab74d61e4d'
     - 'taxonomy_term:tags:3c6007df-2621-43a1-8d1e-ce02300e9b50'
     - 'taxonomy_term:tags:6e6976bc-2136-424a-b635-811aea7d23d2'
     - 'taxonomy_term:tags:7be97c76-f9a8-4461-a60b-72e8eed71ea2'
+    - 'taxonomy_term:tags:9582913e-52bf-464a-8f2a-9f9d3a14fad2'
   module:
     - better_exposed_filters
     - datetime
@@ -439,7 +441,7 @@ display:
     position: 1
     display_options:
       display_extenders: {  }
-      path: search/find-ride
+      path: search/area-events
       menu:
         type: normal
         title: 'Area Events'
@@ -894,6 +896,55 @@ display:
           entity_type: node
           entity_field: type
           plugin_id: bundle
+        field_tags_target_id_2:
+          id: field_tags_target_id_2
+          table: node__field_tags
+          field: field_tags_target_id
+          relationship: none
+          group_type: group
+          admin_label: ''
+          operator: or
+          value:
+            6: 6
+            5: 5
+          group: 1
+          exposed: true
+          expose:
+            operator_id: field_tags_target_id_2_op
+            label: 'Choose Road or Mountain'
+            description: ''
+            use_operator: false
+            operator: field_tags_target_id_2_op
+            operator_limit_selection: false
+            operator_list: {  }
+            identifier: field_type
+            required: false
+            remember: false
+            multiple: false
+            remember_roles:
+              authenticated: authenticated
+              anonymous: '0'
+              administrator: '0'
+            reduce: true
+          is_grouped: false
+          group_info:
+            label: ''
+            description: ''
+            identifier: ''
+            optional: true
+            widget: select
+            multiple: false
+            remember: false
+            default_group: All
+            default_group_multiple: {  }
+            group_items: {  }
+          reduce_duplicates: false
+          type: select
+          limit: true
+          vid: tags
+          hierarchy: false
+          error_message: false
+          plugin_id: taxonomy_index_tid
         field_tags_target_id:
           id: field_tags_target_id
           table: node__field_tags

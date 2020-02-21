@@ -20,3 +20,8 @@ div.content iframe {
   width: 100%;
   min-height:500px;
 }
+
+/* Hide the mountain or road select box */
+div.form-item-field-type {
+  display: none;
+}

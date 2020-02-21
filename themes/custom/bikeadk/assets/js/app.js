@@ -5,7 +5,7 @@
 (function($){
   "use strict";
   $(document).ready(function(){
-    
+
     /* Sticky Navigation
     -------------------------------------------------------------------*/
     $(window).scroll(function(){
@@ -33,46 +33,59 @@
       }
 
     });
-    
-    
-    
+
+
+
     /* Sticky Navigation
     -------------------------------------------------------------------*/
     $(function(){
-      $("dt").click(function(){
+      $("dt").click(function(e){
+        console.log('clicked something = ' + e.target.parentElement.classList);
+        // Figure out road vs mtn
+        if (e.target.parentElement.classList != null) {
+          console.log(e.target.parentElement.classList.toString());
+          if (e.target.parentElement.classList.toString().indexOf('road') !== -1) {
+            chooseType('road');
+          }
+          else if (e.target.parentElement.classList.toString().indexOf('gravel') !== -1) {
+            chooseType('mountain');
+          }
+        }
         $(this).toggleClass("open");
         $(this).removeClass("hide");
-        
+
         if($(this).hasClass("open"))
           $("dt").not(this).removeClass("open");
           $("dt").not(this).addClass("hide");
       })
     })
-    
+
     $(function(){
       $(".switch__ride--road").click(function(){
-        
+
         $(".ride--road").addClass("hide");
         $(".ride--road").removeClass("open");
-        
+
         $(".ride--gravel").removeClass("hide");
         $(".ride--gravel").addClass("open");
+        chooseType('mountain');
       })
     })
-    
-    
+
+
     $(function(){
       $(".switch__ride--gravel").click(function(){
-        
+
         $(".ride--gravel").addClass("hide");
         $(".ride--gravel").removeClass("open");
-        
+
         $(".ride--road").removeClass("hide");
         $(".ride--road").addClass("open");
+        chooseType('road');
       })
     })
-    
-    
+
+
     /* ADW Menu
     -------------------------------------------------------------------*/
     closeMobileMenu($('.mobileBtnWrapper a.mainMenuToggle'), "nav#mainMenu");
@@ -123,7 +136,7 @@
       $parent.addClass('over');
       $targetUl.slideDown(200);
     }
-  
+
     //Click to open nav tree
     $('nav.menuContainer .openChild').on('click', openChildClick);
 
@@ -155,7 +168,7 @@
         $targetUlhover.slideDown(200);
       }
     }
-  
+
   // Search Box
   $(".searchPanel_open").click(function() {
     $("#searchFormModulePanel").fadeIn(1000, function(){
@@ -169,7 +182,7 @@
   jQuery(".searchPanel_close").click(function() {
     jQuery("#searchFormModulePanel").fadeOut("fast");
   });
-  
+
 })(jQuery);
 
 
@@ -203,8 +216,8 @@ window.addEventListener("load", function() {
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
   var menuItems = document.querySelectorAll('.openChild');
-  
-  var myFunc = function(){ 
+
+  var myFunc = function(){
     if (this.parentNode.classList.contains('over')) {
         this.setAttribute('aria-expanded', "true");
         this.querySelector('.accessibility-hidden').innerText = 'hide submenu';
