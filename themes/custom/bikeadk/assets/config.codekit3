@@ -237,6 +237,161 @@
 		"oAP": "/fonts/fontawesome-5.10.2/webfonts/fa-solid-900.woff2",
 		"oF": 0
 		},
+	"/i/favicons/android-chrome-192x192.png": {
+		"ft": 32768,
+		"iS": 13590,
+		"oA": 0,
+		"oAP": "/i/favicons/android-chrome-192x192.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/android-chrome-512x512.png": {
+		"ft": 32768,
+		"iS": 39083,
+		"oA": 0,
+		"oAP": "/i/favicons/android-chrome-512x512.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/apple-touch-icon.png": {
+		"ft": 32768,
+		"iS": 8753,
+		"oA": 0,
+		"oAP": "/i/favicons/apple-touch-icon.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/browserconfig.xml": {
+		"cB": 0,
+		"ft": 8192,
+		"hM": 0,
+		"oA": 0,
+		"oAP": "/i/favicons/browserconfig.xml",
+		"oF": 0
+		},
+	"/i/favicons/favicon-16x16.png": {
+		"ft": 32768,
+		"iS": 1065,
+		"oA": 0,
+		"oAP": "/i/favicons/favicon-16x16.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/favicon-32x32.png": {
+		"ft": 32768,
+		"iS": 2220,
+		"oA": 0,
+		"oAP": "/i/favicons/favicon-32x32.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/favicon.ico": {
+		"cB": 0,
+		"ft": 8192,
+		"hM": 0,
+		"oA": 0,
+		"oAP": "/i/favicons/favicon.ico",
+		"oF": 0
+		},
+	"/i/favicons/mstile-144x144.png": {
+		"ft": 32768,
+		"iS": 10766,
+		"oA": 0,
+		"oAP": "/i/favicons/mstile-144x144.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/mstile-150x150.png": {
+		"ft": 32768,
+		"iS": 10789,
+		"oA": 0,
+		"oAP": "/i/favicons/mstile-150x150.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/mstile-310x150.png": {
+		"ft": 32768,
+		"iS": 11550,
+		"oA": 0,
+		"oAP": "/i/favicons/mstile-310x150.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/mstile-310x310.png": {
+		"ft": 32768,
+		"iS": 21561,
+		"oA": 0,
+		"oAP": "/i/favicons/mstile-310x310.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/mstile-70x70.png": {
+		"ft": 32768,
+		"iS": 7811,
+		"oA": 0,
+		"oAP": "/i/favicons/mstile-70x70.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
+	"/i/favicons/safari-pinned-tab.svg": {
+		"ft": 2097152,
+		"miP": 0,
+		"oA": 2,
+		"oAP": "/i/favicons/safari-pinned-tab.svg",
+		"oF": 0,
+		"opt": 0,
+		"plM": 52780316221407,
+		"prP": 0
+		},
+	"/i/favicons/site.webmanifest": {
+		"cB": 0,
+		"ft": 8192,
+		"hM": 0,
+		"oA": 0,
+		"oAP": "/i/favicons/site.webmanifest",
+		"oF": 0
+		},
+	"/i/patterns/interlaced.png": {
+		"ft": 32768,
+		"iS": 17139,
+		"oA": 0,
+		"oAP": "/i/patterns/interlaced.png",
+		"oF": 0,
+		"oIPL": 0,
+		"opt": 0,
+		"oT": 1,
+		"q": 100
+		},
 	"/img/Fake-Ad.jpg": {
 		"ft": 16384,
 		"iS": 123909,
@@ -421,7 +576,7 @@
 		"oAP": "/img/general/Mountains_Sky_Scenery_460855_3840x2400.jpg",
 		"oF": 0,
 		"oIPL": 0,
-		"opt": 1,
+		"opt": 0,
 		"q": 100
 		},
 	"/img/general/MTB-1.jpg": {
@@ -717,6 +872,17 @@
 		"mi": 1,
 		"oA": 0,
 		"oAP": "/js/modules/_media-slider-min.js",
+		"oF": 0,
+		"sC": 1,
+		"tS": 0
+		},
+	"/js/modules/_new-events.js": {
+		"bF": 0,
+		"ft": 64,
+		"ma": 0,
+		"mi": 1,
+		"oA": 1,
+		"oAP": "/js/modules/_new-events-min.js",
 		"oF": 0,
 		"sC": 1,
 		"tS": 0
@@ -1325,6 +1491,19 @@
 		"ma": 0,
 		"oA": 1,
 		"oAP": "/scss/modules/_bike-faq.css",
+		"oF": 0,
+		"oS": 0,
+		"uL": 1
+		},
+	"/scss/modules/_bike-feat-events.scss": {
+		"aP": 0,
+		"bl": 0,
+		"dP": 10,
+		"dS": 0,
+		"ft": 4,
+		"ma": 0,
+		"oA": 1,
+		"oAP": "/scss/modules/_bike-feat-events.css",
 		"oF": 0,
 		"oS": 0,
 		"uL": 1
@@ -2417,7 +2596,7 @@
 	"creationDate": 601351382.93390799,
 	"displayValue": "assets",
 	"displayValueWasSetByUser": 0,
-	"iconImageName": "brackets-silver",
+	"iconImageName": "/i/favicons/apple-touch-icon.png",
 	"iconImageWasSetByUser": 0
 	},
 "projectSettings": {
