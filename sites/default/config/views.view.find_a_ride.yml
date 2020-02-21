@@ -17,9 +17,13 @@ dependencies:
     - 'taxonomy_term:tags:12ee4016-cfaa-4986-9dfb-19f0abb7cc4c'
     - 'taxonomy_term:tags:1522a21b-b310-4c5d-b2a2-7bab74d61e4d'
     - 'taxonomy_term:tags:3c6007df-2621-43a1-8d1e-ce02300e9b50'
+    - 'taxonomy_term:tags:4119c3e4-9de4-4f77-946c-12ced979e3ae'
+    - 'taxonomy_term:tags:4620db8b-65f2-4a20-90d7-5edb20b5dcdd'
     - 'taxonomy_term:tags:6e6976bc-2136-424a-b635-811aea7d23d2'
     - 'taxonomy_term:tags:7be97c76-f9a8-4461-a60b-72e8eed71ea2'
+    - 'taxonomy_term:tags:8f7fa30f-d665-4d91-8457-1023f0ed1859'
     - 'taxonomy_term:tags:9582913e-52bf-464a-8f2a-9f9d3a14fad2'
+    - 'taxonomy_term:tags:dedb391e-a5f7-47d3-b26a-17b14f74b40a'
   module:
     - better_exposed_filters
     - datetime
@@ -955,8 +959,13 @@ display:
           operator: or
           value:
             3: 3
+            8: 8
             4: 4
             2: 2
+            7: 7
+            1: 1
+            10: 10
+            9: 9
           group: 1
           exposed: true
           expose:
@@ -1004,9 +1013,13 @@ display:
           admin_label: ''
           operator: or
           value:
+            8: 8
             4: 4
             2: 2
+            7: 7
             1: 1
+            10: 10
+            9: 9
           group: 1
           exposed: true
           expose:

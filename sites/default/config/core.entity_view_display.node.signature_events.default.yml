@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.signature_events.body
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
+    - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
     - field.field.node.signature_events.field_gallery
@@ -49,6 +50,13 @@ content:
       format_type: full
     third_party_settings: {  }
     type: datetime_default
+    region: content
+  field_event_schedule:
+    weight: 113
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
     region: content
   field_faqs:
     type: entity_reference_revisions_entity_view

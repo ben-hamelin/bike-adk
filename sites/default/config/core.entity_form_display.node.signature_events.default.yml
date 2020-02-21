@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.signature_events.body
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
+    - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
     - field.field.node.signature_events.field_gallery
@@ -58,9 +59,17 @@ content:
     third_party_settings: {  }
     type: datetime_default
     region: content
+  field_event_schedule:
+    weight: 11
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+    type: text_textarea
+    region: content
   field_faqs:
     type: entity_reference_paragraphs
-    weight: 12
+    weight: 13
     settings:
       title: Paragraph
       title_plural: Paragraphs
@@ -86,7 +95,7 @@ content:
     type: image_widget_crop
     region: content
   field_gallery:
-    weight: 11
+    weight: 12
     settings:
       progress_indicator: throbber
       preview_image_style: thumbnail
@@ -94,7 +103,7 @@ content:
     type: image_image
     region: content
   field_registration_embed:
-    weight: 26
+    weight: 15
     settings:
       rows: 5
       placeholder: ''
@@ -114,7 +123,7 @@ content:
     third_party_settings: {  }
     region: content
   field_sponsors:
-    weight: 13
+    weight: 14
     settings:
       match_operator: CONTAINS
       match_limit: 10
