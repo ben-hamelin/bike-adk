@@ -41,10 +41,10 @@ function bikeadk_preprocess_image(&$variables) {
  * Implements hook_theme_suggestions_fieldset_alter()
  */
 function bikeadk_theme_suggestions_fieldset_alter(array &$suggestions, array $variables) {
-  if (strpos($variables['element']['#title'], 'Road') !== FALSE) {
+  if ($variables['element']['#id'] == 'edit-tags') {
     $suggestions[] = 'fieldset__road_tags';
   }
-  else if (strpos($variables['element']['#title'], 'Gravel') !== FALSE) {
+  else if ($variables['element']['#id'] == 'edit-field-tags-target-id-1') {
     $suggestions[] = 'fieldset__gravel_tags';
   }
 }
