@@ -44,11 +44,28 @@
  */
 #}
 
-<div class="page__container large-featured-img">
+<div class="page__container small-featured-img">
 
 {{ page.header }}
 
-{{ page.content }}
+
+  <main id="main-content">
+
+    <!--Content Region-->
+    <section class="content-region">
+      <div class="globalWidth">
+
+
+        {{ page.content }}
+
+
+      </div>
+    </section>
+    <!--END Content Region-->
+
+  </main>
+
+
 
 {% if page.footer %}
   {{ page.footer }}

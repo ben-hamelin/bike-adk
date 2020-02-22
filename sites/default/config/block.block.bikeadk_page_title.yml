@@ -3,7 +3,7 @@ langcode: en
 status: true
 dependencies:
   module:
-    - node
+    - ctools
   theme:
     - bikeadk
 _core:
@@ -20,10 +20,14 @@ settings:
   provider: core
   label_display: '0'
 visibility:
-  node_type:
-    id: node_type
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
     bundles:
+      event: event
+      home: home
       page: page
-    negate: false
+      signature_events: signature_events
+      sponsors: sponsors
+    negate: true
     context_mapping:
       node: '@node.node_route_context:node'
