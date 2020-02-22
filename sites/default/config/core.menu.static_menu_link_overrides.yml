@@ -11,5 +11,11 @@ definitions:
     parent: ''
     expanded: false
     enabled: true
+  mailchimp__admin:
+    menu_name: admin
+    parent: system.admin_config_services
+    weight: 0
+    expanded: true
+    enabled: true
 _core:
   default_config_hash: o4bYR9ZupWb3AsOIizTUG4g-nu1mdJqA59UB7QT-ifQ

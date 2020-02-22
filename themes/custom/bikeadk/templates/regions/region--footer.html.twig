@@ -26,18 +26,15 @@
           {% include directory ~ '/includes/logo-svg.twig' %}
         </a>
 
-        <div class="footer__addy__address">1234 Street, Town, NY 12345</div>
-        <div class="footer__addy__phone"><a href="tel:518-555-5555" title="">518 555 5555</a></div>
-        <div class="footer__addy__email"><a href="mailto:name@example.com" title="">name@example.com</a></div>
+        {#<div class="footer__addy__address">1234 Street, Town, NY 12345</div>#}
+        <div class="footer__addy__phone"><a href="tel:518524467" title="">518.524.467</a></div>
+        <div class="footer__addy__email"><a href="mailto:fun@bikeadk.com" title="">fun@bikeadk.com</a></div>
       </div>
       <!--end logo/addy-->
 
       <!--form item-->
       <div class="footer__ind-column footer__signup">
-        <h3>Sign up for the latest updates</h3>
-        <form>
-          <span style="display:block; width:100%; padding:20px; background:rgba(0,0,0,.3);">placeholder for dev....</span>
-        </form>
+        {{ content }}
       </div>
       <!--end form item-->
 

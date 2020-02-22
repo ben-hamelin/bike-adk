@@ -119,7 +119,7 @@
           <div class="tab__header">
             <ul class="tab__nav" role="tablist">
               <li><a class="active" href="#tab__1" role="tab" aria-selected="true">Overview</a></li>
-              <li><a href="#tab__2" role="tab">Contact</a></li>
+              <li><a href="#tab__2" role="tab">Event Schedule</a></li>
               <li><a href="#tab__3" role="tab" id="registration_action">Registration</a></li>
               <li><a href="#tab__4" role="tab">Routes</a></li>
               <li><a href="#tab__5" role="tab">FAQ</a></li>
@@ -144,50 +144,9 @@
 
             <!--Tab: Contact-->
             <div class="tab__content" id="tab__2" role="tabpanel">
-              <h3>Contact</h3>
-
-              <div class="tab__content__meta">
-
-                <div class="tab__content__meta__info">
-
-                  <!--meta information-->
-                  <ul>
-                    <li>Town Name</li>
-                    <li><a href="/" title="">www.WebSite.com</a></li>
-                    <li><a href="tel:555.555.5555" title="">555.555.5555</a></li>
-                    <li>Contact Name</li>
-                  </ul>
-                  <!--END meta information-->
-
-                  <!--social-->
-                  <div class="tab__content__meta__info__social">
-                    <a href="/" title=""><i class="fab fa-facebook-f"></i></a>
-                    <a href="/" title=""><i class="fab fa-instagram"></i></a>
-                    <a href="/" title=""><i class="fab fa-twitter"></i></a>
-                  </div>
-                  <!--END social-->
-
-                  <!--CTA-->
-                  <div class="tab__content__meta__info__cta">
-                    <a href="#tab__3" class="brand-button" onclick="openRegistration();">Register Now</a>
-                  </div>
-                  <!--END CTA-->
-
-                </div>
-                <!--END meta -- sidebar-->
-
-                <!--form-->
-                <div class="tab__content__meta__form">
-                  <div>Send a Message</div>
-                  <form>
-                    <input type="text" name="fname" placeholder="Name">
-                    <input type="text" name="lname" placeholder="name@example.com">
-                    <textarea rows="4" cols="40" placeholder="Message..."></textarea>
-                    <input type="submit" value="Submit">
-                  </form>
-                </div>
-                <!--END form-->
-
+              <h2>Event Schedule</h2>
+              <div class="event-meta__container">
+                  {{ content.field_event_schedule }}
               </div>
 
             </div>
