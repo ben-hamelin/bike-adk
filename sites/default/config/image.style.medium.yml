@@ -1,7 +1,11 @@
 uuid: 65e0b6a9-126c-4d41-a351-9bba27bad86a
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  config:
+    - crop.type.1_1
+  module:
+    - crop
 _core:
   default_config_hash: Y9NmnZHQq20ASSyTNA6JnwtWrJJiSajOehGDtmUFdM0
 name: medium
@@ -10,8 +14,14 @@ effects:
   bddf0d06-42f9-4c75-a700-a33cafa25ea0:
     uuid: bddf0d06-42f9-4c75-a700-a33cafa25ea0
     id: image_scale
-    weight: 0
+    weight: -9
     data:
       width: 220
       height: 220
       upscale: false
+  68121b5d-88d8-4aab-99a5-d7056f5b62f8:
+    uuid: 68121b5d-88d8-4aab-99a5-d7056f5b62f8
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: '1_1'

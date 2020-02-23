@@ -5,6 +5,7 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.sponsors.field_logo
+    - field.field.node.sponsors.field_website
     - node.type.sponsors
   module:
     - user
@@ -20,3 +21,4 @@ content:
     region: content
 hidden:
   field_logo: true
+  field_website: true

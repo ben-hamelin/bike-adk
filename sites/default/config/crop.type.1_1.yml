@@ -1,0 +1,12 @@
+uuid: f54bfc25-5d6c-4c09-872e-326528fc7868
+langcode: en
+status: true
+dependencies: {  }
+id: '1_1'
+label: '1:1'
+description: ''
+aspect_ratio: '1:1'
+soft_limit_width: null
+soft_limit_height: null
+hard_limit_width: null
+hard_limit_height: null

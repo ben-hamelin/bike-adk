@@ -2,6 +2,8 @@ uuid: ec4b1fd0-09f1-4640-9d8d-3ed4c88b8ca5
 langcode: en
 status: true
 dependencies:
+  module:
+    - ctools
   theme:
     - bikeadk
 _core:
@@ -19,4 +21,11 @@ settings:
   label_display: '0'
   primary: true
   secondary: true
-visibility: {  }
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    bundles:
+      home: home
+    negate: true
+    context_mapping:
+      node: '@node.node_route_context:node'

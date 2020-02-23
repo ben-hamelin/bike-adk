@@ -1,19 +1,26 @@
-<div class="promo-slider__ind-element">
+{#
+<!--Find a Ride/Full Width Promo-->
+<!--Default shows image from mobile up. If needed appended "no-image-mobile" tag can remove mobile image-->
+<!--Default green background from mobile up. If needed appended "white-mobile-bg" tag will flip color and styles-->
+#}
+<section class="panel__full no-image-mobile sequence-anim-parent">
 
-  <div class="promo-slider__ind-element__info">
-    <div class="globalWidth">
+  <!--Background Image-->
+  <div class="panel__full__image">
+    {{ content.field_image }}
+  </div>
+  <!--END Background Image-->
 
-      <div class="promo-slider__ind-element__info--wrapper">
-        <h2>{{ content.field_title }}</h2>
-        <div class="promo-slider__ind-element__info__date">{{ content.field_sub_title }}</div>
-        {{ content.field_link }}
-      </div>
+  <div class="globalWidth">
+    <!--Default position is top... can use --bottom or --center to respostion depending on content need-->
+    <div class="panel__full__caption panel__full__caption--center sequence-anim-item fade-up-in">
+
+      <h2>{{ content.field_title }}</h2>
+
+      {{ content.field_link }}
 
     </div>
   </div>
 
-  <picture>
-    {{ content.field_image }}
-  </picture>
-
-</div>
+</section>
+<!--END Find a Ride/Full Width Promo-->

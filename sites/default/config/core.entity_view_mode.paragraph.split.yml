@@ -1,0 +1,10 @@
+uuid: 4e296c21-9c94-47b6-aa47-4007d6a025c5
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.split
+label: Split
+targetEntityType: paragraph
+cache: true
