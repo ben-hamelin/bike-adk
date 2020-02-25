@@ -6693,7 +6693,7 @@ readers do not read off random characters that represent icons */
 */
 /*****************************************
 
-01 - GENERAL      
+01 - GENERAL
 
 *****************************************/
 .accessibility-hidden {
@@ -6706,7 +6706,7 @@ readers do not read off random characters that represent icons */
 
 /*****************************************
 
-02 - MOBILE BTN TRIGGER      
+02 - MOBILE BTN TRIGGER
 
 *****************************************/
 .mobileBtnWrapper {
@@ -6776,7 +6776,7 @@ readers do not read off random characters that represent icons */
 
 /*****************************************
 
-03 - BASE STYLE      
+03 - BASE STYLE
 
 *****************************************/
 ul.adwMenu {
@@ -6897,12 +6897,12 @@ ul.adwMenu {
 nav {
   /*****************************************
 
-04 - MAIN NAV (horizontal desktop)      
+04 - MAIN NAV (horizontal desktop)
 
 *****************************************/
   /*****************************************
 
-05 - SIDEBAR NAV (always vertical)      
+05 - SIDEBAR NAV (always vertical)
 
 *****************************************/ }
   nav#mainMenu {
@@ -7273,7 +7273,7 @@ main {
 .fancybox-bg {
   background: #246f80 !important; }
 
-/* -------------------------------- 
+/* --------------------------------
 
 Base Styles
 
@@ -8329,7 +8329,7 @@ h4 {
 li {
   font-size: 1rem; }
 
-/* -------------------------------- 
+/* --------------------------------
 
 Spacing
 
@@ -9823,9 +9823,9 @@ Sponsor Grid Section
         opacity: 1; }
         @media only screen and (min-width: 1000px) {
           .panel__sponsor__wrapper a img {
-            opacity: .3; } }
+            opacity: 1; } }
       .panel__sponsor__wrapper a:hover img {
-        opacity: 1; }
+        opacity: .4; }
 
 /*
 ----------------------
