@@ -10,6 +10,7 @@ dependencies:
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
     - field.field.node.signature_events.field_gallery
+    - field.field.node.signature_events.field_offsite_registration_link
     - field.field.node.signature_events.field_panels
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
@@ -84,6 +85,14 @@ content:
       image_link: ''
     third_party_settings: {  }
     type: image
+    region: content
+  field_offsite_registration_link:
+    weight: 114
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
     region: content
   field_panels:
     weight: 104

@@ -11,6 +11,7 @@ dependencies:
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
     - field.field.node.signature_events.field_gallery
+    - field.field.node.signature_events.field_offsite_registration_link
     - field.field.node.signature_events.field_panels
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
@@ -45,6 +46,7 @@ hidden:
   field_faqs: true
   field_featured_image: true
   field_gallery: true
+  field_offsite_registration_link: true
   field_panels: true
   field_registration_embed: true
   field_routes: true
