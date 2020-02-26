@@ -17,12 +17,42 @@ $settings['container_yamls'][] = __DIR__ . '/services.yml';
 include __DIR__ . "/settings.pantheon.php";
 
 
+function isSecure() {
+  return
+    (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' && $_SERVER['HTTPS'] !== 'OFF')
+    || $_SERVER['SERVER_PORT'] == 443;
+}
+
 
 // Redirect the no access items to the root.
 if (0 === strpos($_SERVER['REQUEST_URI'], '/no-full-display')) {
   header('HTTP/1.0 301 Moved Permanently');
   header('Location: /');
   exit();
+}
+
+
+// Require www.
+if (isset($_SERVER['PANTHEON_ENVIRONMENT']) &&
+  ($_SERVER['PANTHEON_ENVIRONMENT'] === 'live') &&
+  // Check if Drupal or WordPress is running via command line
+  (php_sapi_name() != "cli")) {
+  if ($_SERVER['HTTP_HOST'] == 'bikeadirondacks.com') {
+    header('HTTP/1.0 301 Moved Permanently');
+    header('Location: https://www.bikeadirondacks.com'. $_SERVER['REQUEST_URI']);
+    exit();
+  }
+}
+
+// force secure
+if (defined('PANTHEON_ENVIRONMENT')) {
+  if (PANTHEON_ENVIRONMENT == 'live') {
+    if (php_sapi_name() != "cli" && !isSecure()) {
+      header('HTTP/1.0 301 Moved Permanently');
+      header('Location: https://www.bikeadirondacks.com' . $_SERVER['REQUEST_URI']);
+      exit();
+    }
+  }
 }
 
 /**
