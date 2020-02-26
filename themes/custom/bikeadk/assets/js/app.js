@@ -44,9 +44,13 @@
         if (e.target.parentElement.classList != null) {
           if (e.target.parentElement.classList.toString().indexOf('road') !== -1) {
             chooseType('road');
+            // clear the checkboxes
+            jQuery('input.form-checkbox').prop('checked',false);
           }
           else if (e.target.parentElement.classList.toString().indexOf('gravel') !== -1) {
             chooseType('mountain');
+            // clear the checkboxes
+            jQuery('input.form-checkbox').prop('checked',false);
           }
         }
         $(this).toggleClass("open");
@@ -67,6 +71,8 @@
         $(".ride--gravel").removeClass("hide");
         $(".ride--gravel").addClass("open");
         chooseType('mountain');
+        // clear the checkboxes
+        jQuery('input.form-checkbox').prop('checked',false);
       })
     })
 
@@ -80,6 +86,8 @@
         $(".ride--road").removeClass("hide");
         $(".ride--road").addClass("open");
         chooseType('road');
+        // clear the checkboxes
+        jQuery('input.form-checkbox').prop('checked',false);
       })
     })
 
