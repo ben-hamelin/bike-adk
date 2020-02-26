@@ -5,7 +5,7 @@
   jQuery(document).ready(function(){
     "use strict";
 
-    $('.panel__feat-event-row__wrapper').slick({
+    jQuery('.panel__feat-event-row__wrapper').slick({
       dots: false,
       speed: 300,
       slidesToShow: 1,
@@ -40,6 +40,17 @@
         }
       ]
     });
+
+    // Move the button
+    var itm = document.getElementById("edit-submit-find-a-ride");
+
+    var cln = itm.cloneNode(true);
+    var cln2 = itm.cloneNode(true);
+    cln2.id = "edit-submit-find-a-ride2";
+
+    document.getElementById("edit-field-tags-target-id-1--wrapper").appendChild(cln);
+    document.getElementById("edit-tags--wrapper").appendChild(cln2);
+    itm.remove();
 
   });
 

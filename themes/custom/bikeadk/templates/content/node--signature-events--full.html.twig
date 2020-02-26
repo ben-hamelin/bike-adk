@@ -155,7 +155,11 @@
 
             <!--Tab: Registration-->
             <div class="tab__content" id="tab__3" role="tabpanel">
-              {{ content.field_registration_embed }}
+            {% if remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim != '' %}
+              Register online at <a href="{{ remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim }}" title="Online Event Registration" class="brand-button" target="_blank">{{ content.field_offsite_registration_link }}</a>
+              {% else %}
+                {{ content.field_registration_embed }}
+            {% endif %}
             </div>
             <!--END Tab: Registration-->
 

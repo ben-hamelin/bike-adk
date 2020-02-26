@@ -148,3 +148,7 @@ footer h3 {
 #tab__4 {
   min-height: 575px;
 }
+
+#views-exposed-form-find-a-ride-page-1 fieldset {
+  margin: 5em;
+}

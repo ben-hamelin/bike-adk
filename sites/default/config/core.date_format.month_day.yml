@@ -1,0 +1,8 @@
+uuid: 2bd3dafa-c45d-47da-8d2e-4d2fb0aba802
+langcode: en
+status: true
+dependencies: {  }
+id: month_day
+label: 'Month Day'
+locked: false
+pattern: 'F j'
