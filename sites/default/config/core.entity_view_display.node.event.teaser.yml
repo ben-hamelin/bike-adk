@@ -6,6 +6,7 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.event.body
     - field.field.node.event.field_date
+    - field.field.node.event.field_end_date
     - field.field.node.event.field_featured_image
     - field.field.node.event.field_promoted
     - field.field.node.event.field_tags
@@ -35,6 +36,7 @@ content:
     region: content
 hidden:
   field_date: true
+  field_end_date: true
   field_featured_image: true
   field_promoted: true
   field_tags: true

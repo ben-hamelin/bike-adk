@@ -26,8 +26,6 @@ div.form-item-field-type {
   display: none;
 }
 
-
-
 .panel-split-promo__ind-item__caption__inner a {
   display: inline-block;
   border: 2px solid #246F80;
@@ -51,7 +49,7 @@ div.form-item-field-type {
   color: #246F80 !important;
   text-decoration: none !important; }
 
-.panel-split-promo__ind-item__caption__inner a--gold,
+.panel__full__caption a,
 #mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit {
   display: inline-block;
   border: none;
@@ -71,74 +69,15 @@ div.form-item-field-type {
   width: -moz-fit-content;
   width: fit-content;
   text-decoration: none !important; }
-.panel-split-promo__ind-item__caption__inner a--gold:hover,
+.panel-split-promo__ind-item__caption__inner a:hover,
+.panel__full__caption a:hover,
 #mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit:hover {
   background: #f6f6f6;
   border: none;
   color: #BC904A !important;
   text-decoration: none !important; }
 
-.panel-split-promo__ind-item__caption__inner a--arrow {
-  display: inline-block;
-  border: none;
-  position: relative;
-  font-family: "trade-gothic-next-condensed", sans-serif !important;
-  color: #246F80;
-  -webkit-transition: all .2s ease-in-out;
-  transition: all .2s ease-in-out;
-  font-size: 18px;
-  text-decoration: none !important; }
-.panel-split-promo__ind-item__caption__inner a--arrow:after {
-  position: absolute;
-  -webkit-transition: all .2s ease-in-out;
-  transition: all .2s ease-in-out;
-  content: '\f178';
-  font-family: 'Font Awesome 5 Pro';
-  font-weight: 300;
-  -webkit-font-smoothing: antialiased;
-  display: inline-block;
-  font-style: normal;
-  font-variant: normal;
-  text-rendering: auto;
-  line-height: 1;
-  margin-left: 10px; }
-.panel-split-promo__ind-item__caption__inner a--arrow:hover {
-  color: #BC904A;
-  text-decoration: underline; }
-.panel-split-promo__ind-item__caption__inner a--arrow:hover:after {
-  margin-left: 20px;
-  color: #BC904A; }
 
-.panel-split-promo__ind-item__caption__inner a--arrow--rev {
-  display: inline-block;
-  border: none;
-  position: relative;
-  font-family: "trade-gothic-next-condensed", sans-serif !important;
-  color: #FFFFFF;
-  -webkit-transition: all .2s ease-in-out;
-  transition: all .2s ease-in-out;
-  font-size: 18px; }
-.panel-split-promo__ind-item__caption__inner a--arrow--rev:after {
-  position: absolute;
-  -webkit-transition: all .2s ease-in-out;
-  transition: all .2s ease-in-out;
-  content: '\f178';
-  font-family: 'Font Awesome 5 Pro';
-  font-weight: 300;
-  -webkit-font-smoothing: antialiased;
-  display: inline-block;
-  font-style: normal;
-  font-variant: normal;
-  text-rendering: auto;
-  line-height: 1;
-  top: 7px;
-  margin-left: 10px; }
-.panel-split-promo__ind-item__caption__inner a--arrow--rev:hover {
-  color: #FFFFFF;
-  text-decoration: underline; }
-.panel-split-promo__ind-item__caption__inner a--arrow--rev:hover:after {
-  margin-left: 20px;
-  color: #BC904A; }
 
 footer h2,
 footer h3 {

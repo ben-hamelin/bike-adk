@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.event.body
     - field.field.node.event.field_date
+    - field.field.node.event.field_end_date
     - field.field.node.event.field_featured_image
     - field.field.node.event.field_promoted
     - field.field.node.event.field_tags
@@ -31,6 +32,15 @@ content:
     region: content
   field_date:
     weight: 106
+    label: above
+    settings:
+      format_type: medium
+      timezone_override: ''
+    third_party_settings: {  }
+    type: datetime_default
+    region: content
+  field_end_date:
+    weight: 110
     label: above
     settings:
       format_type: medium

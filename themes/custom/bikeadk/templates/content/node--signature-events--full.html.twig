@@ -212,6 +212,7 @@
   </div>
   <!--END Event Tabs-->
 
+  {% if remove_comments(strip_tags(content.field_sponsors|render))|trim != '' %}
   <!--Sponsors-->
   <section class="panel__sponsor">
     <div class="globalWidth">
@@ -225,7 +226,7 @@
 
       </div>
       <!--END Sponsor Wrapper-->
-
+{% endif %}
 
     </div>
   </section>

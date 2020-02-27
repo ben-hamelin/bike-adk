@@ -1,0 +1,21 @@
+uuid: 29455033-0ca0-4aa6-97ad-27ca26994bb9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_end_date
+    - node.type.event
+  module:
+    - datetime
+id: node.event.field_end_date
+field_name: field_end_date
+entity_type: node
+bundle: event
+label: 'End Date'
+description: "Enter the last day of this event. This field is used in display, and also triggers the event to drop out of the area event search.\r\nIf start and end date are the same, only one will be shown."
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

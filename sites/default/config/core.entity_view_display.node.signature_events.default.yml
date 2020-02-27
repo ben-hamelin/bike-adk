@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.signature_events.body
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
+    - field.field.node.signature_events.field_end_date
     - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
@@ -45,6 +46,15 @@ content:
     region: content
   field_date:
     weight: 106
+    label: hidden
+    settings:
+      timezone_override: ''
+      format_type: month_day
+    third_party_settings: {  }
+    type: datetime_default
+    region: content
+  field_end_date:
+    weight: 115
     label: hidden
     settings:
       timezone_override: ''

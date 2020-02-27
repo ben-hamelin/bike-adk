@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.event.body
     - field.field.node.event.field_date
+    - field.field.node.event.field_end_date
     - field.field.node.event.field_featured_image
     - field.field.node.event.field_promoted
     - field.field.node.event.field_tags
@@ -23,7 +24,7 @@ mode: default
 content:
   body:
     type: text_textarea_with_summary
-    weight: 6
+    weight: 5
     settings:
       rows: 9
       summary_rows: 3
@@ -33,18 +34,24 @@ content:
     region: content
   created:
     type: datetime_timestamp
-    weight: 5
+    weight: 4
     region: content
     settings: {  }
     third_party_settings: {  }
   field_date:
-    weight: 26
+    weight: 7
+    settings: {  }
+    third_party_settings: {  }
+    type: datetime_default
+    region: content
+  field_end_date:
+    weight: 8
     settings: {  }
     third_party_settings: {  }
     type: datetime_default
     region: content
   field_featured_image:
-    weight: 28
+    weight: 10
     settings:
       progress_indicator: throbber
       preview_image_style: thumbnail
@@ -52,14 +59,14 @@ content:
     type: image_image
     region: content
   field_promoted:
-    weight: 29
+    weight: 11
     settings:
       display_label: true
     third_party_settings: {  }
     type: boolean_checkbox
     region: content
   field_tags:
-    weight: 3
+    weight: 2
     settings: {  }
     third_party_settings: {  }
     type: options_buttons
@@ -71,7 +78,7 @@ content:
     type: options_select
     region: content
   field_website:
-    weight: 27
+    weight: 9
     settings:
       size: 60
       placeholder: ''
@@ -82,7 +89,7 @@ content:
     type: boolean_checkbox
     settings:
       display_label: true
-    weight: 8
+    weight: 6
     region: content
     third_party_settings: {  }
   title:
@@ -95,7 +102,7 @@ content:
     third_party_settings: {  }
   uid:
     type: entity_reference_autocomplete
-    weight: 4
+    weight: 3
     settings:
       match_operator: CONTAINS
       size: 60

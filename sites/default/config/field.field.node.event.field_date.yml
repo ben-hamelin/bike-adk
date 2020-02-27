@@ -11,8 +11,8 @@ id: node.event.field_date
 field_name: field_date
 entity_type: node
 bundle: event
-label: Date
-description: ''
+label: 'Start Date'
+description: 'This is used in display, and also for ordering the events in searches.'
 required: true
 translatable: true
 default_value: {  }
