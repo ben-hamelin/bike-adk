@@ -37,7 +37,7 @@ if (isset($_SERVER['PANTHEON_ENVIRONMENT']) &&
   ($_SERVER['PANTHEON_ENVIRONMENT'] === 'live') &&
   // Check if Drupal or WordPress is running via command line
   (php_sapi_name() != "cli")) {
-  if ($_SERVER['HTTP_HOST'] == 'bikeadirondacks.com') {
+  if ($_SERVER['HTTP_HOST'] != 'www.bikeadirondacks.com') {
     header('HTTP/1.0 301 Moved Permanently');
     header('Location: https://www.bikeadirondacks.com'. $_SERVER['REQUEST_URI']);
     exit();
