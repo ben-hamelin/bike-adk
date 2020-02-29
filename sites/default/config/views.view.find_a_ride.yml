@@ -11,7 +11,7 @@ dependencies:
     - field.storage.node.field_website
     - image.style.600x400
     - node.type.event
-    - node.type.page
+    - node.type.route
     - system.menu.main
     - taxonomy.vocabulary.tags
   content:
@@ -1917,7 +1917,7 @@ display:
           admin_label: ''
           operator: in
           value:
-            page: page
+            route: route
           group: 1
           exposed: false
           expose:
@@ -1967,6 +1967,8 @@ display:
             description: ''
             use_operator: false
             operator: field_tags_target_id_op
+            operator_limit_selection: false
+            operator_list: {  }
             identifier: tags
             required: false
             remember: false
@@ -1976,8 +1978,6 @@ display:
               anonymous: '0'
               administrator: '0'
             reduce: false
-            operator_limit_selection: false
-            operator_list: {  }
           is_grouped: false
           group_info:
             label: ''

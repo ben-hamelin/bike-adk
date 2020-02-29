@@ -1,0 +1,36 @@
+uuid: 1fc860a0-bf4b-4a7f-bdbc-3bd3d03a5f5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.route.body
+    - field.field.node.route.field_featured_image
+    - field.field.node.route.field_registration_embed
+    - field.field.node.route.field_tags
+    - node.type.route
+  module:
+    - text
+    - user
+id: node.route.teaser
+targetEntityType: node
+bundle: route
+mode: teaser
+content:
+  body:
+    label: hidden
+    type: text_summary_or_trimmed
+    weight: 101
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    region: content
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_featured_image: true
+  field_registration_embed: true
+  field_tags: true
