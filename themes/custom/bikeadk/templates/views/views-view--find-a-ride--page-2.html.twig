@@ -30,10 +30,10 @@
  * @see template_preprocess_views_view()
  */
 #}
-
+<div class="globalWidth">
 {% if rows %}
 <!--Event Tabs-->
-<div class="globalWidth">
+
   <div class="tab__section">
     <div class="tab__wrapper">
       <div class="tab__component">
@@ -60,6 +60,8 @@
       </div>
     </div>
   </div>
-</div>
+{% else %}
+  {{ empty }}
 {% endif %}
 
+</div>
