@@ -88,6 +88,7 @@ footer h3 {
   min-height: 575px;
 }
 
-#views-exposed-form-find-a-ride-page-1 fieldset {
+#views-exposed-form-find-a-ride-page-1 fieldset,
+#views-exposed-form-find-a-ride-page-2 fieldset{
   margin: 5em;
 }
