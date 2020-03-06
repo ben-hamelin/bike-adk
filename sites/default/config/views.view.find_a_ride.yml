@@ -1685,18 +1685,6 @@ display:
           1: AND
       exposed_block: true
       sorts:
-        field_promoted_value:
-          id: field_promoted_value
-          table: node__field_promoted
-          field: field_promoted_value
-          relationship: none
-          group_type: group
-          admin_label: ''
-          order: DESC
-          exposed: false
-          expose:
-            label: ''
-          plugin_id: standard
         field_date_value:
           id: field_date_value
           table: node__field_date

@@ -57,6 +57,9 @@
   {{ exposed }}
   {{ attachment_before }}
 
+      {% if rows %}
+      <h2>Complete Calendar</h2>
+      {% endif %}
   {{ rows }}
   {{ empty }}
   {{ pager }}
@@ -81,5 +84,7 @@
 
     </section>
     <!--END Listing-->
-
+  <div class="panel__sponsor__btn" style="margin: 2em;">
+    <a href="mailto:doug@adkbike.com" title="Email Doug">Add your event</a>
+  </div>
 </div>
