@@ -1,0 +1,29 @@
+uuid: 2dad0173-1da5-4413-ab38-c70d13a35590
+langcode: en
+status: true
+dependencies:
+  module:
+    - commerce_cart
+    - ctools
+  theme:
+    - bikeadk
+id: cart
+theme: bikeadk
+region: content
+weight: 0
+provider: null
+plugin: commerce_cart
+settings:
+  id: commerce_cart
+  label: Cart
+  provider: commerce_cart
+  label_display: visible
+  dropdown: false
+visibility:
+  'entity_bundle:commerce_product':
+    id: 'entity_bundle:commerce_product'
+    bundles:
+      shirts: shirts
+    negate: false
+    context_mapping:
+      commerce_product: '@commerce_product.product_route_context:commerce_product'
