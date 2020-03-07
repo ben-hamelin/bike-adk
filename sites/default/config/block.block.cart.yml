@@ -4,7 +4,7 @@ status: true
 dependencies:
   module:
     - commerce_cart
-    - ctools
+    - system
   theme:
     - bikeadk
 id: cart
@@ -20,10 +20,8 @@ settings:
   label_display: visible
   dropdown: false
 visibility:
-  'entity_bundle:commerce_product':
-    id: 'entity_bundle:commerce_product'
-    bundles:
-      shirts: shirts
+  request_path:
+    id: request_path
+    pages: "/shop\r\n/product/*"
     negate: false
-    context_mapping:
-      commerce_product: '@commerce_product.product_route_context:commerce_product'
+    context_mapping: {  }
