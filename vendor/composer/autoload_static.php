@@ -62,6 +62,7 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
             'Symfony\\Component\\ClassLoader\\' => 30,
             'Symfony\\Cmf\\Component\\Routing\\' => 30,
             'Symfony\\Bridge\\PsrHttpMessage\\' => 30,
+            'SquareConnect\\' => 14,
         ),
         'P' => 
         array (
@@ -218,6 +219,10 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         'Symfony\\Bridge\\PsrHttpMessage\\' => 
         array (
             0 => __DIR__ . '/..' . '/symfony/psr-http-message-bridge',
+        ),
+        'SquareConnect\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/square/connect/lib',
         ),
         'Psr\\Log\\' => 
         array (
