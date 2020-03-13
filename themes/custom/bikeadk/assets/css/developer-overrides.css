@@ -92,3 +92,6 @@ footer h3 {
 #views-exposed-form-find-a-ride-page-2 fieldset{
   margin: 5em;
 }
+
+ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; margin-top: 2em; margin-bottom: 2em; width: 80%;}
+.js-pager__items li {display:inline-block; margin-right: 1em;}
