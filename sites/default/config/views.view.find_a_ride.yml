@@ -1004,7 +1004,7 @@ display:
         description: ''
         expanded: false
         parent: ''
-        weight: -49
+        weight: -48
         context: '0'
         menu_name: main
       display_description: ''
@@ -2044,6 +2044,7 @@ display:
         filters: false
         filter_groups: false
         empty: false
+        pager: false
       filters:
         status:
           value: '1'
@@ -2274,6 +2275,10 @@ display:
             value: 'Sorry, we couldn''t find any rides to match your search. '
             format: basic_html
           plugin_id: text
+      pager:
+        type: none
+        options:
+          offset: 0
     cache_metadata:
       max-age: -1
       contexts:
