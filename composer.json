@@ -26,7 +26,9 @@
         "drupal/core-vendor-hardening": "^8.8",
         "drupal/image_widget_crop": "^2.2",
         "drupal/metatag": "^1.11",
-        "drupal/pathauto": "^1.6"
+        "drupal/pathauto": "^1.6",
+        "drupal/recaptcha": "^2.5",
+        "drupal/webform": "^5.8"
     },
     "require-dev": {
     },

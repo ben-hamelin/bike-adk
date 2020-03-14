@@ -10,7 +10,7 @@ dependencies:
 id: cart
 theme: bikeadk
 region: content
-weight: 0
+weight: -3
 provider: null
 plugin: commerce_cart
 settings:
