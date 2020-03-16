@@ -43,6 +43,7 @@ div.form-item-field-type {
   text-transform: uppercase;
   width: auto;
   text-decoration: none !important; }
+
 .panel-split-promo__ind-item__caption__inner a:hover {
   background: #FFFFFF;
   border: 2px solid #246F80;
@@ -69,7 +70,7 @@ div.form-item-field-type {
   width: -moz-fit-content;
   width: fit-content;
   text-decoration: none !important; }
-.panel-split-promo__ind-item__caption__inner a:hover,
+
 .panel__full__caption a:hover,
 #mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit:hover {
   background: #f6f6f6;
@@ -95,3 +96,6 @@ footer h3 {
 
 ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; margin-top: 2em; margin-bottom: 2em; width: 80%;}
 .js-pager__items li {display:inline-block; margin-right: 1em;}
+
+.content-region form {margin-bottom: 2em;}
+.panel-split-promo__ind-item__caption__date {margin-bottom: 1em;}
