@@ -191,7 +191,7 @@ handlers:
     settings:
       states:
         - completed
-      to_mail: doug@bikeadk.com
+      to_mail: fun@bikeadk.com
       to_options: {  }
       cc_mail: ''
       cc_options: {  }
