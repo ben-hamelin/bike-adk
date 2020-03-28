@@ -3,5 +3,5 @@ langcode: en
 status: true
 dependencies: {  }
 formId: webform_submission_contact_node_35_add_form
-captchaType: recaptcha/reCAPTCHA
+captchaType: default
 label: webform-submission-contact-node-35-add-form

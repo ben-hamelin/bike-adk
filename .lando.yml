@@ -1,0 +1,6 @@
+name: bike-adk
+recipe: pantheon
+config:
+  framework: drupal8
+  site: bike-adk
+  id: d97c80c5-4c29-4765-b3b9-124eb689a304
