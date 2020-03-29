@@ -1,0 +1,34 @@
+uuid: 98d6782e-cbcb-472a-ac8b-7131c323094e
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.ride_search.body
+    - field.field.node.ride_search.field_panels
+    - field.field.node.ride_search.field_search_callout
+    - node.type.ride_search
+  module:
+    - text
+    - user
+id: node.ride_search.teaser
+targetEntityType: node
+bundle: ride_search
+mode: teaser
+content:
+  body:
+    label: hidden
+    type: text_summary_or_trimmed
+    weight: 101
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    region: content
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_panels: true
+  field_search_callout: true

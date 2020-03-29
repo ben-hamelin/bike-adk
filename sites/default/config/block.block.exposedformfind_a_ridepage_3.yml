@@ -1,0 +1,23 @@
+uuid: b0ed5759-5c24-424f-b0a2-be554e6131c6
+langcode: en
+status: false
+dependencies:
+  config:
+    - views.view.find_a_ride
+  module:
+    - views
+  theme:
+    - bikeadk
+id: exposedformfind_a_ridepage_3
+theme: bikeadk
+region: search_form
+weight: 0
+provider: null
+plugin: 'views_exposed_filter_block:find_a_ride-page_3'
+settings:
+  id: 'views_exposed_filter_block:find_a_ride-page_3'
+  label: ''
+  provider: views
+  label_display: '0'
+  views_label: ''
+visibility: {  }

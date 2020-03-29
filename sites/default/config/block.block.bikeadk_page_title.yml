@@ -26,6 +26,7 @@ visibility:
       event: event
       home: home
       page: page
+      ride_search: ride_search
       signature_events: signature_events
       sponsors: sponsors
     negate: true

@@ -90,7 +90,8 @@ footer h3 {
 }
 
 #views-exposed-form-find-a-ride-page-1 fieldset,
-#views-exposed-form-find-a-ride-page-2 fieldset{
+#views-exposed-form-find-a-ride-page-2 fieldset,
+#views-exposed-form-find-a-ride-page-3 fieldset {
   margin: 5em;
 }
 
