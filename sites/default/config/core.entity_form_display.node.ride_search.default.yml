@@ -4,10 +4,13 @@ status: true
 dependencies:
   config:
     - field.field.node.ride_search.body
+    - field.field.node.ride_search.field_background_image
     - field.field.node.ride_search.field_panels
     - field.field.node.ride_search.field_search_callout
+    - image.style.thumbnail
     - node.type.ride_search
   module:
+    - image
     - paragraphs
     - path
     - text
@@ -32,6 +35,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_background_image:
+    weight: 26
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+    type: image_image
+    region: content
   field_panels:
     weight: 7
     settings:

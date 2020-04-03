@@ -1,0 +1,38 @@
+uuid: bfd55198-66d8-4cc9-a29b-29c3cc1be171
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_background_image
+    - node.type.ride_search
+  module:
+    - image
+id: node.ride_search.field_background_image
+field_name: field_background_image
+entity_type: node
+bundle: ride_search
+label: 'Background Image'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png jpg jpeg'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: true
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+  handler: 'default:file'
+  handler_settings: {  }
+field_type: image
