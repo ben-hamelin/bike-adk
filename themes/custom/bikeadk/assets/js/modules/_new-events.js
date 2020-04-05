@@ -48,9 +48,14 @@
     var cln2 = itm.cloneNode(true);
     cln2.id = "edit-submit-find-a-ride2";
 
-    document.getElementById("edit-field-tags-target-id-1--wrapper").appendChild(cln);
-    document.getElementById("edit-tags--wrapper").appendChild(cln2);
-    itm.remove();
+    if (jQuery("edit-field-tags-target-id-1--wrapper").length) {
+      document.getElementById("edit-field-tags-target-id-1--wrapper").appendChild(cln);
+      document.getElementById("edit-tags--wrapper").appendChild(cln2);
+      itm.remove();
+    }
+    else if (jQuery("dd fieldset.form-wrapper").length) {
+      document.getElementById(jQuery("dd fieldset.form-wrapper").attr('id')).appendChild(itm);
+    }
 
   });
 

@@ -90,10 +90,25 @@ footer h3 {
 }
 
 #views-exposed-form-find-a-ride-page-1 fieldset,
-#views-exposed-form-find-a-ride-page-2 fieldset,
-#views-exposed-form-find-a-ride-page-3 fieldset {
+#views-exposed-form-find-a-ride-page-2 fieldset {
   margin: 5em;
 }
+
+
+#views-exposed-form-find-a-ride-page-3 fieldset,
+#views-exposed-form-find-a-ride-page-4 fieldset,
+#views-exposed-form-find-a-ride-page-5 fieldset{
+  margin: 2em;
+}
+
+
+#views-exposed-form-find-a-ride-page-3 fieldset label,
+#views-exposed-form-find-a-ride-page-4 fieldset label,
+#views-exposed-form-find-a-ride-page-5 fieldset label{
+  color: #55555B;
+}
+
+
 
 ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; margin-top: 2em; margin-bottom: 2em; width: 80%;}
 .js-pager__items li {display:inline-block; margin-right: 1em;}

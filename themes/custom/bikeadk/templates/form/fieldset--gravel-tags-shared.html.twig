@@ -31,7 +31,7 @@
 
 
 
-<dt class="ride--gravel">
+<dt class="ride--gravel clickable">
   <!--Gravel Bike-->
   <svg x="0px" y="0px" viewBox="0 0 169.2 100.3">
     <path d="M136.1,33.9c-5,0-9.9,1.1-14.4,3.3l-9.2-19.9l0,0l-1.2-2.6l0,0l-1.8-3.9l4.7-0.9l-0.7-2
@@ -64,10 +64,7 @@
       required ? 'form-required',
     ]
   %}
-  {#  Always wrap fieldset legends in a SPAN for CSS positioning. #}
-  <legend{{ legend.attributes }}>
-    <span{{ legend_span.attributes.addClass(legend_span_classes) }}>{{ legend.title }}</span>
-  </legend>
+
   <div class="fieldset-wrapper">
     {% if errors %}
       <div>

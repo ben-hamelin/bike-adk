@@ -39,7 +39,7 @@
     /* Sticky Navigation
     -------------------------------------------------------------------*/
     $(function(){
-      $("dt").click(function(e){
+      $("dt.clickable").click(function(e){
         // Figure out road vs mtn
         if (e.target.parentElement.classList != null) {
           if (e.target.parentElement.classList.toString().indexOf('road') !== -1) {
