@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.ride_search.field_background_image
     - field.field.node.ride_search.field_panels
     - field.field.node.ride_search.field_search_callout
+    - field.field.node.ride_search.field_search_type
     - node.type.ride_search
   module:
     - text
@@ -34,3 +35,4 @@ hidden:
   field_background_image: true
   field_panels: true
   field_search_callout: true
+  field_search_type: true

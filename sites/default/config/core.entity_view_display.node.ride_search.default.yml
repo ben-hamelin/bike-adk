@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.ride_search.field_background_image
     - field.field.node.ride_search.field_panels
     - field.field.node.ride_search.field_search_callout
+    - field.field.node.ride_search.field_search_type
     - image.style.1440x1000
     - node.type.ride_search
   module:
@@ -46,6 +47,14 @@ content:
     region: content
   field_search_callout:
     weight: 103
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+  field_search_type:
+    weight: 105
     label: hidden
     settings:
       link_to_entity: false
