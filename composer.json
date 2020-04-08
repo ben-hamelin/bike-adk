@@ -28,6 +28,7 @@
         "drupal/metatag": "^1.11",
         "drupal/pathauto": "^1.6",
         "drupal/recaptcha": "^2.5",
+        "drupal/redirect": "^1.5",
         "drupal/webform": "^5.8"
     },
     "require-dev": {
