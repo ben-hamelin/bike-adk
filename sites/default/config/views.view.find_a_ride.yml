@@ -395,7 +395,7 @@ display:
       relationships: {  }
       arguments: {  }
       display_extenders: {  }
-      use_ajax: true
+      use_ajax: false
     cache_metadata:
       max-age: -1
       contexts:
@@ -413,7 +413,8 @@ display:
     display_title: 'Promoted Events'
     position: 1
     display_options:
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender: {  }
       display_description: ''
       title: 'Area Events'
       defaults:
@@ -979,7 +980,8 @@ display:
     display_title: 'Area Events'
     position: 1
     display_options:
-      display_extenders: {  }
+      display_extenders:
+        metatag_display_extender: {  }
       path: search/area-events
       menu:
         type: normal
@@ -999,6 +1001,7 @@ display:
         filter_groups: false
         sorts: false
         exposed_form: false
+        use_ajax: false
       fields:
         title:
           id: title
@@ -1736,6 +1739,7 @@ display:
                   is_secondary: false
                 select_all_none: false
                 select_all_none_nested: false
+      use_ajax: true
     cache_metadata:
       max-age: -1
       contexts:
@@ -2356,7 +2360,7 @@ display:
     display_options:
       display_extenders:
         metatag_display_extender: {  }
-      path: search/find-ride-road
+      path: find-ride/road
       menu:
         type: none
         title: 'Area Events'
@@ -2845,7 +2849,7 @@ display:
     display_options:
       display_extenders:
         metatag_display_extender: {  }
-      path: search/find-ride-gravel
+      path: find-ride/gravel
       menu:
         type: none
         title: 'Area Events'
@@ -3334,7 +3338,7 @@ display:
     display_options:
       display_extenders:
         metatag_display_extender: {  }
-      path: search/find-ride-mtn
+      path: find-ride/mountain
       menu:
         type: none
         title: 'Area Events'

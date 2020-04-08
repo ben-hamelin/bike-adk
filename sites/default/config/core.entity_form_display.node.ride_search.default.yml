@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.ride_search.field_background_image
     - field.field.node.ride_search.field_panels
     - field.field.node.ride_search.field_search_callout
+    - field.field.node.ride_search.field_search_type
     - image.style.thumbnail
     - node.type.ride_search
   module:
@@ -63,6 +64,14 @@ content:
     region: content
   field_search_callout:
     weight: 1
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
+    region: content
+  field_search_type:
+    weight: 27
     settings:
       size: 60
       placeholder: ''
