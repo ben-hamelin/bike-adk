@@ -30,7 +30,15 @@
  * @see template_preprocess_views_view()
  */
 #}
-<div class="globalWidth">
+{%
+  set classes = [
+  dom_id ? 'js-view-dom-id-' ~ dom_id,
+  'globalWidth'
+]
+%}
+
+<div{{ attributes.addClass(classes) }}>
+
   {% if rows %}
     <!--Event Tabs-->
 

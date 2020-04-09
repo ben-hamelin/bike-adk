@@ -48,7 +48,7 @@
     var cln2 = itm.cloneNode(true);
     cln2.id = "edit-submit-find-a-ride2";
 
-    if (jQuery("edit-field-tags-target-id-1--wrapper").length) {
+    if (jQuery("#edit-field-tags-target-id-1--wrapper").length) {
       document.getElementById("edit-field-tags-target-id-1--wrapper").appendChild(cln);
       document.getElementById("edit-tags--wrapper").appendChild(cln2);
       itm.remove();

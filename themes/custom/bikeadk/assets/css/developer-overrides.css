@@ -115,3 +115,7 @@ ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; m
 
 .content-region form {margin-bottom: 2em;}
 .panel-split-promo__ind-item__caption__date {margin-bottom: 1em;}
+
+.rideSearchIntro h2 {
+  margin-top: 2em;
+}
