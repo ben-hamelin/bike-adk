@@ -47,6 +47,9 @@ vert-tabs-js:
   version: 1.x
   js:
     assets/js/modules/_vert-tabs.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
 
 event-search:
   version: 1.x
