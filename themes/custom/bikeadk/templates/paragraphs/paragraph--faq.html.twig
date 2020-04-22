@@ -1,12 +1,12 @@
-<!--Question Set-->
-<div class="faq-panel__row">
-  <div class="faq-panel__row_question">
-    <div class="faq-panel__row__letter"><span>Q</span></div>
-    <div class="faq-panel__row__txt">{{ content.field_title }}</div>
+<div class="faq">
+  <h3 class="faq-title">
+    {{ content.field_title }}
+  </h3>
+  <div class="faq-text">
+    {{ content.field_body }}
   </div>
-  <div class="faq-panel__row_answer">
-    <div class="faq-panel__row__letter"><span>A</span></div>
-    <div class="faq-panel__row__txt">{{ content.field_body }}</div>
-  </div>
+  <button class="faq-toggle">
+    <i class="fas fa-chevron-down"></i>
+    <i class="fas fa-times"></i>
+  </button>
 </div>
-<!--END Question Set-->

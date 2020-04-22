@@ -218,6 +218,15 @@ window.addEventListener("load", function() {
 });
 
 
+//FAQ
+const toggles = document.querySelectorAll('.faq-toggle');
+
+toggles.forEach(toggle => {
+  toggle.addEventListener('click', () => {
+    toggle.parentNode.classList.toggle('active');
+  });
+});
+
 //Aria assignments
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
