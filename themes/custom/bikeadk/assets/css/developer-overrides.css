@@ -123,3 +123,7 @@ ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; m
 .panel__feat-event-row {
   padding-top: 2em;
 }
+
+.panel__sponsor__wrapper a img {
+  opacity: 1;
+}
