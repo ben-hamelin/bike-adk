@@ -840,33 +840,30 @@
     },
     {
         "name": "drupal/better_exposed_filters",
-        "version": "4.0.0-alpha1",
-        "version_normalized": "4.0.0.0-alpha1",
+        "version": "4.0.0-beta1",
+        "version_normalized": "4.0.0.0-beta1",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/better_exposed_filters.git",
-            "reference": "8.x-4.0-alpha1"
+            "reference": "8.x-4.0-beta1"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.x-4.0-alpha1.zip",
-            "reference": "8.x-4.0-alpha1",
-            "shasum": "d95e24390fb44bb2f6f0de515dee0b5975499fb9"
+            "url": "https://ftp.drupal.org/files/projects/better_exposed_filters-8.x-4.0-beta1.zip",
+            "reference": "8.x-4.0-beta1",
+            "shasum": "16eccfd4356e8d281d4e54a1358af17e065454a5"
         },
         "require": {
             "drupal/core": "^8 || ^9"
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-4.x": "4.x-dev"
-            },
             "drupal": {
-                "version": "8.x-4.0-alpha1",
-                "datestamp": "1572828784",
+                "version": "8.x-4.0-beta1",
+                "datestamp": "1587154928",
                 "security-coverage": {
                     "status": "not-covered",
-                    "message": "Alpha releases are not covered by Drupal security advisories."
+                    "message": "Beta releases are not covered by Drupal security advisories."
                 }
             }
         },
@@ -1083,23 +1080,23 @@
     },
     {
         "name": "drupal/commerce",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/commerce.git",
-            "reference": "8.x-2.16"
+            "reference": "8.x-2.17"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/commerce-8.x-2.16.zip",
-            "reference": "8.x-2.16",
-            "shasum": "9c3297f4f18d1276bd76d2129aac3b4476dc5db5"
+            "url": "https://ftp.drupal.org/files/projects/commerce-8.x-2.17.zip",
+            "reference": "8.x-2.17",
+            "shasum": "b2f5014092a58f9384d3d13e1c059d13f0c1cbbf"
         },
         "require": {
             "commerceguys/intl": "^1.0.0",
             "drupal/address": "^1.7",
-            "drupal/core": "^8.7",
+            "drupal/core": "^8.7.7 || ^9",
             "drupal/entity": "^1.0-rc2",
             "drupal/entity_reference_revisions": "~1.0",
             "drupal/inline_entity_form": "^1.0-rc1",
@@ -1124,12 +1121,9 @@
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1576076720",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1167,21 +1161,18 @@
     },
     {
         "name": "drupal/commerce_number_pattern",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "require": {
             "drupal/commerce": "self.version",
             "drupal/commerce_store": "*",
-            "drupal/core": "~8.0"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "type": "metapackage",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1582923355",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1218,26 +1209,23 @@
     },
     {
         "name": "drupal/commerce_order",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "require": {
             "drupal/commerce": "self.version",
             "drupal/commerce_number_pattern": "*",
             "drupal/commerce_price": "*",
             "drupal/commerce_store": "*",
-            "drupal/core": "*",
+            "drupal/core": "^8.7.7 || ^9",
             "drupal/entity_reference_revisions": "*",
             "drupal/profile": "*",
             "drupal/state_machine": "*"
         },
         "type": "metapackage",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1582923355",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1274,22 +1262,19 @@
     },
     {
         "name": "drupal/commerce_payment",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "require": {
             "drupal/commerce": "self.version",
             "drupal/commerce_order": "*",
-            "drupal/core": "*",
+            "drupal/core": "^8.7.7 || ^9",
             "drupal/entity_reference_revisions": "*"
         },
         "type": "metapackage",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1582923355",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1326,20 +1311,17 @@
     },
     {
         "name": "drupal/commerce_price",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "require": {
             "drupal/commerce": "self.version",
-            "drupal/core": "~8.0"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "type": "metapackage",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1582923355",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1444,21 +1426,18 @@
     },
     {
         "name": "drupal/commerce_store",
-        "version": "2.16.0",
-        "version_normalized": "2.16.0.0",
+        "version": "2.17.0",
+        "version_normalized": "2.17.0.0",
         "require": {
             "drupal/commerce": "self.version",
             "drupal/commerce_price": "*",
-            "drupal/core": "*"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "type": "metapackage",
         "extra": {
-            "branch-alias": {
-                "dev-2.x": "2.x-dev"
-            },
             "drupal": {
-                "version": "8.x-2.16",
-                "datestamp": "1582923355",
+                "version": "8.x-2.17",
+                "datestamp": "1582923518",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1495,17 +1474,17 @@
     },
     {
         "name": "drupal/core",
-        "version": "8.8.1",
-        "version_normalized": "8.8.1.0",
+        "version": "8.8.5",
+        "version_normalized": "8.8.5.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core.git",
-            "reference": "d339279f4c4b89477e0f4a8b775eb5dcb86b3087"
+            "reference": "e22cfc3adf1dac7a92452287a7d8602f3c27b68f"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core/zipball/d339279f4c4b89477e0f4a8b775eb5dcb86b3087",
-            "reference": "d339279f4c4b89477e0f4a8b775eb5dcb86b3087",
+            "url": "https://api.github.com/repos/drupal/core/zipball/e22cfc3adf1dac7a92452287a7d8602f3c27b68f",
+            "reference": "e22cfc3adf1dac7a92452287a7d8602f3c27b68f",
             "shasum": ""
         },
         "require": {
@@ -1671,7 +1650,7 @@
             "drupal/workflows": "self.version",
             "drupal/workspaces": "self.version"
         },
-        "time": "2019-12-18T10:34:03+00:00",
+        "time": "2020-04-02T19:01:19+00:00",
         "type": "drupal-core",
         "extra": {
             "drupal-scaffold": {
@@ -1727,17 +1706,17 @@
     },
     {
         "name": "drupal/core-composer-scaffold",
-        "version": "8.8.1",
-        "version_normalized": "8.8.1.0",
+        "version": "8.8.5",
+        "version_normalized": "8.8.5.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core-composer-scaffold.git",
-            "reference": "dca4b123a638d78bf77719632993e920de6cc426"
+            "reference": "4825cb5234c28dff79ad298db582dfb23ff4ca59"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/dca4b123a638d78bf77719632993e920de6cc426",
-            "reference": "dca4b123a638d78bf77719632993e920de6cc426",
+            "url": "https://api.github.com/repos/drupal/core-composer-scaffold/zipball/4825cb5234c28dff79ad298db582dfb23ff4ca59",
+            "reference": "4825cb5234c28dff79ad298db582dfb23ff4ca59",
             "shasum": ""
         },
         "require": {
@@ -1750,7 +1729,7 @@
         "require-dev": {
             "composer/composer": "^1.8@stable"
         },
-        "time": "2019-10-09T02:55:24+00:00",
+        "time": "2020-03-10T10:15:17+00:00",
         "type": "composer-plugin",
         "extra": {
             "class": "Drupal\\Composer\\Plugin\\Scaffold\\Plugin",
@@ -1776,24 +1755,24 @@
     },
     {
         "name": "drupal/core-project-message",
-        "version": "8.8.1",
-        "version_normalized": "8.8.1.0",
+        "version": "8.8.5",
+        "version_normalized": "8.8.5.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core-project-message.git",
-            "reference": "418988513bafe533d6731650b0067b839eb61fc2"
+            "reference": "10be18c6a401de8e243777de6a74cb45a7ecacad"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core-project-message/zipball/418988513bafe533d6731650b0067b839eb61fc2",
-            "reference": "418988513bafe533d6731650b0067b839eb61fc2",
+            "url": "https://api.github.com/repos/drupal/core-project-message/zipball/10be18c6a401de8e243777de6a74cb45a7ecacad",
+            "reference": "10be18c6a401de8e243777de6a74cb45a7ecacad",
             "shasum": ""
         },
         "require": {
             "composer-plugin-api": "^1.1",
             "php": ">=7.0.8"
         },
-        "time": "2019-11-04T11:12:32+00:00",
+        "time": "2020-02-21T09:36:23+00:00",
         "type": "composer-plugin",
         "extra": {
             "class": "Drupal\\Composer\\Plugin\\ProjectMessage\\MessagePlugin"
@@ -1816,17 +1795,17 @@
     },
     {
         "name": "drupal/core-recommended",
-        "version": "8.8.1",
-        "version_normalized": "8.8.1.0",
+        "version": "8.8.5",
+        "version_normalized": "8.8.5.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core-recommended.git",
-            "reference": "a2215237489ccb456219bd30b26649e6899b6f35"
+            "reference": "7163954903e63ead331de073c83ad769926ad9a1"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core-recommended/zipball/a2215237489ccb456219bd30b26649e6899b6f35",
-            "reference": "a2215237489ccb456219bd30b26649e6899b6f35",
+            "url": "https://api.github.com/repos/drupal/core-recommended/zipball/7163954903e63ead331de073c83ad769926ad9a1",
+            "reference": "7163954903e63ead331de073c83ad769926ad9a1",
             "shasum": ""
         },
         "require": {
@@ -1839,7 +1818,7 @@
             "doctrine/common": "v2.7.3",
             "doctrine/inflector": "v1.2.0",
             "doctrine/lexer": "1.0.2",
-            "drupal/core": "8.8.1",
+            "drupal/core": "8.8.5",
             "easyrdf/easyrdf": "0.9.1",
             "egulias/email-validator": "2.1.11",
             "guzzlehttp/guzzle": "6.3.3",
@@ -1887,7 +1866,7 @@
         "conflict": {
             "webflo/drupal-core-strict": "*"
         },
-        "time": "2019-12-18T10:34:03+00:00",
+        "time": "2020-04-02T19:01:19+00:00",
         "type": "metapackage",
         "notification-url": "https://packagist.org/downloads/",
         "license": [
@@ -1897,24 +1876,24 @@
     },
     {
         "name": "drupal/core-vendor-hardening",
-        "version": "8.8.1",
-        "version_normalized": "8.8.1.0",
+        "version": "8.8.5",
+        "version_normalized": "8.8.5.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core-vendor-hardening.git",
-            "reference": "f08bdad7de04c369b7cf18e642f6d344f4b2dc07"
+            "reference": "1b41da0867c3c9b870db95e94a5adaf4dbbc909b"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core-vendor-hardening/zipball/f08bdad7de04c369b7cf18e642f6d344f4b2dc07",
-            "reference": "f08bdad7de04c369b7cf18e642f6d344f4b2dc07",
+            "url": "https://api.github.com/repos/drupal/core-vendor-hardening/zipball/1b41da0867c3c9b870db95e94a5adaf4dbbc909b",
+            "reference": "1b41da0867c3c9b870db95e94a5adaf4dbbc909b",
             "shasum": ""
         },
         "require": {
             "composer-plugin-api": "^1.1",
             "php": ">=7.0.8"
         },
-        "time": "2019-11-04T10:55:17+00:00",
+        "time": "2020-02-21T09:36:23+00:00",
         "type": "composer-plugin",
         "extra": {
             "class": "Drupal\\Composer\\Plugin\\VendorHardening\\VendorHardeningPlugin"
@@ -1937,21 +1916,21 @@
     },
     {
         "name": "drupal/crop",
-        "version": "2.0.0",
-        "version_normalized": "2.0.0.0",
+        "version": "2.1.0",
+        "version_normalized": "2.1.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/crop.git",
-            "reference": "8.x-2.0"
+            "reference": "8.x-2.1"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/crop-8.x-2.0.zip",
-            "reference": "8.x-2.0",
-            "shasum": "7e948d35f5d8c0a24515d3b7e37391da4d0b19d8"
+            "url": "https://ftp.drupal.org/files/projects/crop-8.x-2.1.zip",
+            "reference": "8.x-2.1",
+            "shasum": "c03541907d59874ca8a81f574258f6c0de8cbdc8"
         },
         "require": {
-            "drupal/core": "^8.7.7 || ^9"
+            "drupal/core": "^8.8 || ^9"
         },
         "type": "drupal-module",
         "extra": {
@@ -1959,8 +1938,8 @@
                 "dev-2.x": "2.x-dev"
             },
             "drupal": {
-                "version": "8.x-2.0",
-                "datestamp": "1578492183",
+                "version": "8.x-2.1",
+                "datestamp": "1585251827",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -1999,30 +1978,27 @@
     },
     {
         "name": "drupal/ctools",
-        "version": "3.2.0",
-        "version_normalized": "3.2.0.0",
+        "version": "3.4.0",
+        "version_normalized": "3.4.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/ctools.git",
-            "reference": "8.x-3.2"
+            "reference": "8.x-3.4"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/ctools-8.x-3.2.zip",
-            "reference": "8.x-3.2",
-            "shasum": "d6da87239b64ba708a5977e7b33b1e009e36b091"
+            "url": "https://ftp.drupal.org/files/projects/ctools-8.x-3.4.zip",
+            "reference": "8.x-3.4",
+            "shasum": "016ca5abb7ac4ca720352a72e8989f3ef0e20539"
         },
         "require": {
-            "drupal/core": "^8.5"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-3.x": "3.x-dev"
-            },
             "drupal": {
-                "version": "8.x-3.2",
-                "datestamp": "1550728386",
+                "version": "8.x-3.4",
+                "datestamp": "1585763383",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -2088,27 +2064,27 @@
         "description": "Provides a number of utility and helper APIs for Drupal developers and site builders.",
         "homepage": "https://www.drupal.org/project/ctools",
         "support": {
-            "source": "http://cgit.drupalcode.org/ctools",
+            "source": "https://git.drupalcode.org/project/ctools",
             "issues": "https://www.drupal.org/project/issues/ctools"
         }
     },
     {
         "name": "drupal/entity",
-        "version": "1.0.0-rc3",
-        "version_normalized": "1.0.0.0-RC3",
+        "version": "1.0.0",
+        "version_normalized": "1.0.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/entity.git",
-            "reference": "8.x-1.0-rc3"
+            "reference": "8.x-1.0"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/entity-8.x-1.0-rc3.zip",
-            "reference": "8.x-1.0-rc3",
-            "shasum": "6b4ccc0231c52ed9594502a0718057f53d98404d"
+            "url": "https://ftp.drupal.org/files/projects/entity-8.x-1.0.zip",
+            "reference": "8.x-1.0",
+            "shasum": "ac359ada43416ca3a8d0e44f2985b0a9fae07625"
         },
         "require": {
-            "drupal/core": "^8.6"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "type": "drupal-module",
         "extra": {
@@ -2116,11 +2092,11 @@
                 "dev-1.x": "1.x-dev"
             },
             "drupal": {
-                "version": "8.x-1.0-rc3",
-                "datestamp": "1559579884",
+                "version": "8.x-1.0",
+                "datestamp": "1582735747",
                 "security-coverage": {
-                    "status": "not-covered",
-                    "message": "RC releases are not covered by Drupal security advisories."
+                    "status": "covered",
+                    "message": "Covered by Drupal's security advisory policy"
                 }
             }
         },
@@ -2159,24 +2135,24 @@
     },
     {
         "name": "drupal/entity_reference_revisions",
-        "version": "1.7.0",
-        "version_normalized": "1.7.0.0",
+        "version": "1.8.0",
+        "version_normalized": "1.8.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/entity_reference_revisions.git",
-            "reference": "8.x-1.7"
+            "reference": "8.x-1.8"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/entity_reference_revisions-8.x-1.7.zip",
-            "reference": "8.x-1.7",
-            "shasum": "4e3b849b0d984cd3c0a4330c9aa4cb16bf1f79f6"
+            "url": "https://ftp.drupal.org/files/projects/entity_reference_revisions-8.x-1.8.zip",
+            "reference": "8.x-1.8",
+            "shasum": "c1279e6c683edc2dbccedba8de1505340c8a62b6"
         },
         "require": {
-            "drupal/core": "~8.0"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "require-dev": {
-            "drupal/diff": "*"
+            "drupal/diff": "1.x-dev"
         },
         "type": "drupal-module",
         "extra": {
@@ -2184,8 +2160,8 @@
                 "dev-1.x": "1.x-dev"
             },
             "drupal": {
-                "version": "8.x-1.7",
-                "datestamp": "1570284187",
+                "version": "8.x-1.8",
+                "datestamp": "1583961846",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -2195,7 +2171,7 @@
         "installation-source": "dist",
         "notification-url": "https://packages.drupal.org/8/downloads",
         "license": [
-            "GPL-2.0-or-later"
+            "GPL-2.0"
         ],
         "authors": [
             {
@@ -2215,7 +2191,7 @@
                 "homepage": "https://www.drupal.org/user/227761"
             }
         ],
-        "description": "Adds a Entity Reference field type with revision support.",
+        "description": "Entity Reference Revisions",
         "homepage": "https://www.drupal.org/project/entity_reference_revisions",
         "support": {
             "source": "https://git.drupalcode.org/project/entity_reference_revisions"
@@ -2223,21 +2199,21 @@
     },
     {
         "name": "drupal/image_widget_crop",
-        "version": "2.2.0",
-        "version_normalized": "2.2.0.0",
+        "version": "2.3.0",
+        "version_normalized": "2.3.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/image_widget_crop.git",
-            "reference": "8.x-2.2"
+            "reference": "8.x-2.3"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/image_widget_crop-8.x-2.2.zip",
-            "reference": "8.x-2.2",
-            "shasum": "0a61cfedc409c5ef448174f26060cd6c291d6a11"
+            "url": "https://ftp.drupal.org/files/projects/image_widget_crop-8.x-2.3.zip",
+            "reference": "8.x-2.3",
+            "shasum": "20f9e98bd6503699576ada6f4fd4c9fd06686361"
         },
         "require": {
-            "drupal/core": "*",
+            "drupal/core": "^8 || ^9",
             "drupal/crop": "^1.0 || ^2.0"
         },
         "require-dev": {
@@ -2245,8 +2221,7 @@
             "drupal/ctools": "3.x-dev",
             "drupal/entity_browser": "1.x-dev",
             "drupal/file_entity": "*",
-            "drupal/inline_entity_form": "*",
-            "drupal/media": "*"
+            "drupal/inline_entity_form": "*"
         },
         "type": "drupal-module",
         "extra": {
@@ -2254,8 +2229,8 @@
                 "dev-2.x": "2.x-dev"
             },
             "drupal": {
-                "version": "8.x-2.2",
-                "datestamp": "1530698921",
+                "version": "8.x-2.3",
+                "datestamp": "1585408029",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -2305,33 +2280,30 @@
     },
     {
         "name": "drupal/inline_entity_form",
-        "version": "1.0.0-rc2",
-        "version_normalized": "1.0.0.0-RC2",
+        "version": "1.0.0-rc3",
+        "version_normalized": "1.0.0.0-RC3",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/inline_entity_form.git",
-            "reference": "8.x-1.0-rc2"
+            "reference": "8.x-1.0-rc3"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/inline_entity_form-8.x-1.0-rc2.zip",
-            "reference": "8.x-1.0-rc2",
-            "shasum": "f56c071ef499c20f0b1d63fa1ea30f06248ee0a4"
+            "url": "https://ftp.drupal.org/files/projects/inline_entity_form-8.x-1.0-rc3.zip",
+            "reference": "8.x-1.0-rc3",
+            "shasum": "f0508db2d64133e2df0af24e7fc914cbb5492211"
         },
         "require": {
-            "drupal/core": "^8.5"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "require-dev": {
             "drupal/entity_reference_revisions": "*"
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-1.x": "1.x-dev"
-            },
             "drupal": {
-                "version": "8.x-1.0-rc2",
-                "datestamp": "1568446684",
+                "version": "8.x-1.0-rc3",
+                "datestamp": "1581640483",
                 "security-coverage": {
                     "status": "not-covered",
                     "message": "RC releases are not covered by Drupal security advisories."
@@ -2393,41 +2365,34 @@
     },
     {
         "name": "drupal/metatag",
-        "version": "1.11.0",
-        "version_normalized": "1.11.0.0",
+        "version": "1.13.0",
+        "version_normalized": "1.13.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/metatag.git",
-            "reference": "8.x-1.11"
+            "reference": "8.x-1.13"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/metatag-8.x-1.11.zip",
-            "reference": "8.x-1.11",
-            "shasum": "9acb04a741d80b4ab468d118a242271169d11f00"
+            "url": "https://ftp.drupal.org/files/projects/metatag-8.x-1.13.zip",
+            "reference": "8.x-1.13",
+            "shasum": "c471d9982a6540fd7baccc94572947923634fb6b"
         },
         "require": {
-            "drupal/core": "*",
+            "drupal/core": "^8 || ^9",
             "drupal/token": "^1.0"
         },
         "require-dev": {
-            "drupal/devel": "^2.0",
             "drupal/metatag_dc": "*",
             "drupal/metatag_open_graph": "*",
-            "drupal/page_manager": "^4.0",
-            "drupal/redirect": "^1.0",
-            "drupal/restui": "^1.0",
-            "drupal/schema_metatag": "^1.0",
-            "drupal/schema_web_page": "*"
+            "drupal/page_manager": "4.x-dev",
+            "drupal/redirect": "1.x-dev"
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-1.x": "1.x-dev"
-            },
             "drupal": {
-                "version": "8.x-1.11",
-                "datestamp": "1576870683",
+                "version": "8.x-1.13",
+                "datestamp": "1587478404",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -2457,8 +2422,9 @@
             "seo"
         ],
         "support": {
-            "source": "http://cgit.drupalcode.org/metatag",
-            "issues": "http://drupal.org/project/issues/metatag"
+            "source": "https://git.drupalcode.org/project/metatag",
+            "issues": "https://www.drupal.org/project/issues/metatag",
+            "docs": "https://www.drupal.org/docs/8/modules/metatag"
         }
     },
     {
@@ -2723,21 +2689,22 @@
     },
     {
         "name": "drupal/state_machine",
-        "version": "1.0.0-rc1",
-        "version_normalized": "1.0.0.0-RC1",
+        "version": "1.0.0",
+        "version_normalized": "1.0.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/state_machine.git",
-            "reference": "8.x-1.0-rc1"
+            "reference": "8.x-1.0"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/state_machine-8.x-1.0-rc1.zip",
-            "reference": "8.x-1.0-rc1",
-            "shasum": "bea94c4def643f60d3134f9c5d8495ddb56c93dd"
+            "url": "https://ftp.drupal.org/files/projects/state_machine-8.x-1.0.zip",
+            "reference": "8.x-1.0",
+            "shasum": "b39ca317ca8d9cd5c9ebcf720a84d44ca697d57f"
         },
         "require": {
-            "drupal/core": "~8.0"
+            "drupal/core": "^8.7.7 || ^9",
+            "php": ">=7.0.8"
         },
         "type": "drupal-module",
         "extra": {
@@ -2745,18 +2712,18 @@
                 "dev-1.x": "1.x-dev"
             },
             "drupal": {
-                "version": "8.x-1.0-rc1",
-                "datestamp": "1542124077",
+                "version": "8.x-1.0",
+                "datestamp": "1582902575",
                 "security-coverage": {
-                    "status": "not-covered",
-                    "message": "RC releases are not covered by Drupal security advisories."
+                    "status": "covered",
+                    "message": "Covered by Drupal's security advisory policy"
                 }
             }
         },
         "installation-source": "dist",
         "notification-url": "https://packages.drupal.org/8/downloads",
         "license": [
-            "GPL-2.0-or-later"
+            "GPL-2.0+"
         ],
         "authors": [
             {
@@ -2813,7 +2780,7 @@
             }
         ],
         "description": "Provides code-driven workflow functionality.",
-        "homepage": "https://www.drupal.org/project/state_machine",
+        "homepage": "http://drupal.org/project/state_machine",
         "support": {
             "source": "https://git.drupalcode.org/project/state_machine"
         }
@@ -2894,21 +2861,21 @@
     },
     {
         "name": "drupal/webform",
-        "version": "5.8.0",
-        "version_normalized": "5.8.0.0",
+        "version": "5.9.0",
+        "version_normalized": "5.9.0.0",
         "source": {
             "type": "git",
             "url": "https://git.drupalcode.org/project/webform.git",
-            "reference": "8.x-5.8"
+            "reference": "8.x-5.9"
         },
         "dist": {
             "type": "zip",
-            "url": "https://ftp.drupal.org/files/projects/webform-8.x-5.8.zip",
-            "reference": "8.x-5.8",
-            "shasum": "32317a9345abae343aa3b014529bbb91a67cc769"
+            "url": "https://ftp.drupal.org/files/projects/webform-8.x-5.9.zip",
+            "reference": "8.x-5.9",
+            "shasum": "fb49b16dd0c421512834fc50c811fa2cd6c48121"
         },
         "require": {
-            "drupal/core": "^8"
+            "drupal/core": "^8.7.7 || ^9"
         },
         "require-dev": {
             "drupal/address": "~1.4",
@@ -2919,14 +2886,14 @@
             "drupal/entity_print": "^2.1",
             "drupal/gnode": "*",
             "drupal/group": "~1.0",
-            "drupal/jsonapi": "~2.0 || ~8.7",
-            "drupal/mailsystem": "4.1",
+            "drupal/mailsystem": "~4.1",
             "drupal/select2": "~1.1",
             "drupal/smtp": "~1.0",
             "drupal/telephone_validation": "^2.2",
             "drupal/token": "~1.3",
             "drupal/webform_access": "*",
             "drupal/webform_attachment": "*",
+            "drupal/webform_devel": "*",
             "drupal/webform_entity_print": "*",
             "drupal/webform_group": "*",
             "drupal/webform_node": "*",
@@ -2936,12 +2903,9 @@
         },
         "type": "drupal-module",
         "extra": {
-            "branch-alias": {
-                "dev-5.x": "5.x-dev"
-            },
             "drupal": {
-                "version": "8.x-5.8",
-                "datestamp": "1579637587",
+                "version": "8.x-5.9",
+                "datestamp": "1584560013",
                 "security-coverage": {
                     "status": "covered",
                     "message": "Covered by Drupal's security advisory policy"
@@ -3005,7 +2969,7 @@
         "description": "Enables the creation of webforms and questionnaires.",
         "homepage": "https://drupal.org/project/webform",
         "support": {
-            "source": "http://cgit.drupalcode.org/webform",
+            "source": "https://git.drupalcode.org/project/webform",
             "issues": "https://www.drupal.org/project/issues/webform?version=8.x",
             "docs": "https://www.drupal.org/docs/8/modules/webform",
             "forum": "https://drupal.stackexchange.com/questions/tagged/webform"

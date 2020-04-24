@@ -1,0 +1,13 @@
+uuid: f0b37017-cf52-49b9-b5e0-42ba3a758ed1
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - commerce_order
+  module:
+    - profile
+id: profile.billing
+label: Billing
+targetEntityType: profile
+cache: true
