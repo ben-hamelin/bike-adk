@@ -127,3 +127,15 @@ ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; m
 .panel__sponsor__wrapper a img {
   opacity: 1;
 }
+
+/* Ben overrides. Some store and cart stuff */
+.cart table,
+#edit-sidebar-order-summary-summary table {
+  width: 100%
+}
+#edit-sidebar-order-summary-summary footer {
+  background: none;
+}
+input.delete-order-item {
+  margin-left: 5%;
+}
