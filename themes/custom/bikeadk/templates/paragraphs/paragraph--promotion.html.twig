@@ -12,14 +12,18 @@
   <!--END Background Image-->
 
   <div class="globalWidth">
+    {% if remove_comments(strip_tags(content.field_title|render))|trim != '' or
+      remove_comments(strip_tags(content.field_sub_title|render))|trim != '' %}
     <!--Default position is top... can use --bottom or --center to respostion depending on content need-->
     <div class="panel__full__caption panel__full__caption--center sequence-anim-item fade-up-in">
 
       <h2>{{ content.field_title }}</h2>
 
+      {{ content.field_sub_title }}
       {{ content.field_link }}
 
     </div>
+    {% endif %}
   </div>
 
 </section>
