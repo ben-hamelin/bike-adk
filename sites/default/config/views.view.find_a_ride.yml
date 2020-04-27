@@ -19,6 +19,7 @@ dependencies:
     - 'taxonomy_term:tags:063f5909-2f75-432e-8b30-e6ada1b37103'
     - 'taxonomy_term:tags:12ee4016-cfaa-4986-9dfb-19f0abb7cc4c'
     - 'taxonomy_term:tags:1522a21b-b310-4c5d-b2a2-7bab74d61e4d'
+    - 'taxonomy_term:tags:2e427fbe-56db-4afd-a499-ce7eb6b575eb'
     - 'taxonomy_term:tags:3c6007df-2621-43a1-8d1e-ce02300e9b50'
     - 'taxonomy_term:tags:4119c3e4-9de4-4f77-946c-12ced979e3ae'
     - 'taxonomy_term:tags:4620db8b-65f2-4a20-90d7-5edb20b5dcdd'
@@ -69,7 +70,7 @@ display:
       exposed_form:
         type: bef
         options:
-          submit_button: Apply
+          submit_button: 'Show me the Rides'
           reset_button: false
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
@@ -82,10 +83,12 @@ display:
             general:
               autosubmit: false
               autosubmit_exclude_textfield: false
+              autosubmit_textfield_delay: 500
               autosubmit_hide: false
               input_required: false
               allow_secondary: false
               secondary_label: 'Advanced options'
+              secondary_open: false
             filter:
               field_tags_target_id:
                 plugin_id: bef
@@ -97,6 +100,7 @@ display:
                   is_secondary: false
                 select_all_none: false
                 select_all_none_nested: false
+                display_inline: 0
       pager:
         type: none
         options:

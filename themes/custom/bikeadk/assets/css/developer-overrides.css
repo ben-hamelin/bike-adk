@@ -102,11 +102,6 @@ footer h3 {
 }
 
 
-#views-exposed-form-find-a-ride-page-3 fieldset label,
-#views-exposed-form-find-a-ride-page-4 fieldset label,
-#views-exposed-form-find-a-ride-page-5 fieldset label{
-  color: #55555B;
-}
 
 
 
@@ -139,3 +134,29 @@ ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; m
 input.delete-order-item {
   margin-left: 5%;
 }
+
+.find-a-ride__panel .find-a-ride__panel__options .card .js-form-type-checkbox {
+  box-sizing: border-box;
+  margin: 5px 0; }
+
+.find-a-ride__panel__form__elements .card .checkbox-container {
+  box-sizing: border-box;
+  margin: 5px 0;
+  margin: 5px 0;
+  flex: 0 0 100%; }
+@media only screen and (min-width: 400px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox {
+    flex: 0 0 50%; } }
+@media only screen and (min-width: 768px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox {
+    flex: 0 0 33.333%; } }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox-container {
+    flex: 0 0 50%; } }
+.find-a-ride__panel__form__elements label {
+  clear: both;
+  padding: 0 0px 0px 40px;
+  font-size: .9rem;
+  color: #FFFFFF;
+  font-weight: 300;
+  display: inline-block; }

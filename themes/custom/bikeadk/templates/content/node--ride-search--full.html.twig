@@ -85,26 +85,19 @@
 <!--END Content Region-->
 <div class="find-a-ride__panel">
 
-  <div class="find-a-ride__panel__message">
-    <h1>{{ content.field_search_callout }}</h1>
-  </div>
-
-  <div class="find-a-ride__panel__options">
-
-    <dl>
-
-      <dt class="ride--road open">
-        <!--Road Bike-->
-      {{ ride_search_form }}
-
-    </dl>
-
+  <div class="find-a-ride__panel__form__image">
     <!--Background Image-->
     <picture>
       {{ content.field_background_image }}
     </picture>
     <!--END Background Image-->
+  </div>
 
+  <div class="find-a-ride__panel__form__elements">
+    <div class="find-a-ride__panel__form__elements__inner">
+      <h1>{{ content.field_search_callout }}</h1>
+      {{ ride_search_form }}
+    </div>
   </div>
 
 </div>
