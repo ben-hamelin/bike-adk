@@ -73,6 +73,6 @@
 
 <!--Ind Sponsor Item-->
 <div class="panel__sponsor__ind-item sequence-anim-item pop-in">
-  <a href="{{ strip_tags(content.field_website)|trim }}" title="" target="_blank"> {{ content.field_logo }}</a>
+  <a href="{{ remove_comments(strip_tags(content.field_website|render))|trim }}" title="" target="_blank"> {{ content.field_logo }}</a>
 </div>
 <!--END Ind Sponsor Item-->
