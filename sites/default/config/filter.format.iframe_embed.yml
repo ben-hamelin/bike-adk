@@ -12,6 +12,6 @@ filters:
     status: true
     weight: -10
     settings:
-      allowed_html: '<iframe src style scrolling width height><div id class data-w data-h data-rid data-activitytype data-maptype data-trailstyle data-controls data-list data-dml data-layers data-z data-lat data-lon data-hideunsanctioned><script src type><a href>'
+      allowed_html: '<iframe src style scrolling width height><div id class data-h data-rid data-activitytype data-maptype data-trailstyle data-controls data-list data-dml data-layers data-z data-lat data-lon data-hideunsanctioned><script src type><a href>'
       filter_html_help: false
       filter_html_nofollow: false
