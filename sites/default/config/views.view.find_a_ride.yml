@@ -398,7 +398,7 @@ display:
       relationships: {  }
       arguments: {  }
       display_extenders: {  }
-      use_ajax: true
+      use_ajax: false
     cache_metadata:
       max-age: -1
       contexts:
@@ -2341,6 +2341,7 @@ display:
         type: perm
         options:
           perm: 'edit any route content'
+      enabled: false
     cache_metadata:
       max-age: -1
       contexts:
