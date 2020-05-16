@@ -160,3 +160,8 @@ input.delete-order-item {
   color: #FFFFFF;
   font-weight: 300;
   display: inline-block; }
+
+nav#mainMenu ul.adwMenu li ul li .openChild {
+  display: inline-block;
+  background: none;
+ }

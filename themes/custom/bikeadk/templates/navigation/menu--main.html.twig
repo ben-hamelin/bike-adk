@@ -40,7 +40,7 @@
         {{ link(item.title, item.url) }}
         {% if item.below %}
           <button class="openChild" aria-expanded="false"><span class="accessibility-hidden">show submenu</span></button>
-          {{ menus.menu_links(item.below, attributes, menu_level + 1,directory) }}
+          {{ menus.menu_links(item.below, attributes, menu_level + 1, directory) }}
         {% endif %}
       </li>
     {% endfor %}
