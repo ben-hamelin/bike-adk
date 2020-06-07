@@ -1,0 +1,24 @@
+diff --git a/modules/tax/commerce_tax.module b/modules/tax/commerce_tax.module
+index b099a096d..bd7e3d63e 100644
+--- a/modules/tax/commerce_tax.module
++++ b/modules/tax/commerce_tax.module
+@@ -54,6 +54,19 @@ function commerce_tax_entity_base_field_info(EntityTypeInterface $entity_type) {
+  * the field editable.
+  */
+ function commerce_tax_field_storage_config_access(FieldStorageConfigInterface $field_storage, $operation) {
++
++  // If the profile module exists, but there are no profiles, allow delete.
++  // @see https://www.drupal.org/project/commerce/issues/3118588
++  if (\Drupal::service('module_handler')->moduleExists('profile')) {
++    $list = \Drupal::entityTypeManager()
++      ->getStorage('profile')
++      ->loadMultiple();
++
++    if (count($list) === 0) {
++      return AccessResult::allowed();
++    }
++  }
++
+   if ($field_storage->id() == 'profile.tax_number' && $operation == 'delete') {
+     return AccessResult::forbidden();
+   }
