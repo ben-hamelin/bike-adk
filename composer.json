@@ -16,7 +16,9 @@
     ],
     "require": {
         "composer/installers": "^1.2",
-        "drupal/better_exposed_filters": "^4.0",
+        "drupal/admin_toolbar": "^2.3",
+        "drupal/allowed_formats": "^1.2",
+        "drupal/better_exposed_filters": "^5.0",
         "drupal/cacheflush": "^1.0",
         "drupal/commerce": "^2.16",
         "drupal/commerce_square": "^1.3",
