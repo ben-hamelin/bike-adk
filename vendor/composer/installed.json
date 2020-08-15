@@ -1642,17 +1642,17 @@
     },
     {
         "name": "drupal/core",
-        "version": "8.8.6",
-        "version_normalized": "8.8.6.0",
+        "version": "8.8.8",
+        "version_normalized": "8.8.8.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core.git",
-            "reference": "a5daf2aa45bbc72da72e1e64d5261f746ffb508c"
+            "reference": "c067109fcdf86184a7c75081fd8f1d81e4e23f56"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core/zipball/a5daf2aa45bbc72da72e1e64d5261f746ffb508c",
-            "reference": "a5daf2aa45bbc72da72e1e64d5261f746ffb508c",
+            "url": "https://api.github.com/repos/drupal/core/zipball/c067109fcdf86184a7c75081fd8f1d81e4e23f56",
+            "reference": "c067109fcdf86184a7c75081fd8f1d81e4e23f56",
             "shasum": ""
         },
         "require": {
@@ -1685,7 +1685,7 @@
             "symfony/console": "~3.4.0",
             "symfony/dependency-injection": "~3.4.26",
             "symfony/event-dispatcher": "~3.4.0",
-            "symfony/http-foundation": "~3.4.27",
+            "symfony/http-foundation": "~3.4.35",
             "symfony/http-kernel": "~3.4.14",
             "symfony/polyfill-iconv": "^1.0",
             "symfony/process": "~3.4.0",
@@ -1818,7 +1818,7 @@
             "drupal/workflows": "self.version",
             "drupal/workspaces": "self.version"
         },
-        "time": "2020-05-20T08:22:02+00:00",
+        "time": "2020-06-17T17:58:48+00:00",
         "type": "drupal-core",
         "extra": {
             "drupal-scaffold": {
@@ -1963,22 +1963,21 @@
     },
     {
         "name": "drupal/core-recommended",
-        "version": "8.8.6",
-        "version_normalized": "8.8.6.0",
+        "version": "8.8.8",
+        "version_normalized": "8.8.8.0",
         "source": {
             "type": "git",
             "url": "https://github.com/drupal/core-recommended.git",
-            "reference": "361d61f272767e0e34f8ac8c7a51e7c14e387714"
+            "reference": "69f4e74170c35f2069baafbbb5b7717fe5ddbb66"
         },
         "dist": {
             "type": "zip",
-            "url": "https://api.github.com/repos/drupal/core-recommended/zipball/361d61f272767e0e34f8ac8c7a51e7c14e387714",
-            "reference": "361d61f272767e0e34f8ac8c7a51e7c14e387714",
+            "url": "https://api.github.com/repos/drupal/core-recommended/zipball/69f4e74170c35f2069baafbbb5b7717fe5ddbb66",
+            "reference": "69f4e74170c35f2069baafbbb5b7717fe5ddbb66",
             "shasum": ""
         },
         "require": {
             "asm89/stack-cors": "1.2.0",
-            "composer/installers": "v1.7.0",
             "composer/semver": "1.5.0",
             "doctrine/annotations": "v1.4.0",
             "doctrine/cache": "v1.6.2",
@@ -1986,7 +1985,7 @@
             "doctrine/common": "v2.7.3",
             "doctrine/inflector": "v1.2.0",
             "doctrine/lexer": "1.0.2",
-            "drupal/core": "8.8.6",
+            "drupal/core": "8.8.8",
             "easyrdf/easyrdf": "0.9.1",
             "egulias/email-validator": "2.1.11",
             "guzzlehttp/guzzle": "6.3.3",
@@ -2034,7 +2033,7 @@
         "conflict": {
             "webflo/drupal-core-strict": "*"
         },
-        "time": "2020-05-20T08:22:02+00:00",
+        "time": "2020-06-17T17:58:48+00:00",
         "type": "metapackage",
         "notification-url": "https://packagist.org/downloads/",
         "license": [
