@@ -192,19 +192,19 @@ handlers:
     settings:
       states:
         - completed
-      to_mail: fun@bikeadk.com
+      to_mail: 'fun@bikeadk.com, ben.hamelin@yahoo.com'
       to_options: {  }
       cc_mail: ''
       cc_options: {  }
       bcc_mail: ''
       bcc_options: {  }
-      from_mail: fun@bikeadk.com
+      from_mail: info@bikeadk.com
       from_options: {  }
       from_name: '[webform_submission:values:name:raw]'
       subject: 'Bike Adirondacks Contact - [webform_submission:values:subject]'
-      body: '[webform_submission:values:message:value]'
+      body: _default
       excluded_elements: {  }
-      ignore_access: false
+      ignore_access: true
       exclude_empty: true
       exclude_empty_checkbox: false
       exclude_attachments: false
@@ -214,7 +214,7 @@ handlers:
       theme_name: ''
       parameters: {  }
       debug: false
-      reply_to: ''
+      reply_to: '[webform_submission:values:email:raw]'
       return_path: ''
       sender_mail: ''
       sender_name: ''

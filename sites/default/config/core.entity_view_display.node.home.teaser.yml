@@ -4,6 +4,10 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.home.field_next
+    - field.field.node.home.field_next_event
+    - field.field.node.home.field_panels
+    - field.field.node.home.field_slideshow
     - node.type.home
   module:
     - user
@@ -17,4 +21,8 @@ content:
     settings: {  }
     third_party_settings: {  }
     region: content
-hidden: {  }
+hidden:
+  field_next: true
+  field_next_event: true
+  field_panels: true
+  field_slideshow: true

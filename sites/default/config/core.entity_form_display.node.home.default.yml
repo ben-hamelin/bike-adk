@@ -3,10 +3,13 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.home.field_next
+    - field.field.node.home.field_next_event
     - field.field.node.home.field_panels
     - field.field.node.home.field_slideshow
     - node.type.home
   module:
+    - datetime
     - paragraphs
 id: node.home.default
 targetEntityType: node
@@ -19,6 +22,22 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_next:
+    weight: 54
+    settings: {  }
+    third_party_settings: {  }
+    type: datetime_default
+    region: content
+  field_next_event:
+    weight: 53
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: entity_reference_autocomplete
+    region: content
   field_panels:
     type: entity_reference_paragraphs
     weight: 4
@@ -60,6 +79,11 @@ content:
       placeholder: ''
       match_limit: 10
     region: content
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden:
   path: true
