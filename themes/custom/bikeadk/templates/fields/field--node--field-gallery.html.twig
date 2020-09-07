@@ -38,7 +38,8 @@
 #}
 
 {% for item in items %}
-<picture data-fancybox="gallery" data-caption="" href="">
-  {{ remove_comments(item.content|render) }}
-</picture>
+  <a data-fslightbox href="{{ remove_comments(item.content|render) }}">
+    <picture>
+ <img src="{{ remove_comments(item.content|render|replace({'1440x1000' : 'gallery_thumb'})) }}" alt="" />
+    </picture></a>
 {% endfor %}

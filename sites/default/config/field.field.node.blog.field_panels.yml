@@ -1,0 +1,46 @@
+uuid: c994b742-42a6-4eed-b2b9-27e1e29f5c27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_panels
+    - node.type.blog
+    - paragraphs.paragraphs_type.faqs
+  module:
+    - entity_reference_revisions
+id: node.blog.field_panels
+field_name: field_panels
+entity_type: node
+bundle: blog
+label: Panels
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 1
+    target_bundles:
+      faqs: faqs
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 7
+        enabled: false
+      content:
+        weight: 8
+        enabled: false
+      faq:
+        weight: 9
+        enabled: false
+      faqs:
+        enabled: true
+        weight: 10
+      promotion:
+        weight: 11
+        enabled: false
+      ride_with_gps_embed:
+        weight: 12
+        enabled: false
+field_type: entity_reference_revisions

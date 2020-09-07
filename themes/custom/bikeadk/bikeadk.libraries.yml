@@ -6,6 +6,10 @@ custom-css:
       assets/css/developer-overrides.css: {}
       plugins/font-awesome-v.4.5.0/css/font-awesome.min.css: {}
 
+fslightbox:
+  js:
+    plugins/fslightbox-basic-3.2.1/fslightbox.js: {}
+
 header-js:
   header: true
   version: 1.x

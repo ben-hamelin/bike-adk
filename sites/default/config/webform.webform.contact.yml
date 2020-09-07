@@ -1,9 +1,12 @@
+uuid: c6a122ff-fdba-42fb-b3cc-ff8e46bdf34c
 langcode: en
 status: open
 dependencies:
   enforced:
     module:
       - webform
+_core:
+  default_config_hash: z-xqCZwXhZ-pXe52c0MCf7kYjLzvlLDyOusIt5u1C0g
 open: null
 close: null
 weight: 0
@@ -200,7 +203,7 @@ handlers:
     settings:
       states:
         - completed
-      to_mail: 'fun@bikeadk.com, ben.hamelin@yahoo.com'
+      to_mail: fun@bikeadk.com
       to_options: {  }
       cc_mail: ''
       cc_options: {  }
@@ -227,6 +230,3 @@ handlers:
       sender_mail: ''
       sender_name: ''
 variants: {  }
-uuid: c6a122ff-fdba-42fb-b3cc-ff8e46bdf34c
-_core:
-  default_config_hash: z-xqCZwXhZ-pXe52c0MCf7kYjLzvlLDyOusIt5u1C0g

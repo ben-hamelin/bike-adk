@@ -6,11 +6,11 @@ definitions:
     weight: 0
     expanded: false
   standard__front_page:
-    enabled: false
+    weight: -48
     menu_name: main
     parent: ''
     expanded: false
-    weight: -50
+    enabled: false
   mailchimp__admin:
     menu_name: admin
     parent: system.admin_config_services
