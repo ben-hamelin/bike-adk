@@ -85,7 +85,13 @@
   <div class="featured-img--full__caption">
     <div class="featured-img--full__caption__wrapper">
       <h1>{{ label }}</h1>
-      <div class="featured-img--full__caption__sub">{{ content.field_date }}</div>
+      <div class="featured-img--full__caption__sub">
+        {% if content.field_sub_heading is empty or content.field_sub_heading|render|striptags|trim is empty %}
+          {{ content.field_date }}
+        {% else %}
+          {{ content.field_sub_heading }}
+        {% endif %}
+      </div>
       <a href="#tab__3" onclick="openRegistration();" class="brand-button--gold">Register Now</a>
     </div>
   </div>
@@ -147,7 +153,7 @@
               <section class="content-region">
                 <h2>Event Schedule</h2>
 
-                  {{ content.field_event_schedule }}
+                {{ content.field_event_schedule }}
               </section>
 
             </div>
@@ -155,11 +161,11 @@
 
             <!--Tab: Registration-->
             <div class="tab__content" id="tab__3" role="tabpanel">
-            {% if remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim != '' %}
-              Register online at <a href="{{ remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim }}" title="Online Event Registration" class="brand-button" target="_blank">{{ content.field_offsite_registration_link }}</a>
+              {% if remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim != '' %}
+                Register online at <a href="{{ remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim }}" title="Online Event Registration" class="brand-button" target="_blank">{{ content.field_offsite_registration_link }}</a>
               {% else %}
                 {{ content.field_registration_embed }}
-            {% endif %}
+              {% endif %}
             </div>
             <!--END Tab: Registration-->
 
@@ -167,7 +173,7 @@
             <div class="tab__content" id="tab__4" role="tabpanel">
               <h2>Routes</h2>
               <div class="tabs">
-              {{ content.field_routes }}
+                {{ content.field_routes }}
               </div>
             </div>
             <!--END Tab: Routes-->
@@ -177,7 +183,7 @@
               <div class="faq-panel light-panel">
                 <h2>Faqs</h2>
                 <div class="faqs-container">
-                {{ content.field_faqs }}
+                  {{ content.field_faqs }}
                 </div>
               </div>
             </div>
@@ -225,7 +231,7 @@
 
       </div>
       <!--END Sponsor Wrapper-->
-{% endif %}
+      {% endif %}
 
     </div>
   </section>
