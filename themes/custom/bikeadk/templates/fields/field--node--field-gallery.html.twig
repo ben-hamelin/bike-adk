@@ -36,10 +36,9 @@
  * @see template_preprocess_field()
  */
 #}
-
 {% for item in items %}
   <a data-fslightbox href="{{ remove_comments(item.content|render) }}">
     <picture>
- <img src="{{ remove_comments(item.content|render|replace({'1440x1000' : 'gallery_thumb'})) }}" alt="" />
+      <img src="{{ remove_comments(item.content|render) }}" alt="" />
     </picture></a>
 {% endfor %}
