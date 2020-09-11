@@ -118,9 +118,10 @@
 
   {% if content.field_gallery is not empty or content.field_gallery|render|striptags|trim is not empty %}
     {{ attach_library('bikeadk/fslightbox') }}
-    <h2>Gallery</h2>
-    <div class="photos-grid">
-      {{ remove_comments(content.field_gallery|render) }}
+    <div class="globalWidth">
+      <div class="photos-grid">
+        {{ remove_comments(content.field_gallery|render) }}
+      </div>
     </div>
   {% endif %}
 
