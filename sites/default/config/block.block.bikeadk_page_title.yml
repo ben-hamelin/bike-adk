@@ -23,6 +23,7 @@ visibility:
   'entity_bundle:node':
     id: 'entity_bundle:node'
     bundles:
+      blog: blog
       event: event
       home: home
       page: page

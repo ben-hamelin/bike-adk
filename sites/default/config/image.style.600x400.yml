@@ -1,15 +1,25 @@
 uuid: 7a3cb0c1-c42f-41ee-b9af-e59409fe6edf
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  config:
+    - crop.type.3_2
+  module:
+    - crop
 name: 600x400
 label: 600x400
 effects:
   b47d0704-50d6-45c7-b605-adc910abbb9b:
     uuid: b47d0704-50d6-45c7-b605-adc910abbb9b
     id: image_scale_and_crop
-    weight: 1
+    weight: -9
     data:
       width: 600
       height: 400
       anchor: center-center
+  abfecfd4-69bc-4684-ab01-5e21a18eae9f:
+    uuid: abfecfd4-69bc-4684-ab01-5e21a18eae9f
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: '3_2'

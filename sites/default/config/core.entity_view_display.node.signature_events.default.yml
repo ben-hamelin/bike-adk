@@ -16,6 +16,7 @@ dependencies:
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
     - field.field.node.signature_events.field_sponsors
+    - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
     - image.style.1440x1000
     - node.type.signature_events
@@ -136,6 +137,14 @@ content:
       link: false
     third_party_settings: {  }
     type: entity_reference_entity_view
+    region: content
+  field_sub_heading:
+    weight: 116
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
     region: content
   field_tags:
     weight: 105

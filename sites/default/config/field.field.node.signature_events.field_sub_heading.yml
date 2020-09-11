@@ -1,0 +1,19 @@
+uuid: 6a735438-1fd5-4b6d-9dbd-fb270657fd70
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sub_heading
+    - node.type.signature_events
+id: node.signature_events.field_sub_heading
+field_name: field_sub_heading
+entity_type: node
+bundle: signature_events
+label: 'Sub Heading'
+description: 'Optional sub head that will override the date range output if entered.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

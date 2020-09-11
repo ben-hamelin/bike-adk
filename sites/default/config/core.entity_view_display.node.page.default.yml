@@ -4,11 +4,14 @@ status: true
 dependencies:
   config:
     - field.field.node.page.body
+    - field.field.node.page.field_gallery
     - field.field.node.page.field_panels
     - field.field.node.page.field_slideshow
+    - image.style.1440x1000
     - node.type.page
   module:
     - entity_reference_revisions
+    - image
     - text
     - user
 _core:
@@ -25,6 +28,14 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_gallery:
+    weight: 104
+    label: hidden
+    settings:
+      image_style: 1440x1000
+    third_party_settings: {  }
+    type: image_url
+    region: content
   field_panels:
     weight: 103
     label: hidden

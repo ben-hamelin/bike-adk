@@ -17,6 +17,7 @@ dependencies:
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
     - field.field.node.signature_events.field_sponsors
+    - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
     - node.type.signature_events
   module:
@@ -53,4 +54,5 @@ hidden:
   field_registration_embed: true
   field_routes: true
   field_sponsors: true
+  field_sub_heading: true
   field_tags: true

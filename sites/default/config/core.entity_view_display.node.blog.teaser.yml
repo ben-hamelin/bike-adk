@@ -6,10 +6,14 @@ dependencies:
     - core.entity_view_mode.node.teaser
     - field.field.node.blog.body
     - field.field.node.blog.field_author
+    - field.field.node.blog.field_gallery
     - field.field.node.blog.field_panels
     - field.field.node.blog.field_slideshow
+    - field.field.node.blog.field_teaser
+    - image.style.600x400
     - node.type.blog
   module:
+    - image
     - text
     - user
 id: node.blog.teaser
@@ -18,19 +22,25 @@ bundle: blog
 mode: teaser
 content:
   body:
-    label: hidden
     type: text_summary_or_trimmed
-    weight: 101
+    weight: 1
+    region: content
+    label: hidden
     settings:
-      trim_length: 600
+      trim_length: 300
     third_party_settings: {  }
+  field_teaser:
+    type: image
+    weight: 0
     region: content
-  links:
-    weight: 100
-    settings: {  }
+    label: hidden
+    settings:
+      image_style: 600x400
+      image_link: ''
     third_party_settings: {  }
-    region: content
 hidden:
   field_author: true
+  field_gallery: true
   field_panels: true
   field_slideshow: true
+  links: true

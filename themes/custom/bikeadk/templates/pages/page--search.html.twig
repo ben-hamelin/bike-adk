@@ -55,31 +55,22 @@
 
       <div class="find-a-ride__panel">
 
-        <div class="find-a-ride__panel__message">
-          <h1>{% block title %}What kind of event are you looking for?{% endblock %}</h1>
-        </div>
-
-        <div class="find-a-ride__panel__options">
-
-          <dl>
-
-              {{ page.search_form }}
-
-          </dl>
-
+        <div class="find-a-ride__panel__form__image">
           <!--Background Image-->
           <picture>
             <img src="/{{ directory }}/assets/img/general/6.jpg" alt="">
           </picture>
           <!--END Background Image-->
+        </div>
 
+        <div class="find-a-ride__panel__form__elements">
+          <div class="find-a-ride__panel__form__elements__inner">
+            <h1>What kind of event are you looking for</h1>
+            {{ page.search_form }}
+          </div>
         </div>
 
       </div>
-
-
-      <!--%%%%%%%%%%%%%-->
-
 
       {% block promoted_content %}
       {{ page.promoted }}
