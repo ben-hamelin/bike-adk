@@ -21,7 +21,6 @@
         "drupal/better_exposed_filters": "^5.0",
         "drupal/cacheflush": "^1.0",
         "drupal/captcha": "^1.1",
-        "drupal/config_ignore": "^2.2",
         "drupal/core-composer-scaffold": "^8.8",
         "drupal/core-project-message": "^8.8",
         "drupal/core-recommended": "^8.9",
