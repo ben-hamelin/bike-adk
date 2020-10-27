@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.blog.body
     - field.field.node.blog.field_author
     - field.field.node.blog.field_gallery
+    - field.field.node.blog.field_meta_tags
     - field.field.node.blog.field_panels
     - field.field.node.blog.field_slideshow
     - field.field.node.blog.field_teaser
@@ -14,6 +15,7 @@ dependencies:
   module:
     - image
     - image_widget_crop
+    - metatag
     - paragraphs
     - path
     - text
@@ -55,6 +57,13 @@ content:
       preview_image_style: thumbnail
     third_party_settings: {  }
     type: image_image
+    region: content
+  field_meta_tags:
+    weight: 26
+    settings:
+      sidebar: true
+    third_party_settings: {  }
+    type: metatag_firehose
     region: content
   field_panels:
     weight: 11

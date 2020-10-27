@@ -71,32 +71,8 @@
  */
 #}
 
-{#
-<!--Featured Image :: Small-->
-<section class="featured-img featured-img--small">
-
-  <!--feat image-->
-  <div id="absimg">
-    <img src="assets/img/general/9.jpg" alt="">
-  </div>
-  <!--END feat image-->
-
-  <!--Caption/Title-->
-  <div class="featured-img--small__caption">
-    <div class="featured-img--small__caption__wrapper">
-      <h1>Support Your Ride</h1>
-      <div class="featured-img--small__caption__sub">Sub-Title</div>
-      <!--<div class="featured-img--small__caption__intro">
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque in lacus et ligula placerat vestibulum. Mauris vel bibendum nunc. Cras ac risus nisl.</p>
-      </div>-->
-      <a href="/" title="" class="brand-button--gold">Button Text</a>
-    </div>
-  </div>
-  <!--END Caption/Title-->
-
-</section>
-<!--END Featured Image-->
-#}
+{# make sure things like meta tags are generated #}
+{% set render_trigger = content|render %}
 
 {{ content.field_slideshow }}
 

@@ -990,10 +990,11 @@ display:
         title: 'Area Events'
         description: ''
         expanded: false
-        parent: ''
-        weight: -46
+        parent: 'menu_link_content:2f730c89-4252-4631-8fd0-c835811e34c9'
+        weight: -50
         context: '0'
         menu_name: main
+        enabled: false
       display_description: ''
       title: 'Area Events'
       defaults:
