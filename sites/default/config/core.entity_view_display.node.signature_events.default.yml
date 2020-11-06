@@ -18,6 +18,7 @@ dependencies:
     - field.field.node.signature_events.field_sponsors
     - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
+    - field.field.node.signature_events.field_tracking_scripts
     - image.style.1440x1000
     - node.type.signature_events
   module:
@@ -153,6 +154,13 @@ content:
       link: true
     third_party_settings: {  }
     type: entity_reference_label
+    region: content
+  field_tracking_scripts:
+    weight: 117
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
     region: content
   links:
     weight: 100

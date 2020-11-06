@@ -18,6 +18,7 @@ dependencies:
     - field.field.node.signature_events.field_sponsors
     - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
+    - field.field.node.signature_events.field_tracking_scripts
     - image.style.thumbnail
     - node.type.signature_events
   module:
@@ -162,6 +163,14 @@ content:
     settings: {  }
     third_party_settings: {  }
     type: options_buttons
+    region: content
+  field_tracking_scripts:
+    weight: 26
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+    type: text_textarea
     region: content
   path:
     type: path

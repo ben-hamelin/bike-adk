@@ -19,6 +19,7 @@ dependencies:
     - field.field.node.signature_events.field_sponsors
     - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
+    - field.field.node.signature_events.field_tracking_scripts
     - node.type.signature_events
   module:
     - text
@@ -56,3 +57,4 @@ hidden:
   field_sponsors: true
   field_sub_heading: true
   field_tags: true
+  field_tracking_scripts: true
