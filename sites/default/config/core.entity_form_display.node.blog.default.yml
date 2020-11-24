@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.blog.body
     - field.field.node.blog.field_author
+    - field.field.node.blog.field_blog_tags
     - field.field.node.blog.field_gallery
     - field.field.node.blog.field_meta_tags
     - field.field.node.blog.field_panels
@@ -49,6 +50,12 @@ content:
       placeholder: ''
     third_party_settings: {  }
     type: entity_reference_autocomplete
+    region: content
+  field_blog_tags:
+    weight: 27
+    settings: {  }
+    third_party_settings: {  }
+    type: options_buttons
     region: content
   field_gallery:
     weight: 12

@@ -1,0 +1,8 @@
+uuid: 459b2248-5def-4a82-9714-0655825c9ced
+langcode: en
+status: true
+dependencies: {  }
+name: 'Blog Tags'
+vid: blog_tags
+description: ''
+weight: 0
