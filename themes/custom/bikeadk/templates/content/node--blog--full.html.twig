@@ -74,7 +74,9 @@
 {# make sure things like meta tags are generated #}
 {% set render_trigger = content|render %}
 
-{{ content.field_slideshow }}
+{% if content.field_slideshow is not empty  %}
+  {{ content.field_slideshow }}
+{% endif %}
 
 <main id="main-content">
 

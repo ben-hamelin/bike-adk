@@ -31,11 +31,20 @@
  */
 #}
 
-<!--Boutique Ride/Split Images-->
-<section class="panel-split-promo">
-  <!--Split Wrapper-->
-  <div class="panel-split-promo__wrapper sequence-anim-parent">
+{%
+  set classes = [
+  dom_id ? 'js-view-dom-id-' ~ dom_id,
+  'globalWidth'
+]
+%}
+<!--Listings-->
+<div{{ attributes.addClass(classes) }}>
+  <section class="panel-listing panel-listing--events">
+
+
+    {{ exposed }}
+    {{ empty }}
     {{ rows }}
-  </div>
-  <!--END Split Wrapper-->
-</section>
+    {{ pager }}
+ </section>
+</div>

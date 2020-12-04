@@ -1,0 +1,10 @@
+uuid: 2b3c8fa6-100d-47f1-b8e5-5e107cfccb8b
+langcode: en
+status: true
+dependencies: {  }
+id: full_width_image
+label: 'Full Width Image'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

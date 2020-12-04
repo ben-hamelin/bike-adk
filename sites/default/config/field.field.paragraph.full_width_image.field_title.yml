@@ -1,0 +1,19 @@
+uuid: 575d3936-6678-4aa1-9e90-897169d8d003
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_title
+    - paragraphs.paragraphs_type.full_width_image
+id: paragraph.full_width_image.field_title
+field_name: field_title
+entity_type: paragraph
+bundle: full_width_image
+label: Caption
+description: 'Optional caption to output below the image'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
