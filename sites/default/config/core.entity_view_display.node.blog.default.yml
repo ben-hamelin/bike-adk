@@ -40,16 +40,16 @@ content:
     type: entity_reference_label
     region: content
   field_gallery:
-    weight: 5
+    type: image_url
+    weight: 6
+    region: content
     label: hidden
     settings:
       image_style: 1440x1000
     third_party_settings: {  }
-    type: image_url
-    region: content
   field_meta_tags:
-    weight: 6
-    label: above
+    weight: 5
+    label: hidden
     settings: {  }
     third_party_settings: {  }
     type: metatag_empty_formatter

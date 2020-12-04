@@ -18,16 +18,16 @@ bundle: promotion
 mode: default
 content:
   field_image:
-    weight: 3
+    type: image
+    weight: 2
+    region: content
     label: hidden
     settings:
       image_style: 1440x1000
       image_link: ''
     third_party_settings: {  }
-    type: image
-    region: content
   field_link:
-    weight: 2
+    weight: 3
     label: hidden
     settings:
       trim_length: null

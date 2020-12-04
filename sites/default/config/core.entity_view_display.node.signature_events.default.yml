@@ -35,19 +35,19 @@ content:
   body:
     label: hidden
     type: text_default
-    weight: 101
+    weight: 1
     settings: {  }
     third_party_settings: {  }
     region: content
   field_amenities:
-    weight: 107
+    weight: 5
     label: hidden
     settings: {  }
     third_party_settings: {  }
     type: text_default
     region: content
   field_date:
-    weight: 106
+    weight: 4
     label: hidden
     settings:
       timezone_override: ''
@@ -56,7 +56,7 @@ content:
     type: datetime_default
     region: content
   field_end_date:
-    weight: 115
+    weight: 12
     label: hidden
     settings:
       timezone_override: ''
@@ -65,7 +65,7 @@ content:
     type: datetime_default
     region: content
   field_event_schedule:
-    weight: 113
+    weight: 10
     label: hidden
     settings: {  }
     third_party_settings: {  }
@@ -73,7 +73,7 @@ content:
     region: content
   field_faqs:
     type: entity_reference_revisions_entity_view
-    weight: 109
+    weight: 6
     label: hidden
     settings:
       view_mode: default
@@ -81,24 +81,24 @@ content:
     third_party_settings: {  }
     region: content
   field_featured_image:
-    weight: 103
+    type: image
+    weight: 15
+    region: content
     label: hidden
     settings:
       image_style: 1440x1000
       image_link: ''
     third_party_settings: {  }
-    type: image
-    region: content
   field_gallery:
-    weight: 108
+    type: image_url
+    weight: 16
+    region: content
     label: hidden
     settings:
       image_style: 1440x1000
     third_party_settings: {  }
-    type: image_url
-    region: content
   field_offsite_registration_link:
-    weight: 114
+    weight: 11
     label: hidden
     settings:
       link_to_entity: false
@@ -106,7 +106,7 @@ content:
     type: string
     region: content
   field_panels:
-    weight: 104
+    weight: 2
     label: hidden
     settings:
       view_mode: default
@@ -115,7 +115,7 @@ content:
     type: entity_reference_revisions_entity_view
     region: content
   field_registration_embed:
-    weight: 112
+    weight: 9
     label: hidden
     settings: {  }
     third_party_settings: {  }
@@ -123,7 +123,7 @@ content:
     region: content
   field_routes:
     type: entity_reference_revisions_entity_view
-    weight: 111
+    weight: 8
     label: hidden
     settings:
       view_mode: default
@@ -131,7 +131,7 @@ content:
     third_party_settings: {  }
     region: content
   field_sponsors:
-    weight: 110
+    weight: 7
     label: hidden
     settings:
       view_mode: default
@@ -140,7 +140,7 @@ content:
     type: entity_reference_entity_view
     region: content
   field_sub_heading:
-    weight: 116
+    weight: 13
     label: hidden
     settings:
       link_to_entity: false
@@ -148,7 +148,7 @@ content:
     type: string
     region: content
   field_tags:
-    weight: 105
+    weight: 3
     label: hidden
     settings:
       link: true
@@ -156,14 +156,14 @@ content:
     type: entity_reference_label
     region: content
   field_tracking_scripts:
-    weight: 117
+    weight: 14
     label: hidden
     settings: {  }
     third_party_settings: {  }
     type: text_default
     region: content
   links:
-    weight: 100
+    weight: 0
     region: content
     settings: {  }
     third_party_settings: {  }
