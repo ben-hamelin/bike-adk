@@ -7,6 +7,7 @@
   {{ content.field_image }}
   <!--END Inline Img-->
 
+  {% if remove_comments(strip_tags(content.field_title|render))|trim is not empty %}
   <!--Inline Img -- Caption-->
   <div class="globalWidth globalWidth--left">
     <div class="panel__full-width-image__caption">
@@ -14,6 +15,7 @@
     </div>
   </div>
   <!--END Inline Img -- Caption-->
+  {% endif %}
 
 </section>
 
