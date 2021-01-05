@@ -6646,7 +6646,7 @@ readers do not read off random characters that represent icons */
 */
 /*****************************************
 
-01 - GENERAL      
+01 - GENERAL
 
 *****************************************/
 .accessibility-hidden {
@@ -6659,7 +6659,7 @@ readers do not read off random characters that represent icons */
 
 /*****************************************
 
-02 - MOBILE BTN TRIGGER      
+02 - MOBILE BTN TRIGGER
 
 *****************************************/
 .mobileBtnWrapper {
@@ -6723,7 +6723,7 @@ readers do not read off random characters that represent icons */
 
 /*****************************************
 
-03 - BASE STYLE      
+03 - BASE STYLE
 
 *****************************************/
 ul.adwMenu {
@@ -6842,12 +6842,12 @@ ul.adwMenu {
 nav {
   /*****************************************
 
-04 - MAIN NAV (horizontal desktop)      
+04 - MAIN NAV (horizontal desktop)
 
 *****************************************/
   /*****************************************
 
-05 - SIDEBAR NAV (always vertical)      
+05 - SIDEBAR NAV (always vertical)
 
 *****************************************/ }
   nav#mainMenu {
@@ -7218,7 +7218,7 @@ main {
 .fancybox-bg {
   background: #246f80 !important; }
 
-/* -------------------------------- 
+/* --------------------------------
 
 Base Styles
 
@@ -8238,7 +8238,7 @@ h4 {
 li {
   font-size: 1rem; }
 
-/* -------------------------------- 
+/* --------------------------------
 
 Spacing
 
@@ -10370,47 +10370,59 @@ Media Gallery/Row
 FAQ rows
 ----------------------
 */
-.faq-panel {
-  line-height: 1.8;
-  padding-top: 50px;
-  padding-bottom: 50px; }
-  @media only screen and (min-width: 600px) {
-    .faq-panel {
-      padding-top: 60px;
-      padding-bottom: 60px; } }
-  @media only screen and (min-width: 1000px) {
-    .faq-panel {
-      padding-top: 100px;
-      padding-bottom: 100px; } }
-  .faq-panel .faq-panel__row {
-    margin-bottom: 40px; }
-    .faq-panel .faq-panel__row:last-of-type {
-      margin-bottom: 0; }
-    .faq-panel .faq-panel__row .faq-panel__row_question {
-      display: flex;
-      flex-flow: row wrap;
-      margin-bottom: 15px; }
-    .faq-panel .faq-panel__row .faq-panel__row_answer {
-      display: flex;
-      flex-flow: row wrap; }
-  .faq-panel .faq-panel__row__letter {
-    flex: 0 0 30px; }
-    .faq-panel .faq-panel__row__letter span {
-      background: #074747;
-      font-family: "trade-gothic-next-condensed", sans-serif;
-      font-weight: 700;
-      color: #FFFFFF;
-      padding: 5px 10px;
-      font-size: 18px;
-      text-align: center;
-      display: block; }
-  .faq-panel .faq-panel__row__txt {
-    flex: 1;
-    padding-left: 20px;
-    line-height: 1.5; }
-
+.faq-panel .faqs-container {
+    margin: 0 auto; }
+  .faq-panel .faq {
+    background-color: transparent;
+    border: 3px solid #f3f3f3;
+    border-radius: 0;
+    padding: 30px;
+    position: relative;
+    overflow: hidden;
+    margin: 20px 0;
+    transition: 0.3s ease; }
+  .faq-panel .faq.active {
+    background-color: #fff;
+    border: 3px solid #94cad6;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1), 0 3px 6px rgba(0, 0, 0, 0.1); }
+  .faq-panel .faq-title {
+    margin: 0 35px 0 0;
+    line-height: 1.4em; }
+  .faq-panel .faq-text {
+    display: none;
+    margin: 30px 0 0; }
+  .faq-panel .faq.active .faq-text {
+    display: block; }
+  .faq-panel .faq-toggle {
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    padding: 0;
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    height: 30px;
+    width: 30px; }
+  .faq-panel .faq-toggle:focus {
+    outline: none; }
+  .faq-panel .faq.active .faq-toggle {
+    background-color: #bc8f4b; }
+  .faq-panel .faq-toggle .fa-times {
+    display: none; }
+  .faq-panel .faq.active .faq-toggle .fa-times {
+    display: block; }
+  .faq-panel .faq-toggle .fa-chevron-down {
+    color: #83888E; }
+  .faq-panel .faq.active .faq-toggle .fa-chevron-down {
+    display: none; }
 /*
-----------------------
+---------------------
 Tabs
 ----------------------
 */
