@@ -8,9 +8,11 @@ dependencies:
     - field.field.node.ride_search.field_panels
     - field.field.node.ride_search.field_search_callout
     - field.field.node.ride_search.field_search_type
+    - image.style.1440x1000
     - node.type.ride_search
   module:
     - entity_reference_revisions
+    - image
     - text
     - user
 id: node.ride_search.default
@@ -21,12 +23,21 @@ content:
   body:
     label: hidden
     type: text_default
-    weight: 101
+    weight: 1
     settings: {  }
     third_party_settings: {  }
     region: content
+  field_background_image:
+    type: image
+    weight: 5
+    region: content
+    label: hidden
+    settings:
+      image_style: 1440x1000
+      image_link: ''
+    third_party_settings: {  }
   field_panels:
-    weight: 102
+    weight: 2
     label: hidden
     settings:
       view_mode: default
@@ -35,7 +46,7 @@ content:
     type: entity_reference_revisions_entity_view
     region: content
   field_search_callout:
-    weight: 103
+    weight: 3
     label: hidden
     settings:
       link_to_entity: false
@@ -43,7 +54,7 @@ content:
     type: string
     region: content
   field_search_type:
-    weight: 105
+    weight: 4
     label: hidden
     settings:
       link_to_entity: false
@@ -51,9 +62,8 @@ content:
     type: string
     region: content
   links:
-    weight: 100
+    weight: 0
     region: content
     settings: {  }
     third_party_settings: {  }
-hidden:
-  field_background_image: true
+hidden: {  }
