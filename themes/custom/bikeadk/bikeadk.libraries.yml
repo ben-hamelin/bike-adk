@@ -4,6 +4,7 @@ custom-css:
     theme:
       assets/css/style.css: {}
       assets/css/developer-overrides.css: {}
+      assets/css/styles-restore.css: {}
       plugins/font-awesome-v.4.5.0/css/font-awesome.min.css: {}
 
 fslightbox:
