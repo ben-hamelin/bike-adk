@@ -27,16 +27,15 @@
         "drupal/core-vendor-hardening": "^8.8",
         "drupal/entity": "^1.1",
         "drupal/image_widget_crop": "^2.2",
+        "drupal/mailchimp": "^1.12",
         "drupal/metatag": "^1.11",
         "drupal/paragraphs": "^1.12",
         "drupal/pathauto": "^1.6",
         "drupal/recaptcha": "^2.5",
         "drupal/redirect": "^1.5",
         "drupal/token": "^1.7",
-        "drupal/upgrade_status": "^2.0",
+        "drupal/upgrade_status": "^3.4",
         "drupal/webform": "^5.8"
-    },
-    "require-dev": {
     },
     "conflict": {
         "drupal/drupal": "*"

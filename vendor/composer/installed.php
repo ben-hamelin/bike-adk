@@ -6,7 +6,7 @@
     'aliases' => 
     array (
     ),
-    'reference' => '77f3a77c892b456ee93649c0669b287e21a08fb7',
+    'reference' => '5807ac040606352c732fa21534af60ed7bb1f166',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -778,7 +778,7 @@
       'aliases' => 
       array (
       ),
-      'reference' => '77f3a77c892b456ee93649c0669b287e21a08fb7',
+      'reference' => '5807ac040606352c732fa21534af60ed7bb1f166',
     ),
     'drupal/link' => 
     array (
@@ -793,6 +793,15 @@
       array (
         0 => '8.9.13',
       ),
+    ),
+    'drupal/mailchimp' => 
+    array (
+      'pretty_version' => '1.12.0',
+      'version' => '1.12.0.0',
+      'aliases' => 
+      array (
+      ),
+      'reference' => '8.x-1.12',
     ),
     'drupal/media' => 
     array (
@@ -1102,12 +1111,12 @@
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '2.11.0',
-      'version' => '2.11.0.0',
+      'pretty_version' => '3.4.0',
+      'version' => '3.4.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-2.11',
+      'reference' => '8.x-3.4',
     ),
     'drupal/user' => 
     array (
@@ -1132,12 +1141,12 @@
     ),
     'drupal/webform' => 
     array (
-      'pretty_version' => '5.23.0',
-      'version' => '5.23.0.0',
+      'pretty_version' => '5.24.0',
+      'version' => '5.24.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.23',
+      'reference' => '8.x-5.24',
     ),
     'drupal/workflows' => 
     array (
@@ -1673,6 +1682,15 @@
       array (
       ),
       'reference' => '7233ac2bfdde24d672f5305f2b3f6b5d741ef8eb',
+    ),
+    'thinkshout/mailchimp-api-php' => 
+    array (
+      'pretty_version' => '2.0.0',
+      'version' => '2.0.0.0',
+      'aliases' => 
+      array (
+      ),
+      'reference' => 'ffa6cf96efe3a7e8e0de8309737a7dae40f51981',
     ),
     'twig/twig' => 
     array (

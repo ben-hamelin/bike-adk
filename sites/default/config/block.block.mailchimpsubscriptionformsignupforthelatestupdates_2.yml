@@ -1,0 +1,26 @@
+uuid: 3b595e3d-bd3d-476d-89e7-341d52d5399d
+langcode: en
+status: true
+dependencies:
+  module:
+    - mailchimp_signup
+    - system
+  theme:
+    - bikeadk
+id: mailchimpsubscriptionformsignupforthelatestupdates_2
+theme: bikeadk
+region: content
+weight: 0
+provider: null
+plugin: 'mailchimp_signup_subscribe_block:sign_up_for_the_latest_updates'
+settings:
+  id: 'mailchimp_signup_subscribe_block:sign_up_for_the_latest_updates'
+  label: 'Sign up for the latest updates'
+  provider: mailchimp_signup
+  label_display: visible
+visibility:
+  request_path:
+    id: request_path
+    pages: /newsletter
+    negate: false
+    context_mapping: {  }

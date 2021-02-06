@@ -51,7 +51,8 @@ div.form-item-field-type {
   text-decoration: none !important; }
 
 .panel__full__caption a,
-#mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit {
+#mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit,
+.goldenButton {
   display: inline-block;
   border: none;
   background: #BC904A;

@@ -40,12 +40,13 @@ content:
     type: entity_reference_label
     region: content
   field_gallery:
-    type: image_url
+    type: image
     weight: 6
     region: content
     label: hidden
     settings:
       image_style: 1440x1000
+      image_link: ''
     third_party_settings: {  }
   field_meta_tags:
     weight: 5
