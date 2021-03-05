@@ -6,7 +6,7 @@
     'aliases' => 
     array (
     ),
-    'reference' => '5807ac040606352c732fa21534af60ed7bb1f166',
+    'reference' => '5c9ba20f0c3376daa71052c04793c8491956105f',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -778,7 +778,7 @@
       'aliases' => 
       array (
       ),
-      'reference' => '5807ac040606352c732fa21534af60ed7bb1f166',
+      'reference' => '5c9ba20f0c3376daa71052c04793c8491956105f',
     ),
     'drupal/link' => 
     array (
@@ -1141,12 +1141,12 @@
     ),
     'drupal/webform' => 
     array (
-      'pretty_version' => '5.24.0',
-      'version' => '5.24.0.0',
+      'pretty_version' => '5.25.0',
+      'version' => '5.25.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.24',
+      'reference' => '8.x-5.25',
     ),
     'drupal/workflows' => 
     array (
