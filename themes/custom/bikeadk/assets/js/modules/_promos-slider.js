@@ -16,5 +16,7 @@
       mobileFirst: true,
       nextArrow: '<i class="fal fa-chevron-circle-right"></i>',
       prevArrow: '<i class="fal fa-chevron-circle-left"></i>',
+      autoplay: true,
+      autoplaySpeed: 3500,
     });
   });
