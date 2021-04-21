@@ -131,6 +131,9 @@
               <li><a href="#tab__5" role="tab">FAQ</a></li>
               <li><a href="#tab__6" role="tab">Amenities</a></li>
               <li><a href="#tab__7" role="tab">Gallery</a></li>
+              {% if node.id() == 127 %}
+                <li><a href="#tab__8" role="tab">Leaderboard</a></li>
+              {% endif %}
             </ul>
           </div>
           <!--END Tab Navigation-->
@@ -207,6 +210,16 @@
               </div>
             </div>
             <!--END Tab: Photo Grid-->
+
+            <!-- Optional Leaderboard -->
+            {% if node.id() == 127 %}
+              <section class="tab__content" id="tab__8" role="tabpanel">
+                <section class="content-region">
+
+                  <script id="athleteRegWidget" src="https://www.bikereg.com/Scripts/athleteRegWidget.js" data-eventpage="leaderboard"data-event="49983"></script>
+                </section>
+              </section>
+            {% endif %}
 
           </div>
           <!--END Tab Content Wrappers-->
