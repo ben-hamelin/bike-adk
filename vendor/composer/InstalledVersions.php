@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => '9ddde25a31aa986ed43b83bc0a6be81a5a7d4a46',
+    'reference' => '5d0435d7668d29e6247c255e9e5d7a5a30aad9db',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -375,8 +375,8 @@ private static $installed = array (
     ),
     'drupal/core-composer-scaffold' => 
     array (
-      'pretty_version' => '8.9.13',
-      'version' => '8.9.13.0',
+      'pretty_version' => '8.9.14',
+      'version' => '8.9.14.0',
       'aliases' => 
       array (
       ),
@@ -475,8 +475,8 @@ private static $installed = array (
     ),
     'drupal/core-project-message' => 
     array (
-      'pretty_version' => '8.9.13',
-      'version' => '8.9.13.0',
+      'pretty_version' => '8.9.14',
+      'version' => '8.9.14.0',
       'aliases' => 
       array (
       ),
@@ -535,8 +535,8 @@ private static $installed = array (
     ),
     'drupal/core-vendor-hardening' => 
     array (
-      'pretty_version' => '8.9.13',
-      'version' => '8.9.13.0',
+      'pretty_version' => '8.9.14',
+      'version' => '8.9.14.0',
       'aliases' => 
       array (
       ),
@@ -560,12 +560,12 @@ private static $installed = array (
     ),
     'drupal/ctools' => 
     array (
-      'pretty_version' => '3.4.0',
-      'version' => '3.4.0.0',
+      'pretty_version' => '3.5.0',
+      'version' => '3.5.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.4',
+      'reference' => '8.x-3.5',
     ),
     'drupal/datetime' => 
     array (
@@ -620,12 +620,12 @@ private static $installed = array (
     ),
     'drupal/entity_reference_revisions' => 
     array (
-      'pretty_version' => '1.8.0',
-      'version' => '1.8.0.0',
+      'pretty_version' => '1.9.0',
+      'version' => '1.9.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.8',
+      'reference' => '8.x-1.9',
     ),
     'drupal/field' => 
     array (
@@ -731,12 +731,12 @@ private static $installed = array (
     ),
     'drupal/jquery_ui_datepicker' => 
     array (
-      'pretty_version' => '1.0.0',
-      'version' => '1.0.0.0',
+      'pretty_version' => '1.1.0',
+      'version' => '1.1.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.0',
+      'reference' => '8.x-1.1',
     ),
     'drupal/jquery_ui_slider' => 
     array (
@@ -791,7 +791,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => '9ddde25a31aa986ed43b83bc0a6be81a5a7d4a46',
+      'reference' => '5d0435d7668d29e6247c255e9e5d7a5a30aad9db',
     ),
     'drupal/link' => 
     array (
@@ -846,12 +846,12 @@ private static $installed = array (
     ),
     'drupal/metatag' => 
     array (
-      'pretty_version' => '1.15.0',
-      'version' => '1.15.0.0',
+      'pretty_version' => '1.16.0',
+      'version' => '1.16.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.15',
+      'reference' => '8.x-1.16',
     ),
     'drupal/migrate' => 
     array (
@@ -1249,12 +1249,12 @@ private static $installed = array (
     ),
     'laminas/laminas-servicemanager' => 
     array (
-      'pretty_version' => '3.6.2',
-      'version' => '3.6.2.0',
+      'pretty_version' => '3.6.4',
+      'version' => '3.6.4.0',
       'aliases' => 
       array (
       ),
-      'reference' => '69a33802574e34357da6937602622a8a8db69883',
+      'reference' => 'b1445e1a7077c21b0fad0974a1b7a11b9dbe0828',
     ),
     'laminas/laminas-stdlib' => 
     array (
@@ -1267,12 +1267,12 @@ private static $installed = array (
     ),
     'laminas/laminas-text' => 
     array (
-      'pretty_version' => '2.8.0',
-      'version' => '2.8.0.0',
+      'pretty_version' => '2.8.1',
+      'version' => '2.8.1.0',
       'aliases' => 
       array (
       ),
-      'reference' => '76fccc8f79a6fb61689e96ab300566c0065deaaa',
+      'reference' => 'd696fa1fb3880b9b8f02c08be58685013b421608',
     ),
     'laminas/laminas-zendframework-bridge' => 
     array (
@@ -1303,12 +1303,12 @@ private static $installed = array (
     ),
     'mglaman/phpstan-drupal' => 
     array (
-      'pretty_version' => '0.12.7',
-      'version' => '0.12.7.0',
+      'pretty_version' => '0.12.9',
+      'version' => '0.12.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => '9c53a7be3f1b92766046469e2bf2e5f1cbfa0276',
+      'reference' => 'f2e1446663fe38a12b1270d35bc332d8806f9f75',
     ),
     'nette/finder' => 
     array (
@@ -1321,12 +1321,12 @@ private static $installed = array (
     ),
     'nette/utils' => 
     array (
-      'pretty_version' => 'v3.2.1',
-      'version' => '3.2.1.0',
+      'pretty_version' => 'v3.2.2',
+      'version' => '3.2.2.0',
       'aliases' => 
       array (
       ),
-      'reference' => '2bc2f58079c920c2ecbb6935645abf6f2f5f94ba',
+      'reference' => '967cfc4f9a1acd5f1058d76715a424c53343c20c',
     ),
     'nikic/php-parser' => 
     array (
@@ -1384,13 +1384,12 @@ private static $installed = array (
     ),
     'phpstan/phpstan' => 
     array (
-      'pretty_version' => 'dev-master',
-      'version' => 'dev-master',
+      'pretty_version' => '0.12.84',
+      'version' => '0.12.84.0',
       'aliases' => 
       array (
-        0 => '0.12.x-dev',
       ),
-      'reference' => 'bc03ef843e2f1da90865dfa3e4aff81f3b7a8ea1',
+      'reference' => '9c43f15da8798c8f30a4b099e6a94530a558cfd5',
     ),
     'phpstan/phpstan-deprecation-rules' => 
     array (
