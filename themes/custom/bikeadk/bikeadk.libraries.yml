@@ -9,7 +9,7 @@ custom-css:
 
 fslightbox:
   js:
-    plugins/fslightbox-basic-3.2.1/fslightbox.js: {}
+    plugins/fslightbox-pro-3.3.4/fslightbox.js: {}
 
 header-js:
   header: true
