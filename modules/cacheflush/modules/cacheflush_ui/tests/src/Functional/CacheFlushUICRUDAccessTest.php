@@ -3,14 +3,21 @@
 namespace Drupal\cacheflush_ui\Tests;
 
 use Drupal\cacheflush\Controller\CacheflushApi;
-use Drupal\simpletest\WebTestBase;
+use Drupal\Core\Routing\RouteBuilderInterface;
+use Drupal\Tests\BrowserTestBase;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Test cacheflush UI access on links and interface.
  *
  * @group cacheflush
  */
-class CacheFlushUICRUDAccessTest extends WebTestBase {
+class CacheFlushUICRUDAccessTest extends BrowserTestBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  protected $defaultTheme = 'stark';
 
   /**
    * Modules to enable.
@@ -34,6 +41,60 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
   ];
 
   /**
+   * The current user.
+   *
+   * @var \Drupal\Core\Session\AccountInterface
+   */
+  protected $adminUser;
+  protected $loggedUser;
+  protected $interfaceUser;
+
+  /**
+   * Drupal container.
+   *
+   * @var null|\Symfony\Component\DependencyInjection\ContainerInterface
+   */
+  protected $container;
+
+  /**
+   * The router builder.
+   *
+   * @var \Drupal\Core\Routing\RouteBuilderInterface
+   *   The router builder.
+   */
+  protected $routerBuilder;
+
+  /**
+   * Class constructor.
+   *
+   * @param \Symfony\Component\DependencyInjection\ContainerInterface $container
+   *   The messenger service.
+   * @param \Drupal\Core\Routing\RouteBuilderInterface $router_builder
+   *   The router builder service.
+   */
+  public function __construct(ContainerInterface $container, RouteBuilderInterface $router_builder) {
+    parent::__construct();
+    $this->container = $container;
+    $this->routerBuilder = $router_builder;
+  }
+
+  /**
+   * Class create method.
+   *
+   * @param \Symfony\Component\DependencyInjection\ContainerInterface $container
+   *   The container.
+   *
+   * @return static
+   *   The returned static form.
+   */
+  public static function create(ContainerInterface $container) {
+    return new static(
+      $container,
+      $container->get('router.builder')
+    );
+  }
+
+  /**
    * Sets up the test.
    */
   public function setUp() {
@@ -48,7 +109,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'cacheflush edit any',
       'cacheflush delete any',
     ];
-    $this->admin_user = $this->drupalCreateUser($role1);
+    $this->adminUser = $this->drupalCreateUser($role1);
 
     $role2 = [
       'cacheflush clear cache',
@@ -58,7 +119,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'cacheflush edit own',
       'cacheflush delete own',
     ];
-    $this->logged_user = $this->drupalCreateUser($role2);
+    $this->loggedUser = $this->drupalCreateUser($role2);
 
     $role3 = [
       'cacheflush administer',
@@ -66,14 +127,14 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'cacheflush edit own',
       'cacheflush delete own',
     ];
-    $this->interface_user = $this->drupalCreateUser($role3);
+    $this->interfaceUser = $this->drupalCreateUser($role3);
 
     $role4 = [
       'cacheflush administer',
       'cacheflush view any',
       'cacheflush edit own',
     ];
-    $this->interface_user2 = $this->drupalCreateUser($role4);
+    $this->interfaceUser2 = $this->drupalCreateUser($role4);
   }
 
   /**
@@ -111,7 +172,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
    */
   public function accessLogged() {
 
-    $this->drupalLogin($this->logged_user);
+    $this->drupalLogin($this->loggedUser);
 
     // Access to administration page.
     $this->cacheflushUrlAccess($this->urls['admin'], 403);
@@ -137,7 +198,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
    */
   public function accessAdmin() {
 
-    $this->drupalLogin($this->admin_user);
+    $this->drupalLogin($this->adminUser);
 
     // Access to administration page.
     $this->cacheflushUrlAccess($this->urls['admin'], 200);
@@ -174,7 +235,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
    */
   public function accessInterface() {
 
-    $this->drupalLogin($this->interface_user);
+    $this->drupalLogin($this->interfaceUser);
 
     // Check Access on the list interface.
     $this->drupalGet('admin/structure/cacheflush');
@@ -195,7 +256,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
    */
   public function accessInterface2() {
 
-    $this->drupalLogin($this->interface_user2);
+    $this->drupalLogin($this->interfaceUser2);
 
     // Check Access on the list interface.
     $this->drupalGet('admin/structure/cacheflush');
@@ -230,7 +291,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
    * Create cacheflush test entities.
    */
   public function createTestEntitys() {
-    $options = CacheflushApi::create(\Drupal::getContainer())->getOptionList();
+    $options = CacheflushApi::create($this->container)->getOptionList();
 
     $data = [];
     $data['bootstrap']['functions'] = $options['bootstrap']['functions'];
@@ -243,7 +304,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'status' => 1,
       'menu' => 1,
       'data' => $data,
-      'uid' => $this->logged_user->id(),
+      'uid' => $this->loggedUser->id(),
     ]);
     $entity->save();
 
@@ -252,7 +313,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'status' => 1,
       'menu' => 1,
       'data' => $data,
-      'uid' => $this->admin_user->id(),
+      'uid' => $this->adminUser->id(),
     ]);
     $entity->save();
 
@@ -261,7 +322,7 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'status' => 1,
       'menu' => 1,
       'data' => $data,
-      'uid' => $this->interface_user->id(),
+      'uid' => $this->interfaceUser->id(),
     ]);
     $entity->save();
 
@@ -270,11 +331,11 @@ class CacheFlushUICRUDAccessTest extends WebTestBase {
       'status' => 1,
       'menu' => 1,
       'data' => $data,
-      'uid' => $this->interface_user2->id(),
+      'uid' => $this->interfaceUser2->id(),
     ]);
     $entity->save();
 
-    \Drupal::service('router.builder')->rebuild();
+    $this->routerBuilder->rebuild();
   }
 
 }

@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => 'bb0f24c88582951760f591bb2e656d221e2365dc',
+    'reference' => '5fd725bc5262a54300a89fe8beaebae360580903',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -183,12 +183,12 @@ private static $installed = array (
     ),
     'drupal/better_exposed_filters' => 
     array (
-      'pretty_version' => '5.0.0-beta1',
-      'version' => '5.0.0.0-beta1',
+      'pretty_version' => '5.0.0-beta2',
+      'version' => '5.0.0.0-beta2',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.0-beta1',
+      'reference' => '8.x-5.0-beta2',
     ),
     'drupal/big_pipe' => 
     array (
@@ -234,12 +234,12 @@ private static $installed = array (
     ),
     'drupal/cacheflush' => 
     array (
-      'pretty_version' => '1.0.0-beta3',
-      'version' => '1.0.0.0-beta3',
+      'pretty_version' => '1.0.0-beta4',
+      'version' => '1.0.0.0-beta4',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.0-beta3',
+      'reference' => '8.x-1.0-beta4',
     ),
     'drupal/cacheflush_entity' => 
     array (
@@ -560,12 +560,12 @@ private static $installed = array (
     ),
     'drupal/ctools' => 
     array (
-      'pretty_version' => '3.6.0',
-      'version' => '3.6.0.0',
+      'pretty_version' => '3.7.0',
+      'version' => '3.7.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.6',
+      'reference' => '8.x-3.7',
     ),
     'drupal/datetime' => 
     array (
@@ -800,7 +800,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => 'bb0f24c88582951760f591bb2e656d221e2365dc',
+      'reference' => '5fd725bc5262a54300a89fe8beaebae360580903',
     ),
     'drupal/link' => 
     array (
@@ -1133,12 +1133,12 @@ private static $installed = array (
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '3.5.0',
-      'version' => '3.5.0.0',
+      'pretty_version' => '3.7.0',
+      'version' => '3.7.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.5',
+      'reference' => '8.x-3.7',
     ),
     'drupal/user' => 
     array (
@@ -1163,12 +1163,12 @@ private static $installed = array (
     ),
     'drupal/webform' => 
     array (
-      'pretty_version' => '5.26.0',
-      'version' => '5.26.0.0',
+      'pretty_version' => '5.27.0',
+      'version' => '5.27.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.26',
+      'reference' => '8.x-5.27',
     ),
     'drupal/workflows' => 
     array (

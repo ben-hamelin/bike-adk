@@ -70,7 +70,7 @@
  *   in different view modes.
  */
 #}
-
+{% set offsite_reg_url = remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim %}
 
 <!--Featured Image :: Full-->
 <section class="featured-img featured-img--full">
@@ -92,7 +92,12 @@
           {{ content.field_sub_heading }}
         {% endif %}
       </div>
-      <a href="#tab__3" onclick="openRegistration();" class="brand-button--gold">Register Now</a>
+      {# Link directly to the offsite reg page #}
+      {% if offsite_reg_url != '' %}
+        <a href="{{ offsite_reg_url }}" class="brand-button--gold">Register Now</a>
+      {% else %}
+        <a href="#tab__3" onclick="openRegistration();" class="brand-button--gold">Register Now</a>
+      {% endif %}
     </div>
   </div>
   <!--END Caption/Title-->
@@ -126,7 +131,12 @@
             <ul class="tab__nav" role="tablist">
               <li><a class="active" href="#tab__1" role="tab" aria-selected="true">Overview</a></li>
               <li><a href="#tab__2" role="tab">Event Schedule</a></li>
-              <li><a href="#tab__3" role="tab" id="registration_action">Registration</a></li>
+              {# Link directly to the offsite reg page #}
+              {% if offsite_reg_url != '' %}
+                <li><a href="{{ offsite_reg_url }}" onclick="document.location='{{ offsite_reg_url }}';" role="tab" id="registration_action">Register Now</a></li>
+              {% else %}
+                <li><a href="#tab__3" role="tab" id="registration_action">Registration</a></li>
+              {% endif %}
               <li><a href="#tab__4" role="tab">Routes</a></li>
               <li><a href="#tab__5" role="tab">FAQ</a></li>
               <li><a href="#tab__6" role="tab">Amenities</a></li>
@@ -161,7 +171,7 @@
 
             <!--Tab: Registration-->
             <div class="tab__content" id="tab__3" role="tabpanel">
-              {% if remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim != '' %}
+              {% if offsite_reg_url != '' %}
                 Register online at <a href="{{ remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim }}" title="Online Event Registration" class="brand-button" target="_blank">{{ content.field_offsite_registration_link }}</a>
               {% else %}
                 {{ content.field_registration_embed }}

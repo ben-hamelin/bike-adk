@@ -1,15 +1,20 @@
 <?php
 
-namespace Drupal\cacheflush_advanced\Tests;
+namespace Drupal\Tests\cacheflush_advanced\Functional;
 
-use Drupal\simpletest\WebTestBase;
+use Drupal\Tests\BrowserTestBase;
 
 /**
  * Test cacheflush advanced functionality.
  *
  * @group cacheflush
  */
-class CacheFlushAdvancedTest extends WebTestBase {
+class CacheFlushAdvancedTest extends BrowserTestBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  protected $defaultTheme = 'stark';
 
   /**
    * A user with permission to administer feeds and create content.
@@ -29,7 +34,7 @@ class CacheFlushAdvancedTest extends WebTestBase {
    * Sets up the test.
    */
   protected function setUp() {
-    parent::setUp(self::$modules);
+    parent::setUp();
 
     $roles = [
       'cacheflush create new',
@@ -39,12 +44,6 @@ class CacheFlushAdvancedTest extends WebTestBase {
     ];
     $user = $this->createUser($roles);
     $this->drupalLogin($user);
-  }
-
-  /**
-   * Tests CRUD functions for cacheflush entity.
-   */
-  public function testUi() {
     $this->interfaceErrorrs();
     $this->interfaceCrud();
   }

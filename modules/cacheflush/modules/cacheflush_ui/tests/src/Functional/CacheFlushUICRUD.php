@@ -1,16 +1,24 @@
 <?php
 
-namespace Drupal\cacheflush_ui\Tests;
+namespace Drupal\Tests\cacheflush_ui\Functional;
 
 use Drupal\cacheflush\Controller\CacheflushApi;
-use Drupal\simpletest\WebTestBase;
+use Drupal\Core\Entity\EntityTypeManagerInterface;
+use Drupal\Core\Extension\ModuleHandler;
+use Drupal\Tests\BrowserTestBase;
+use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Test the UI CRUD.
  *
  * @group cacheflush
  */
-class CacheFlushUICRUD extends WebTestBase {
+class CacheFlushUICRUD extends BrowserTestBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  protected $defaultTheme = 'stark';
 
   /**
    * Modules to enable.
@@ -33,10 +41,48 @@ class CacheFlushUICRUD extends WebTestBase {
   ];
 
   /**
+   * Drupal\Core\Extension\ModuleHandler definition.
+   *
+   * @var \Drupal\Core\Extension\ModuleHandler
+   */
+  protected $moduleHandler;
+
+  /**
+   * The entity type manager.
+   *
+   * @var \Drupal\Core\Entity\EntityTypeManagerInterface
+   */
+  protected $entityTypeManager;
+
+  /**
+   * Drupal container.
+   *
+   * @var null|\Symfony\Component\DependencyInjection\ContainerInterface
+   */
+  protected $container;
+
+  /**
+   * Class constructor.
+   *
+   * @param \Drupal\Core\Extension\ModuleHandler $module_handler
+   *   The module handler.
+   * @param \Drupal\Core\Entity\EntityTypeManagerInterface $entity_type_manager
+   *   The entity type manager.
+   * @param \Symfony\Component\DependencyInjection\ContainerInterface $container
+   *   The messenger service.
+   */
+  public function __construct(ModuleHandler $module_handler, EntityTypeManagerInterface $entity_type_manager, ContainerInterface $container) {
+    parent::__construct();
+    $this->moduleHandler = $module_handler;
+    $this->entityTypeManager = $entity_type_manager;
+    $this->container = $container;
+  }
+
+  /**
    * Sets up the test.
    */
   public function setUp() {
-    parent::setUp(self::$modules);
+    parent::setUp();
     $user = $this->drupalCreateUser(self::$roles);
     $this->drupalLogin($user);
   }
@@ -60,15 +106,14 @@ class CacheFlushUICRUD extends WebTestBase {
     $this->assertFieldByName('title');
     $this->assertFieldByName('op', t('Save'));
 
-    $tabs = \Drupal::moduleHandler()->invokeAll('cacheflush_ui_tabs');
+    $tabs = $this->moduleHandler->invokeAll('cacheflush_ui_tabs');
     if ($tabs) {
       foreach ($tabs as $key => $value) {
         $this->assertText($value['name']);
       }
     }
 
-    $checkboxes = CacheflushApi::create(\Drupal::getContainer())
-      ->getOptionList();
+    $checkboxes = CacheflushApi::create($this->container)->getOptionList();
     if ($checkboxes) {
       foreach ($checkboxes as $key => $value) {
         $this->assertFieldByName($value['category'] . "[$key]");
@@ -107,22 +152,22 @@ class CacheFlushUICRUD extends WebTestBase {
       'vertical_tabs_core[config]' => FALSE,
     ];
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/edit');
-    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 1, 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[config]', 1, 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[default]', 0, 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
 
     $this->drupalPostForm('cacheflush/' . $entities[0]->id() . '/edit', $data2, t('Save'));
 
-    \Drupal::entityTypeManager()
+    $this->entityTypeManager
       ->getStorage('cacheflush')
       ->resetCache([$entities[0]->id()]);
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'UpdatedEntityTitle']));
     $this->assertEqual($entities[0]->getTitle(), 'UpdatedEntityTitle', 'Entity successfully updated.');
 
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/edit');
-    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 1, 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[config]', 0, 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[default]', 1, 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
+    $this->assertFieldByName('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
 
     // Test delete page and delete.
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/delete');

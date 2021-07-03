@@ -1,15 +1,20 @@
 <?php
 
-namespace Drupal\cacheflush_entity\Tests;
+namespace Drupal\Tests\cacheflush_entity\Functional;
 
-use Drupal\simpletest\WebTestBase;
+use \Drupal\Tests\BrowserTestBase;
 
 /**
  * Test cacheflush entity functionality.
  *
  * @group cacheflush
  */
-class CacheFlushEntityTest extends WebTestBase {
+class CacheFlushEntityTest extends BrowserTestBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  protected $defaultTheme = 'stark';
 
   /**
    * A user with permission to administer feeds and create content.
@@ -29,7 +34,7 @@ class CacheFlushEntityTest extends WebTestBase {
    * Sets up the test.
    */
   protected function setUp() {
-    parent::setUp(self::$modules);
+    parent::setUp();
     $this->adminUser = $this->createUser();
   }
 

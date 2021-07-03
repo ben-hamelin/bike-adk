@@ -1,15 +1,20 @@
 <?php
 
-namespace Drupal\cacheflush_cron\Tests;
+namespace Drupal\Tests\cacheflush_cron\Functional;
 
-use Drupal\simpletest\WebTestBase;
+use Drupal\Tests\BrowserTestBase;
 
 /**
  * Test cacheflush Cron UI.
  *
  * @group cacheflush
  */
-class CacheFlushCronUI extends WebTestBase {
+class CacheFlushCronUI extends BrowserTestBase {
+
+  /**
+   * {@inheritdoc}
+   */
+  protected $defaultTheme = 'stark';
 
   /**
    * Modules to enable.
@@ -38,14 +43,6 @@ class CacheFlushCronUI extends WebTestBase {
     parent::setUp();
     $user = $this->drupalCreateUser(self::$roles);
     $this->drupalLogin($user);
-  }
-
-  /**
-   * Run test functions.
-   */
-  public function testUi() {
-    $this->addForm();
-    $this->editForm();
   }
 
   /**
