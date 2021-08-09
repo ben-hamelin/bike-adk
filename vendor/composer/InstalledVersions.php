@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => '37ebfdc502ba8afae9a75d76afa2f71513dccef6',
+    'reference' => 'ae7f0d34031f1dd17fcdc28d91e8cb5c328b5289',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -800,7 +800,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => '37ebfdc502ba8afae9a75d76afa2f71513dccef6',
+      'reference' => 'ae7f0d34031f1dd17fcdc28d91e8cb5c328b5289',
     ),
     'drupal/link' => 
     array (
@@ -1133,12 +1133,12 @@ private static $installed = array (
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '3.7.0',
-      'version' => '3.7.0.0',
+      'pretty_version' => '3.8.0',
+      'version' => '3.8.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.7',
+      'reference' => '8.x-3.8',
     ),
     'drupal/user' => 
     array (
@@ -1258,12 +1258,12 @@ private static $installed = array (
     ),
     'laminas/laminas-servicemanager' => 
     array (
-      'pretty_version' => '3.6.4',
-      'version' => '3.6.4.0',
+      'pretty_version' => '3.7.0',
+      'version' => '3.7.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => 'b1445e1a7077c21b0fad0974a1b7a11b9dbe0828',
+      'reference' => '2b0aee477fdbd3191af7c302b93dbc5fda0626f4',
     ),
     'laminas/laminas-stdlib' => 
     array (
@@ -1312,12 +1312,12 @@ private static $installed = array (
     ),
     'mglaman/phpstan-drupal' => 
     array (
-      'pretty_version' => '0.12.10',
-      'version' => '0.12.10.0',
+      'pretty_version' => '0.12.12',
+      'version' => '0.12.12.0',
       'aliases' => 
       array (
       ),
-      'reference' => 'b8b6642861662cefb86bf19d9faab01715f38b68',
+      'reference' => '548fa7cb31239997863bf695f04a9fefd04c7288',
     ),
     'nette/finder' => 
     array (
@@ -1339,12 +1339,12 @@ private static $installed = array (
     ),
     'nikic/php-parser' => 
     array (
-      'pretty_version' => 'v4.10.5',
-      'version' => '4.10.5.0',
+      'pretty_version' => 'v4.12.0',
+      'version' => '4.12.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '4432ba399e47c66624bc73c8c0f811e5c109576f',
+      'reference' => '6608f01670c3cc5079e18c1dab1104e002579143',
     ),
     'paragonie/random_compat' => 
     array (
@@ -1393,12 +1393,12 @@ private static $installed = array (
     ),
     'phpstan/phpstan' => 
     array (
-      'pretty_version' => '0.12.87',
-      'version' => '0.12.87.0',
+      'pretty_version' => '0.12.94',
+      'version' => '0.12.94.0',
       'aliases' => 
       array (
       ),
-      'reference' => 'd464e00776afb711f419faffa96826dc02e4d145',
+      'reference' => '3d0ba4c198a24e3c3fc489f3ec6ac9612c4be5d6',
     ),
     'phpstan/phpstan-deprecation-rules' => 
     array (
@@ -1422,8 +1422,8 @@ private static $installed = array (
     array (
       'provided' => 
       array (
-        0 => '^1.0',
-        1 => '1.0',
+        0 => '1.0',
+        1 => '^1.0',
       ),
     ),
     'psr/http-message' => 

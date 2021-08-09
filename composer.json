@@ -35,7 +35,7 @@
         "drupal/recaptcha": "^2.5",
         "drupal/redirect": "^1.5",
         "drupal/token": "^1.7",
-        "drupal/upgrade_status": "^3.4",
+        "drupal/upgrade_status": "^3.8",
         "drupal/webform": "^5.8"
     },
     "conflict": {
