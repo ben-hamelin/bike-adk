@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => 'f1ba6a2844ef2802901571af2188e2b7925afccc',
+    'reference' => '7a5d99180d551530f69890465c503c5101b237e9',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -130,12 +130,12 @@ private static $installed = array (
     ),
     'drupal/admin_toolbar' => 
     array (
-      'pretty_version' => '2.4.0',
-      'version' => '2.4.0.0',
+      'pretty_version' => '2.5.0',
+      'version' => '2.5.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-2.4',
+      'reference' => '8.x-2.5',
     ),
     'drupal/aggregator' => 
     array (
@@ -800,7 +800,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => 'f1ba6a2844ef2802901571af2188e2b7925afccc',
+      'reference' => '7a5d99180d551530f69890465c503c5101b237e9',
     ),
     'drupal/link' => 
     array (
@@ -1133,12 +1133,12 @@ private static $installed = array (
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '3.9.0',
-      'version' => '3.9.0.0',
+      'pretty_version' => '3.10.0',
+      'version' => '3.10.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.9',
+      'reference' => '8.x-3.10',
     ),
     'drupal/user' => 
     array (
@@ -1163,12 +1163,12 @@ private static $installed = array (
     ),
     'drupal/webform' => 
     array (
-      'pretty_version' => '5.27.0',
-      'version' => '5.27.0.0',
+      'pretty_version' => '5.28.0',
+      'version' => '5.28.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.27',
+      'reference' => '8.x-5.28',
     ),
     'drupal/workflows' => 
     array (
