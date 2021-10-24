@@ -16,13 +16,13 @@ $settings['container_yamls'][] = __DIR__ . '/services.yml';
  */
 include __DIR__ . "/settings.pantheon.php";
 
-
+/*
 function isSecure() {
   return
     (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' && $_SERVER['HTTPS'] !== 'OFF')
     || $_SERVER['SERVER_PORT'] == 443;
 }
-
+*/
 
 // Redirect the no access items to the root.
 if (0 === strpos($_SERVER['REQUEST_URI'], '/no-full-display')) {
