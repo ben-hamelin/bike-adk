@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => '4b3793733703075264b47c10befb35f235eb3b3c',
+    'reference' => '2989ce1c9589f0ffe624415f49cc804f089407b1',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -183,12 +183,12 @@ private static $installed = array (
     ),
     'drupal/better_exposed_filters' => 
     array (
-      'pretty_version' => '5.0.0-beta3',
-      'version' => '5.0.0.0-beta3',
+      'pretty_version' => '5.0.0',
+      'version' => '5.0.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-5.0-beta3',
+      'reference' => '8.x-5.0',
     ),
     'drupal/big_pipe' => 
     array (
@@ -800,7 +800,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => '4b3793733703075264b47c10befb35f235eb3b3c',
+      'reference' => '2989ce1c9589f0ffe624415f49cc804f089407b1',
     ),
     'drupal/link' => 
     array (
@@ -1133,12 +1133,12 @@ private static $installed = array (
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '3.10.0',
-      'version' => '3.10.0.0',
+      'pretty_version' => '3.11.0',
+      'version' => '3.11.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.10',
+      'reference' => '8.x-3.11',
     ),
     'drupal/user' => 
     array (
