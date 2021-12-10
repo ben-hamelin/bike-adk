@@ -1,0 +1,14 @@
+name: 'Commerce Inventory: Square'
+type: module
+description: 'Use Square as an Commerce Inventory Provider.'
+package: 'Commerce'
+dependencies:
+  - client_connection_square
+  - commerce
+  - commerce_inventory
+
+# Information added by Drupal.org packaging script on 2018-03-19
+version: '8.x-1.0-alpha1'
+core_version_requirement: ^8.9 || ^9
+project: 'commerce_inventory_square'
+datestamp: 1521466994

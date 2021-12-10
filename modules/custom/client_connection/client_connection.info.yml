@@ -1,0 +1,14 @@
+name: Client Connection Manager
+type: module
+description: Manage client connections and configuration to allow reusablility and consistancy with external clients.
+# core: 8.x
+package: Client Connection
+configure: client_connection.settings
+dependencies:
+  - system (>=8.4)
+
+# Information added by Drupal.org packaging script on 2018-03-21
+version: '8.x-1.0-alpha4'
+core_version_requirement: ^8.9 || ^9
+project: 'client_connection'
+datestamp: 1521664685

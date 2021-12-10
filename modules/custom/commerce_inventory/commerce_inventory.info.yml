@@ -1,0 +1,20 @@
+name: Commerce Inventory
+type: module
+description: Manage inventory of purchasable items.
+# core: 8.x
+package: Commerce
+dependencies:
+  - action
+  - commerce
+  - commerce_log
+  - core_extend
+  - dynamic_entity_reference
+  - entity
+  - system (>=8.6.0)
+  - views
+
+# Information added by Drupal.org packaging script on 2018-10-29
+version: '8.x-1.0-alpha6'
+core_version_requirement: ^8.9 || ^9
+project: 'commerce_inventory'
+datestamp: 1540824191
