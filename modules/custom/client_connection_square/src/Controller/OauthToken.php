@@ -7,6 +7,7 @@ use Drupal\Core\Access\AccessResult;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Url;
 use Symfony\Component\HttpFoundation\RedirectResponse;
+use Drupal\Core\TempStore\PrivateTempStoreFactory;
 
 /**
  * Provides a controller for Square access token retrieval via OAuth.
@@ -16,11 +17,11 @@ class OauthToken extends ControllerBase {
   /**
    * Gets the user temp-store factory.
    *
-   * @return \Drupal\user\PrivateTempStoreFactory
+   * @return \Drupal\Core\TempStore\PrivateTempStoreFactory
    *   The tempstore factory instance.
    */
   protected function getTempStore() {
-    return \Drupal::service('user.private_tempstore');
+    return \Drupal::service('tempstore.private');
   }
 
   /**

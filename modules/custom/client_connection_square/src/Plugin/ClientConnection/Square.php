@@ -217,7 +217,7 @@ class Square extends ClientConnectionBase implements ClientConnectionInterface, 
    *   The tempstore factory instance.
    */
   protected function getTempStore() {
-    return \Drupal::service('user.private_tempstore');
+    return \Drupal::service('tempstore.private');
   }
 
   /**

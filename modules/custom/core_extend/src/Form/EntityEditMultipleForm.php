@@ -15,7 +15,7 @@ use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Render\Element;
 use Drupal\Core\Routing\RouteMatchInterface;
 use Drupal\Core\Url;
-use Drupal\user\PrivateTempStoreFactory;
+use Drupal\Core\TempStore\PrivateTempStoreFactory;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 
@@ -55,7 +55,7 @@ class EntityEditMultipleForm extends ConfirmFormBase implements BaseFormIdInterf
   /**
    * The tempstore factory.
    *
-   * @var \Drupal\user\PrivateTempStoreFactory
+   * @var \Drupal\Core\TempStore\PrivateTempStoreFactory
    */
   protected $tempStoreFactory;
 
@@ -80,7 +80,7 @@ class EntityEditMultipleForm extends ConfirmFormBase implements BaseFormIdInterf
    *   The entity type manager.
    * @param \Drupal\Core\Field\WidgetPluginManager $field_widget_manager
    *   The field widget plugin manager.
-   * @param \Drupal\user\PrivateTempStoreFactory $temp_store_factory
+   * @param \Drupal\Core\TempStore\PrivateTempStoreFactory $temp_store_factory
    *   The tempstore factory.
    * @param \Drupal\Core\Routing\RouteMatchInterface $route_match
    *   The current route match.
@@ -102,7 +102,7 @@ class EntityEditMultipleForm extends ConfirmFormBase implements BaseFormIdInterf
     return new static(
       $container->get('entity_type.manager'),
       $container->get('plugin.manager.field.widget'),
-      $container->get('user.private_tempstore'),
+      $container->get('tempstore.private'),
       $container->get('current_route_match')
     );
   }
