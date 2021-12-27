@@ -7,7 +7,9 @@ use Drupal\commerce_inventory\InventoryProviderManager;
 use Drupal\Core\Cache\CacheBackendInterface;
 use Drupal\Core\Cache\MemoryCache\MemoryCacheInterface;
 use Drupal\Core\Database\Connection;
+use Drupal\Core\Entity\EntityFieldManagerInterface;
 use Drupal\Core\Entity\EntityInterface;
+use Drupal\Core\Entity\EntityTypeBundleInfoInterface;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
 use Drupal\Core\Entity\EntityTypeInterface;
 use Drupal\Core\Language\LanguageManagerInterface;
@@ -63,8 +65,8 @@ class InventoryLocationStorage extends CommerceContentEntityStorage implements I
    * @param \Drupal\commerce_inventory\InventoryProviderManager $inventory_provider_manager
    *   The inventory provider manager.
    */
-  public function __construct(EntityTypeInterface $entity_type, Connection $database, EntityTypeManagerInterface $entity_manager, CacheBackendInterface $cache, LanguageManagerInterface $language_manager, MemoryCacheInterface $memory_cache, EventDispatcherInterface $event_dispatcher, InventoryProviderManager $inventory_provider_manager) {
-    parent::__construct($entity_type, $database, $entity_manager, $cache, $language_manager, $memory_cache, $event_dispatcher);
+  public function __construct(EntityTypeInterface $entity_type, Connection $database, EntityFieldManagerInterface $entity_field_manager, CacheBackendInterface $cache, LanguageManagerInterface $language_manager, MemoryCacheInterface $memory_cache, EntityTypeBundleInfoInterface $entity_type_bundle_info, InventoryProviderManager $inventory_provider_manager, EntityTypeManagerInterface $entity_manager) {
+    parent::__construct($entity_type, $database, $entity_field_manager, $cache, $language_manager, $memory_cache, $entity_type_bundle_info, $entity_manager);
 
     $this->inventoryProviderManager = $inventory_provider_manager;
   }
@@ -76,12 +78,13 @@ class InventoryLocationStorage extends CommerceContentEntityStorage implements I
     return new static(
       $entity_type,
       $container->get('database'),
-      $container->get('entity_type.manager'),
+      $container->get('entity_field.manager'),
       $container->get('cache.entity'),
       $container->get('language_manager'),
       $container->get('entity.memory_cache'),
-      $container->get('event_dispatcher'),
-      $container->get('plugin.manager.commerce_inventory_provider')
+      $container->get('entity_type.bundle.info'),
+      $container->get('plugin.manager.commerce_inventory_provider'),
+      $container->get('entity_type.manager')
     );
   }
 
