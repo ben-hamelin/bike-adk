@@ -10,9 +10,7 @@
  * @param $form_id
  */
 function bikeadk_form_alter(&$form, $form_state, $form_id) {
-  //\Drupal::messenger()->addMessage(print_r($form['#id'], TRUE));
   if ($form_id === 'views-exposed-form-find-a-ride-page-3') {
     $form['#action'] = \Drupal::service('path.current')->getPath();
   }
-
 }

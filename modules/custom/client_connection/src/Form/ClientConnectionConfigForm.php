@@ -149,7 +149,7 @@ class ClientConnectionConfigForm extends EntityForm {
         $message = 'Saved the %label Client Connection Configuration.';
     }
 
-    drupal_set_message($this->t($message, ['%label' => $entity->label()]));
+    \Drupal::messenger()->addMessage($this->t($message, ['%label' => $entity->label()]));
 
     $form_state->setRedirectUrl($this->getRedirectUrl($entity));
   }

@@ -73,11 +73,11 @@ class InventoryItemEditMultiple extends EntityEditMultiple implements ContainerF
   public function executeMultiple(array $entities) {
     // Exit early if Location isn't set.
     if (is_null($this->getLocation())) {
-      drupal_set_message(t('Location required.'), 'error');
+      \Drupal::messenger()->addMessage(t('Location required.'), 'error');
       return NULL;
     }
     elseif (!$this->getLocation()->access('inventory_modify')) {
-      drupal_set_message(t('Permission required to edit inventory of this location.'), 'error');
+      \Drupal::messenger()->addMessage(t('Permission required to edit inventory of this location.'), 'error');
     }
 
     // Filter items of this location.

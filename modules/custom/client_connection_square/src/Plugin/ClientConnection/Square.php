@@ -205,7 +205,7 @@ class Square extends ClientConnectionBase implements ClientConnectionInterface, 
       $this->retrieveAccessToken($code);
     }
     else {
-      drupal_set_message($this->t('After clicking save you will be redirected to Square to sign in and connect your account.'), 'warning');
+      \Drupal::messenger()->addMessage($this->t('After clicking save you will be redirected to Square to sign in and connect your account.'), \Drupal\Core\Messenger\Messenger::TYPE_WARNING);
     }
     return $form;
   }
@@ -351,7 +351,7 @@ class Square extends ClientConnectionBase implements ClientConnectionInterface, 
       if (!empty($response_body['access_token'])) {
         $uuid = $uuid ? $uuid : $this->getEntity()->uuid();
         $this->setAccessToken($response_body['access_token'], strtotime($response_body['expires_at']), $uuid);
-        drupal_set_message($this->t('Your Drupal site and Square have been successfully connected.'));
+        \Drupal::messenger()->addMessage($this->t('Your Drupal site and Square have been successfully connected.'), \Drupal\Core\Messenger\Messenger::TYPE_WARNING);
       }
     }
   }

@@ -70,7 +70,7 @@ class ContentEntityStatusForm extends ContentEntityConfirmFormBase {
       '%label'       => $entity->label(),
       '@activated'   => ($this->activate()) ? 'activated' : 'deactivated',
     ];
-    drupal_set_message($this->t($message, $message_args));
+    \Drupal::messenger()->addMessage($this->t($message, $message_args));
     $this->logger($entity->getEntityType()->getProvider())->notice($message, $message_args);
     // Redirect back to location.
     $form_state->setRedirectUrl($this->getRedirectUrl());

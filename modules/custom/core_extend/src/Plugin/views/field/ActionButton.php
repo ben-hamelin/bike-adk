@@ -387,7 +387,7 @@ class ActionButton extends FieldPluginBase implements CacheableDependencyInterfa
   }
 
   /**
-   * Wraps drupal_set_message().
+   * Wraps \Drupal::messenger()->addMessage().
    *
    * @param string|\Drupal\Component\Render\MarkupInterface $message
    *   (optional) The translated message to be displayed to the user. For
@@ -404,7 +404,7 @@ class ActionButton extends FieldPluginBase implements CacheableDependencyInterfa
    *   message won't be repeated. Defaults to FALSE.
    */
   protected function drupalSetMessage($message = NULL, $type = 'status', $repeat = FALSE) {
-    drupal_set_message($message, $type, $repeat);
+    \Drupal::messenger()->addMessage($message, $type, $repeat);
   }
 
   /**

@@ -355,7 +355,7 @@ class EntityEditMultipleForm extends ConfirmFormBase implements BaseFormIdInterf
       // Report inventory item creation.
       $message = $this->getSubmitMessage($completed_count);
       $this->logger($this->getEntityTypeId())->notice($message->getUntranslatedString(), $message->getArguments());
-      drupal_set_message($message);
+      \Drupal::messenger()->addMessage($message);
       // Redirect back to referring url.
       $form_state->setRedirectUrl($this->getCancelUrl());
     }

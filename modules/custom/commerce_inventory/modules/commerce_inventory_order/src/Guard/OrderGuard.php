@@ -143,14 +143,14 @@ class OrderGuard implements GuardInterface {
         '@items' => implode(', ', array_column($data['items'], 'label')),
         '@transition' => strtolower($transition->getLabel()),
       ];
-      drupal_set_message(new TranslatableMarkup("The following order items have no available inventory: <strong>@items</strong>. <em>This could be caused from Inventory or Inventory Locations becoming deactivated, or by removing a Store's accessible Inventory Locations.</em>", $message_replacements), $message_type);
+      \Drupal::messenger()->addMessage(new TranslatableMarkup("The following order items have no available inventory: <strong>@items</strong>. <em>This could be caused from Inventory or Inventory Locations becoming deactivated, or by removing a Store's accessible Inventory Locations.</em>", $message_replacements), $message_type);
 
       if ($data['order_override']) {
-        drupal_set_message(new TranslatableMarkup('Restriction to <strong>@transition</strong> overridden. Unavailable inventory will not be tracked.', $message_replacements), $message_type);
+        \Drupal::messenger()->addMessage(new TranslatableMarkup('Restriction to <strong>@transition</strong> overridden. Unavailable inventory will not be tracked.', $message_replacements), $message_type);
         $data['allowed'] = TRUE;
       }
       else {
-        drupal_set_message(new TranslatableMarkup('Please fix inventory availability or remove the affected order items to <strong>@transition.</strong>', $message_replacements), $message_type);
+        \Drupal::messenger()->addMessage(new TranslatableMarkup('Please fix inventory availability or remove the affected order items to <strong>@transition.</strong>', $message_replacements), $message_type);
       }
     }
 

@@ -166,13 +166,13 @@ class InventoryItemForm extends ContentEntityForm {
 
     switch ($status) {
       case SAVED_NEW:
-        drupal_set_message($this->t('Created the %label Inventory Item.', [
+        \Drupal::messenger()->addMessage($this->t('Created the %label Inventory Item.', [
           '%label' => $entity->label(),
         ]));
         break;
 
       default:
-        drupal_set_message($this->t('Saved the %label Inventory Item.', [
+        \Drupal::messenger()->addMessage($this->t('Saved the %label Inventory Item.', [
           '%label' => $entity->label(),
         ]));
     }

@@ -89,11 +89,11 @@ class CreateInventoryItem extends EntityEditMultiple implements ContainerFactory
 
     // Exit early if Location isn't set.
     if (is_null($this->getLocation())) {
-      drupal_set_message(t('Location required.'), 'error');
+      \Drupal::messenger()->addMessage(t('Location required.'), 'error');
       return NULL;
     }
     elseif (!$this->getLocation()->access('inventory_modify')) {
-      drupal_set_message(t('Permission required to add inventory to this location.'), 'error');
+      \Drupal::messenger()->addMessage(t('Permission required to add inventory to this location.'), 'error');
     }
     // Use confirm form if commerce_inventory_item has required plugin fields.
     elseif ($this->getLocation()->isItemConfigurationRequired()) {
@@ -115,7 +115,7 @@ class CreateInventoryItem extends EntityEditMultiple implements ContainerFactory
       foreach ($inventory_items as $inventory_item) {
         switch ($inventory_item->save()) {
           case 0:
-            drupal_set_message(t('Error adding @item to @location', ['@item' => $inventory_item->label(), '@location' => $inventory_item->label()]), 'error');
+            \Drupal::messenger()->addMessage(t('Error adding @item to @location', ['@item' => $inventory_item->label(), '@location' => $inventory_item->label()]), 'error');
             break;
 
           default:
@@ -126,7 +126,7 @@ class CreateInventoryItem extends EntityEditMultiple implements ContainerFactory
       // Log action and notify user.
       $message = $this->formatPlural($count, 'Added 1 purchasable item to @location.', 'Added @count purchasable items to @location.', ['@location' => $this->location->label()]);
       \Drupal::logger('commerce_inventory')->notice($message->render());
-      drupal_set_message($message);
+      \Drupal::messenger()->addMessage($message);
       Cache::invalidateTags(['commerce_inventory_item_list']);
     }
 
