@@ -2,7 +2,8 @@
 
 namespace Drupal\client_connection\Plugin\ClientConnection;
 
-use Drupal\Component\Plugin\ConfigurablePluginInterface;
+use Drupal\Component\Plugin\ConfigurableInterface;
+use Drupal\Component\Plugin\DependentPluginInterface;
 use Drupal\Component\Plugin\ContextAwarePluginInterface;
 use Drupal\Core\Cache\CacheableDependencyInterface;
 use Drupal\Core\Plugin\PluginFormInterface;
@@ -11,7 +12,7 @@ use Drupal\Core\Plugin\PluginWithFormsInterface;
 /**
  * Defines an interface for Client Connection plugins.
  */
-interface ClientConnectionInterface extends CacheableDependencyInterface, ConfigurablePluginInterface, ContextAwarePluginInterface, PluginFormInterface, PluginWithFormsInterface {
+interface ClientConnectionInterface extends CacheableDependencyInterface, ConfigurableInterface, DependentPluginInterface, ContextAwarePluginInterface, PluginFormInterface, PluginWithFormsInterface {
 
   /**
    * Gets the user-facing client label.
