@@ -30,6 +30,7 @@
         "drupal/core-vendor-hardening": "^9.2",
         "drupal/dynamic_entity_reference": "^2.0@alpha",
         "drupal/entity": "^1.1",
+        "drupal/honeypot": "^2.0",
         "drupal/image_widget_crop": "^2.2",
         "drupal/inline_entity_form": "^1.0@RC",
         "drupal/mailchimp": "^1.12",

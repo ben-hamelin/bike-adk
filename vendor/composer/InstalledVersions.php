@@ -19,7 +19,7 @@ private static $installed = array (
     'aliases' => 
     array (
     ),
-    'reference' => 'ca9e81babde611698f8428717f3e40a97ad753bd',
+    'reference' => 'f3e822a54d0a915b02b5ea609a92f07b4f106790',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -794,6 +794,15 @@ private static $installed = array (
         0 => '9.3.6',
       ),
     ),
+    'drupal/honeypot' => 
+    array (
+      'pretty_version' => '2.0.2',
+      'version' => '2.0.2.0',
+      'aliases' => 
+      array (
+      ),
+      'reference' => '2.0.2',
+    ),
     'drupal/image' => 
     array (
       'replaced' => 
@@ -897,7 +906,7 @@ private static $installed = array (
       'aliases' => 
       array (
       ),
-      'reference' => 'ca9e81babde611698f8428717f3e40a97ad753bd',
+      'reference' => 'f3e822a54d0a915b02b5ea609a92f07b4f106790',
     ),
     'drupal/link' => 
     array (
