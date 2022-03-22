@@ -6,7 +6,7 @@
     'aliases' => 
     array (
     ),
-    'reference' => 'f3e822a54d0a915b02b5ea609a92f07b4f106790',
+    'reference' => '86b5dd26581d0cecec3be83f77a269671a89c0bb',
     'name' => 'drupal/legacy-project',
   ),
   'versions' => 
@@ -121,7 +121,7 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/address' => 
@@ -146,7 +146,7 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/allowed_formats' => 
@@ -162,28 +162,28 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/ban' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/bartik' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/basic_auth' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/better_exposed_filters' => 
@@ -199,35 +199,35 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/block' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/block_content' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/book' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/breakpoint' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/cacheflush' => 
@@ -261,42 +261,42 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/ckeditor5' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/claro' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/classy' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/color' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/comment' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/commerce' => 
@@ -366,262 +366,262 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/config_translation' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/contact' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/content_moderation' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/content_translation' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/contextual' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core' => 
     array (
-      'pretty_version' => '9.3.6',
-      'version' => '9.3.6.0',
+      'pretty_version' => '9.3.9',
+      'version' => '9.3.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => '2c0c89a0f49fab56f8322721888cdfa28fe98c3a',
+      'reference' => '86b0c4496e20ae7f945e9a7f0404fafe191ab774',
     ),
     'drupal/core-annotation' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-assertion' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-bridge' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-class-finder' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-composer-scaffold' => 
     array (
-      'pretty_version' => '9.3.6',
-      'version' => '9.3.6.0',
+      'pretty_version' => '9.3.9',
+      'version' => '9.3.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => 'd3e0b1d707125c5de0f54315906e65654c3608da',
+      'reference' => 'a9dd9def8891e1c388719474720b57d3fe929a2f',
     ),
     'drupal/core-datetime' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-dependency-injection' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-diff' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-discovery' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-event-dispatcher' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-file-cache' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-file-security' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-filesystem' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-front-matter' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-gettext' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-graph' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-http-foundation' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-php-storage' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-plugin' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-project-message' => 
     array (
-      'pretty_version' => '9.3.6',
-      'version' => '9.3.6.0',
+      'pretty_version' => '9.3.9',
+      'version' => '9.3.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => '812d6da43dd49cc210af62e80fa92189e68e565a',
+      'reference' => '69664743736977676e11f824301ea3e925a712fc',
     ),
     'drupal/core-proxy-builder' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-recommended' => 
     array (
-      'pretty_version' => '9.3.6',
-      'version' => '9.3.6.0',
+      'pretty_version' => '9.3.9',
+      'version' => '9.3.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => '1b24d3f87b55510f85d8495a63e141e601e32a88',
+      'reference' => '3ce3f2b6145de56178e006fb2ef94089d32cf411',
     ),
     'drupal/core-render' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-serialization' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-transliteration' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-utility' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-uuid' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/core-vendor-hardening' => 
     array (
-      'pretty_version' => '9.3.6',
-      'version' => '9.3.6.0',
+      'pretty_version' => '9.3.9',
+      'version' => '9.3.9.0',
       'aliases' => 
       array (
       ),
-      'reference' => '9df7917c08e81b2b5f94c1c101c03326ef462cb4',
+      'reference' => '1c867b32b93200ef00840c5f153ae7750fa3ca7b',
     ),
     'drupal/core-version' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/crop' => 
@@ -646,60 +646,60 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/datetime_range' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/dblog' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/dynamic_entity_reference' => 
     array (
-      'pretty_version' => '2.0.0-alpha17',
-      'version' => '2.0.0.0-alpha17',
+      'pretty_version' => '2.0.0-alpha19',
+      'version' => '2.0.0.0-alpha19',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-2.0-alpha17',
+      'reference' => '8.x-2.0-alpha19',
     ),
     'drupal/dynamic_page_cache' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/editor' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/entity' => 
     array (
-      'pretty_version' => '1.2.0',
-      'version' => '1.2.0.0',
+      'pretty_version' => '1.3.0',
+      'version' => '1.3.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.2',
+      'reference' => '8.x-1.3',
     ),
     'drupal/entity_reference' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/entity_reference_revisions' => 
@@ -715,70 +715,70 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/field_layout' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/field_ui' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/file' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/filter' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/forum' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/hal' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/help' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/help_topics' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/history' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/honeypot' => 
@@ -794,7 +794,7 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/image_widget_crop' => 
@@ -808,18 +808,18 @@
     ),
     'drupal/inline_entity_form' => 
     array (
-      'pretty_version' => '1.0.0-rc9',
-      'version' => '1.0.0.0-RC9',
+      'pretty_version' => '1.0.0-rc10',
+      'version' => '1.0.0.0-RC10',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.0-rc9',
+      'reference' => '8.x-1.0-rc10',
     ),
     'drupal/inline_form_errors' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/jquery_ui' => 
@@ -862,28 +862,28 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/language' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/layout_builder' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/layout_discovery' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/legacy-project' => 
@@ -893,20 +893,20 @@
       'aliases' => 
       array (
       ),
-      'reference' => 'f3e822a54d0a915b02b5ea609a92f07b4f106790',
+      'reference' => '86b5dd26581d0cecec3be83f77a269671a89c0bb',
     ),
     'drupal/link' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/locale' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/mailchimp' => 
@@ -922,28 +922,28 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/media_library' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/menu_link_content' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/menu_ui' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/metatag' => 
@@ -959,86 +959,86 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/migrate_drupal' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/migrate_drupal_multilingual' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/migrate_drupal_ui' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/minimal' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/node' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/olivero' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/options' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/page_cache' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/paragraphs' => 
     array (
-      'pretty_version' => '1.12.0',
-      'version' => '1.12.0.0',
+      'pretty_version' => '1.13.0',
+      'version' => '1.13.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-1.12',
+      'reference' => '8.x-1.13',
     ),
     'drupal/path' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/path_alias' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/pathauto' => 
@@ -1063,14 +1063,14 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/rdf' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/redirect' => 
@@ -1086,63 +1086,63 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/rest' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/search' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/serialization' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/settings_tray' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/seven' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/shortcut' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/standard' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/stark' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/state_machine' => 
@@ -1158,42 +1158,42 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/syslog' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/system' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/taxonomy' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/telephone' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/text' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/token' => 
@@ -1209,58 +1209,58 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/tour' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/tracker' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/update' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/upgrade_status' => 
     array (
-      'pretty_version' => '3.13.0',
-      'version' => '3.13.0.0',
+      'pretty_version' => '3.14.0',
+      'version' => '3.14.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8.x-3.13',
+      'reference' => '8.x-3.14',
     ),
     'drupal/user' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/views' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/views_ui' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/webform' => 
@@ -1276,14 +1276,14 @@
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'drupal/workspaces' => 
     array (
       'replaced' => 
       array (
-        0 => '9.3.6',
+        0 => '9.3.9',
       ),
     ),
     'egulias/email-validator' => 
@@ -1315,12 +1315,12 @@
     ),
     'guzzlehttp/psr7' => 
     array (
-      'pretty_version' => '1.8.3',
-      'version' => '1.8.3.0',
+      'pretty_version' => '1.8.5',
+      'version' => '1.8.5.0',
       'aliases' => 
       array (
       ),
-      'reference' => '1afdd860a2566ed3c2b0b4a3de6e23434a79ec85',
+      'reference' => '337e3ad8e5716c15f9657bd214d16cc5e69df268',
     ),
     'laminas/laminas-diactoros' => 
     array (
@@ -1351,12 +1351,12 @@
     ),
     'laminas/laminas-servicemanager' => 
     array (
-      'pretty_version' => '3.7.0',
-      'version' => '3.7.0.0',
+      'pretty_version' => '3.10.0',
+      'version' => '3.10.0.0',
       'aliases' => 
       array (
       ),
-      'reference' => '2b0aee477fdbd3191af7c302b93dbc5fda0626f4',
+      'reference' => 'e52b985909e0940bf22d34f322eb3f48bbef6bd1',
     ),
     'laminas/laminas-stdlib' => 
     array (
@@ -1375,15 +1375,6 @@
       array (
       ),
       'reference' => '8879e75d03e09b0d6787e6680cfa255afd4645a7',
-    ),
-    'laminas/laminas-zendframework-bridge' => 
-    array (
-      'pretty_version' => '1.4.1',
-      'version' => '1.4.1.0',
-      'aliases' => 
-      array (
-      ),
-      'reference' => '88bf037259869891afce6504cacc4f8a07b24d0f',
     ),
     'masterminds/html5' => 
     array (
@@ -1405,30 +1396,12 @@
     ),
     'mglaman/phpstan-drupal' => 
     array (
-      'pretty_version' => '1.1.4',
-      'version' => '1.1.4.0',
+      'pretty_version' => '1.1.13',
+      'version' => '1.1.13.0',
       'aliases' => 
       array (
       ),
-      'reference' => 'f51ff1ad597480944a7d2f255484a4255daa6e13',
-    ),
-    'nette/finder' => 
-    array (
-      'pretty_version' => 'v2.5.3',
-      'version' => '2.5.3.0',
-      'aliases' => 
-      array (
-      ),
-      'reference' => '64dc25b7929b731e72a1bc84a9e57727f5d5d3e8',
-    ),
-    'nette/utils' => 
-    array (
-      'pretty_version' => 'v3.2.7',
-      'version' => '3.2.7.0',
-      'aliases' => 
-      array (
-      ),
-      'reference' => '0af4e3de4df9f1543534beab255ccf459e7a2c99',
+      'reference' => '6150d442fd0a272c5a031647e2e145cdebec82cb',
     ),
     'nikic/php-parser' => 
     array (
@@ -1477,12 +1450,12 @@
     ),
     'phpstan/phpstan' => 
     array (
-      'pretty_version' => '1.4.6',
-      'version' => '1.4.6.0',
+      'pretty_version' => '1.4.10',
+      'version' => '1.4.10.0',
       'aliases' => 
       array (
       ),
-      'reference' => '8a7761f1c520e0dad6e04d862fdc697445457cfe',
+      'reference' => '898c479c39caa727bedf4311dd294a8f4e250e72',
     ),
     'phpstan/phpstan-deprecation-rules' => 
     array (
@@ -1701,6 +1674,15 @@
         0 => '1.1',
       ),
     ),
+    'symfony/finder' => 
+    array (
+      'pretty_version' => 'v5.4.3',
+      'version' => '5.4.3.0',
+      'aliases' => 
+      array (
+      ),
+      'reference' => '231313534dded84c7ecaa79d14bc5da4ccb69b7d',
+    ),
     'symfony/http-client-contracts' => 
     array (
       'pretty_version' => 'v2.5.0',
@@ -1784,8 +1766,8 @@
     ),
     'symfony/polyfill-php72' => 
     array (
-      'pretty_version' => 'v1.24.0',
-      'version' => '1.24.0.0',
+      'pretty_version' => 'v1.25.0',
+      'version' => '1.25.0.0',
       'aliases' => 
       array (
       ),
@@ -1793,8 +1775,8 @@
     ),
     'symfony/polyfill-php73' => 
     array (
-      'pretty_version' => 'v1.24.0',
-      'version' => '1.24.0.0',
+      'pretty_version' => 'v1.25.0',
+      'version' => '1.25.0.0',
       'aliases' => 
       array (
       ),
@@ -1948,13 +1930,6 @@
       array (
       ),
       'reference' => 'c8e5dbe65caef285fec8057a4c718a0d4138d1ee',
-    ),
-    'zendframework/zend-servicemanager' => 
-    array (
-      'replaced' => 
-      array (
-        0 => '^3.4.0',
-      ),
     ),
   ),
 );
