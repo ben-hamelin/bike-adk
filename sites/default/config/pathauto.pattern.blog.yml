@@ -10,13 +10,13 @@ type: 'canonical_entities:node'
 pattern: 'blog/[node:title]'
 selection_criteria:
   fba4b94e-8f11-4e4a-b609-5cdc5f7e7c2c:
-    id: node_type
-    bundles:
-      blog: blog
+    id: 'entity_bundle:node'
     negate: false
+    uuid: fba4b94e-8f11-4e4a-b609-5cdc5f7e7c2c
     context_mapping:
       node: node
-    uuid: fba4b94e-8f11-4e4a-b609-5cdc5f7e7c2c
+    bundles:
+      blog: blog
 selection_logic: and
 weight: -5
 relationships: {  }

@@ -1,21 +1,21 @@
+_core:
+  default_config_hash: o4bYR9ZupWb3AsOIizTUG4g-nu1mdJqA59UB7QT-ifQ
 definitions:
   contact__site_page:
-    enabled: true
     menu_name: footer
     parent: ''
     weight: 0
     expanded: false
+    enabled: true
   standard__front_page:
-    weight: -49
     menu_name: main
     parent: ''
-    enabled: false
+    weight: -48
     expanded: false
+    enabled: false
   mailchimp__admin:
     menu_name: admin
     parent: system.admin_config_services
     weight: 0
     expanded: true
     enabled: true
-_core:
-  default_config_hash: o4bYR9ZupWb3AsOIizTUG4g-nu1mdJqA59UB7QT-ifQ

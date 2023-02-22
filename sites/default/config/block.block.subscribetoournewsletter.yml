@@ -1,9 +1,9 @@
-uuid: f1568920-9990-4150-b712-8e43e39db42f
+uuid: a02fa25d-87f5-4b8e-8748-f7b1372903f4
 langcode: en
 status: true
 dependencies:
   content:
-    - 'block_content:basic:541e9a8d-72ab-4a0e-b7fe-ceb734b37752'
+    - 'block_content:basic:fea2a102-e557-4c39-8c4a-aa854702a09e'
   module:
     - block_content
   theme:
@@ -13,12 +13,12 @@ theme: bikeadk
 region: footer
 weight: 0
 provider: null
-plugin: 'block_content:541e9a8d-72ab-4a0e-b7fe-ceb734b37752'
+plugin: 'block_content:fea2a102-e557-4c39-8c4a-aa854702a09e'
 settings:
-  id: 'block_content:541e9a8d-72ab-4a0e-b7fe-ceb734b37752'
+  id: 'block_content:fea2a102-e557-4c39-8c4a-aa854702a09e'
   label: 'Subscribe to Our Newsletter'
-  provider: block_content
   label_display: visible
+  provider: block_content
   status: true
   info: ''
   view_mode: full

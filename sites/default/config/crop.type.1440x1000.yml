@@ -2,8 +2,8 @@ uuid: 3c8ffe8b-324f-4839-89f4-d213bcb7a039
 langcode: en
 status: true
 dependencies: {  }
-id: 1440x1000
 label: 1440x1000
+id: 1440x1000
 description: ''
 aspect_ratio: '36:25'
 soft_limit_width: null

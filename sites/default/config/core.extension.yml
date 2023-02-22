@@ -1,3 +1,5 @@
+_core:
+  default_config_hash: R4IF-ClDHXxblLcG0L7MgsLvfBIMAvi_skumNFQwkDc
 module:
   admin_toolbar: 0
   allowed_formats: 0
@@ -28,9 +30,14 @@ module:
   filter: 0
   help: 0
   history: 0
+  honeypot: 0
   image: 0
   image_widget_crop: 0
   inline_entity_form: 0
+  jquery_ui: 0
+  jquery_ui_datepicker: 0
+  jquery_ui_slider: 0
+  jquery_ui_touch_punch: 0
   link: 0
   mailchimp: 0
   mailchimp_signup: 0
@@ -39,6 +46,7 @@ module:
   metatag_open_graph: 0
   metatag_verification: 0
   metatag_views: 0
+  mysql: 0
   node: 0
   options: 0
   page_cache: 0
@@ -57,6 +65,7 @@ module:
   toolbar: 0
   tour: 0
   update: 0
+  upgrade_status: 0
   user: 0
   views_ui: 0
   webform: 0
@@ -67,11 +76,7 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  stable: 0
-  classy: 0
   bartik: 0
   seven: 0
   bikeadk: 0
 profile: standard
-_core:
-  default_config_hash: R4IF-ClDHXxblLcG0L7MgsLvfBIMAvi_skumNFQwkDc

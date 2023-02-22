@@ -21,9 +21,9 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    negate: 0
     target_bundles:
       promotion: promotion
+    negate: 0
     target_bundles_drag_drop:
       50_50_promotion:
         weight: 7
@@ -38,8 +38,8 @@ settings:
         weight: 10
         enabled: false
       promotion:
-        enabled: true
         weight: 11
+        enabled: true
       ride_with_gps_embed:
         weight: 12
         enabled: false

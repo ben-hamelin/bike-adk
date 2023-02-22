@@ -17,11 +17,14 @@ plugin: page_title_block
 settings:
   id: page_title_block
   label: 'Page title'
-  provider: core
   label_display: '0'
+  provider: core
 visibility:
   'entity_bundle:node':
     id: 'entity_bundle:node'
+    negate: true
+    context_mapping:
+      node: '@node.node_route_context:node'
     bundles:
       blog: blog
       event: event
@@ -30,6 +33,3 @@ visibility:
       ride_search: ride_search
       signature_events: signature_events
       sponsors: sponsors
-    negate: true
-    context_mapping:
-      node: '@node.node_route_context:node'

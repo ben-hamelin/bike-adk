@@ -1,0 +1,11 @@
+uuid: a393c42d-4807-4683-bfe5-90480d4e2347
+langcode: en
+status: true
+dependencies:
+  module:
+    - webform
+id: webform_close_action
+label: 'Close webform'
+type: webform
+plugin: webform_close_action
+configuration: {  }

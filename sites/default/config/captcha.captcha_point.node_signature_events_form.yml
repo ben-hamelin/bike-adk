@@ -4,4 +4,4 @@ status: false
 dependencies: {  }
 formId: node_signature_events_form
 captchaType: default
-label: null
+label: node_signature_events_form

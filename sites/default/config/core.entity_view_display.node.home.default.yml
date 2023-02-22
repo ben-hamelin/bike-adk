@@ -18,43 +18,43 @@ bundle: home
 mode: default
 content:
   field_next:
-    weight: 106
+    type: datetime_custom
     label: hidden
     settings:
       timezone_override: ''
       date_format: 'Y-m-d H:i:s'
     third_party_settings: {  }
-    type: datetime_custom
+    weight: 106
     region: content
   field_next_event:
-    weight: 105
+    type: entity_reference_label
     label: hidden
     settings:
       link: true
     third_party_settings: {  }
-    type: entity_reference_label
+    weight: 105
     region: content
   field_panels:
     type: entity_reference_revisions_entity_view
-    weight: 102
     label: hidden
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
+    weight: 102
     region: content
   field_slideshow:
     type: entity_reference_revisions_entity_view
-    weight: 101
     label: hidden
     settings:
       view_mode: slider
       link: ''
     third_party_settings: {  }
+    weight: 101
     region: content
   links:
-    weight: 100
-    region: content
     settings: {  }
     third_party_settings: {  }
+    weight: 100
+    region: content
 hidden: {  }

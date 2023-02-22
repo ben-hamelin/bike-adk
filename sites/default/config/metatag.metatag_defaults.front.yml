@@ -7,7 +7,8 @@ _core:
 id: front
 label: 'Front page'
 tags:
-  description: 'A road and mountain biking resource for Northern New York''s Adirondack Park regions. Search for events or find your own routes.'
-  title: 'Bike Adirondacks | Your Adirondack Cycling Source'
-  canonical_url: '[site:url]'
   shortlink: '[site:url]'
+  description: 'A road and mountain biking resource for Northern New York''s Adirondack Park regions. Search for events or find your own routes.'
+  canonical_url: '[site:url]'
+  title: 'Bike Adirondacks | Your Adirondack Cycling Source'
+  facebook_domain_verification: a0dxhm1be8y7f6beyjdigo504ip56j

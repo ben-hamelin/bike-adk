@@ -13,6 +13,7 @@ dependencies:
     - field.field.node.signature_events.field_gallery
     - field.field.node.signature_events.field_offsite_registration_link
     - field.field.node.signature_events.field_panels
+    - field.field.node.signature_events.field_registration_buttons
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
     - field.field.node.signature_events.field_sponsors
@@ -25,6 +26,7 @@ dependencies:
     - datetime
     - entity_reference_revisions
     - image
+    - link
     - text
     - user
 id: node.signature_events.default
@@ -33,138 +35,155 @@ bundle: signature_events
 mode: default
 content:
   body:
-    label: hidden
     type: text_default
-    weight: 1
+    label: hidden
     settings: {  }
     third_party_settings: {  }
+    weight: 1
     region: content
   field_amenities:
-    weight: 5
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 5
     region: content
   field_date:
-    weight: 4
+    type: datetime_default
     label: hidden
     settings:
       timezone_override: ''
       format_type: month_day
     third_party_settings: {  }
-    type: datetime_default
+    weight: 4
     region: content
   field_end_date:
-    weight: 12
+    type: datetime_default
     label: hidden
     settings:
       timezone_override: ''
       format_type: month_day
     third_party_settings: {  }
-    type: datetime_default
+    weight: 12
     region: content
   field_event_schedule:
-    weight: 10
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 10
     region: content
   field_faqs:
     type: entity_reference_revisions_entity_view
-    weight: 6
     label: hidden
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
+    weight: 6
     region: content
   field_featured_image:
     type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: 1440x1000
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
     weight: 15
     region: content
+  field_gallery:
+    type: image
     label: hidden
     settings:
-      image_style: 1440x1000
       image_link: ''
+      image_style: 1440x1000
+      image_loading:
+        attribute: lazy
     third_party_settings: {  }
-  field_gallery:
-    type: image_url
     weight: 16
     region: content
-    label: hidden
-    settings:
-      image_style: 1440x1000
-    third_party_settings: {  }
   field_offsite_registration_link:
-    weight: 11
+    type: string
     label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    type: string
+    weight: 11
     region: content
   field_panels:
-    weight: 2
+    type: entity_reference_revisions_entity_view
     label: hidden
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
-    type: entity_reference_revisions_entity_view
+    weight: 2
+    region: content
+  field_registration_buttons:
+    type: link_separate
+    label: hidden
+    settings:
+      trim_length: null
+      url_only: false
+      url_plain: false
+      rel: '0'
+      target: '0'
+    third_party_settings: {  }
+    weight: 17
     region: content
   field_registration_embed:
-    weight: 9
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 9
     region: content
   field_routes:
     type: entity_reference_revisions_entity_view
-    weight: 8
     label: hidden
     settings:
       view_mode: default
       link: ''
     third_party_settings: {  }
+    weight: 8
     region: content
   field_sponsors:
-    weight: 7
+    type: entity_reference_entity_view
     label: hidden
     settings:
       view_mode: default
       link: false
     third_party_settings: {  }
-    type: entity_reference_entity_view
+    weight: 7
     region: content
   field_sub_heading:
-    weight: 13
+    type: string
     label: hidden
     settings:
       link_to_entity: false
     third_party_settings: {  }
-    type: string
+    weight: 13
     region: content
   field_tags:
-    weight: 3
+    type: entity_reference_label
     label: hidden
     settings:
       link: true
     third_party_settings: {  }
-    type: entity_reference_label
+    weight: 3
     region: content
   field_tracking_scripts:
-    weight: 14
+    type: text_default
     label: hidden
     settings: {  }
     third_party_settings: {  }
-    type: text_default
+    weight: 14
     region: content
   links:
-    weight: 0
-    region: content
     settings: {  }
     third_party_settings: {  }
+    weight: 0
+    region: content
 hidden: {  }

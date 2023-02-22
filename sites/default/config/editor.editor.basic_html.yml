@@ -34,11 +34,7 @@ settings:
           items:
             - Format
             - Blockquote
-  plugins:
-    stylescombo:
-      styles: ''
-    language:
-      language_list: un
+  plugins: {  }
 image_upload:
   status: true
   scheme: public

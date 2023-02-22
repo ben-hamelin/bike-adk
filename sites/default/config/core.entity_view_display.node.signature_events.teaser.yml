@@ -14,6 +14,7 @@ dependencies:
     - field.field.node.signature_events.field_gallery
     - field.field.node.signature_events.field_offsite_registration_link
     - field.field.node.signature_events.field_panels
+    - field.field.node.signature_events.field_registration_buttons
     - field.field.node.signature_events.field_registration_embed
     - field.field.node.signature_events.field_routes
     - field.field.node.signature_events.field_sponsors
@@ -30,17 +31,17 @@ bundle: signature_events
 mode: teaser
 content:
   body:
-    label: hidden
     type: text_summary_or_trimmed
-    weight: 101
+    label: hidden
     settings:
       trim_length: 600
     third_party_settings: {  }
+    weight: 101
     region: content
   links:
-    weight: 100
     settings: {  }
     third_party_settings: {  }
+    weight: 100
     region: content
 hidden:
   field_amenities: true
@@ -52,6 +53,7 @@ hidden:
   field_gallery: true
   field_offsite_registration_link: true
   field_panels: true
+  field_registration_buttons: true
   field_registration_embed: true
   field_routes: true
   field_sponsors: true

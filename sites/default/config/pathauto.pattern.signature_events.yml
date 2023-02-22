@@ -10,13 +10,13 @@ type: 'canonical_entities:node'
 pattern: 'events/[node:title]'
 selection_criteria:
   9b821af7-4661-4990-94cc-e3c03fc6d3a5:
-    id: node_type
-    bundles:
-      signature_events: signature_events
+    id: 'entity_bundle:node'
     negate: false
+    uuid: 9b821af7-4661-4990-94cc-e3c03fc6d3a5
     context_mapping:
       node: node
-    uuid: 9b821af7-4661-4990-94cc-e3c03fc6d3a5
+    bundles:
+      signature_events: signature_events
 selection_logic: and
 weight: -5
 relationships: {  }

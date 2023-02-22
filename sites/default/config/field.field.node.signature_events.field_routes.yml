@@ -21,9 +21,9 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    negate: 0
     target_bundles:
       ride_with_gps_embed: ride_with_gps_embed
+    negate: 0
     target_bundles_drag_drop:
       50_50_promotion:
         weight: 7
@@ -41,6 +41,6 @@ settings:
         weight: 11
         enabled: false
       ride_with_gps_embed:
-        enabled: true
         weight: 12
+        enabled: true
 field_type: entity_reference_revisions

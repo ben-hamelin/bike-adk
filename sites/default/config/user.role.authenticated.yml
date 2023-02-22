@@ -1,7 +1,16 @@
 uuid: 508237d6-e852-4ed5-9c3d-ca731a9d24aa
 langcode: en
 status: true
-dependencies: {  }
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.iframe_embed
+  module:
+    - filter
+    - honeypot
+    - search
+    - shortcut
+    - system
 _core:
   default_config_hash: btW6TFHajhy7Eo6YUvdFiPh4TcPggo8GBXYctjV6zag
 id: authenticated
@@ -9,16 +18,10 @@ label: 'Authenticated user'
 weight: 1
 is_admin: false
 permissions:
-  - 'access checkout'
-  - 'access comments'
   - 'access content'
   - 'access shortcuts'
-  - 'access site-wide contact form'
-  - 'manage own commerce_payment_method'
-  - 'post comments'
+  - 'administer honeypot'
+  - 'bypass honeypot protection'
   - 'search content'
-  - 'skip comment approval'
   - 'use text format basic_html'
   - 'use text format iframe_embed'
-  - 'view commerce_product'
-  - 'view own commerce_order'
