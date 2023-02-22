@@ -174,3 +174,8 @@ fieldset#edit-gravel-tags--2--wrapper legend {display: none;}
 #views-exposed-form-blog-block-1 {
   margin-bottom: 2em;
 }
+
+div#toolbar-administration {
+  z-index: 9999;
+  position: absolute;
+}
