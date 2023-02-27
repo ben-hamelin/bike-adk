@@ -1,10 +1,11 @@
 name: bike-adk
 recipe: pantheon
 config:
+  php: "8.0"
   framework: drupal8
   site: bike-adk
   id: d97c80c5-4c29-4765-b3b9-124eb689a304
 
 services:
   database:
-    type: mariadb:10.3
+    type: mariadb:10.4

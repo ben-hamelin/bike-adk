@@ -140,7 +140,6 @@
               <li><a href="#tab__4" role="tab">Routes</a></li>
               <li><a href="#tab__5" role="tab">FAQ</a></li>
               <li><a href="#tab__6" role="tab">Amenities</a></li>
-              <li><a href="#tab__7" role="tab">Gallery</a></li>
             </ul>
           </div>
           <!--END Tab Navigation-->
@@ -214,15 +213,6 @@
             </section>
             <!--END Tab: Meta-->
 
-            <!--Tab: Photo Grid-->
-            <div class="tab__content" id="tab__7" role="tabpanel">
-              <h2>Gallery</h2>
-              <div class="photos-grid">
-                {{ remove_comments(content.field_gallery|render) }}
-              </div>
-            </div>
-            <!--END Tab: Photo Grid-->
-
           </div>
           <!--END Tab Content Wrappers-->
 
@@ -231,6 +221,17 @@
     </div>
   </div>
   <!--END Event Tabs-->
+
+
+
+  {% if content.field_gallery is not empty or content.field_gallery|render|striptags|trim is not empty %}
+    {{ attach_library('bikeadk/fslightbox') }}
+    <div class="globalWidth">
+      <div class="photos-grid">
+        {{ remove_comments(content.field_gallery|render) }}
+      </div>
+    </div>
+  {% endif %}
 
   {% if remove_comments(content.field_sponsors|render)|trim != '' %}
   <!--Sponsors-->
