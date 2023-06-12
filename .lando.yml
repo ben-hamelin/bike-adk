@@ -9,3 +9,5 @@ config:
 services:
   database:
     type: mariadb:10.4
+
+
