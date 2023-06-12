@@ -5,7 +5,7 @@
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
-        'reference' => '50f3e43ec05e9853fe287e510f05fe8b35a1824d',
+        'reference' => 'd18052c96d960ed09639a3a44992a480f1d55049',
         'name' => 'drupal/legacy-project',
         'dev' => true,
     ),
@@ -568,7 +568,7 @@
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
-            'reference' => '50f3e43ec05e9853fe287e510f05fe8b35a1824d',
+            'reference' => 'd18052c96d960ed09639a3a44992a480f1d55049',
             'dev_requirement' => false,
         ),
         'drupal/mailchimp' => array(

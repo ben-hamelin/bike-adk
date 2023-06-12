@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "00ca5b270ea83658ce36cd46556ec35a",
+    "content-hash": "5732d047469324059bd10cb895c9531a",
     "packages": [
         {
             "name": "apimatic/jsonmapper",
