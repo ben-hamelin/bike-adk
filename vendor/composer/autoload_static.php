@@ -52,10 +52,6 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         array (
             'cweagans\\Composer\\' => 18,
         ),
-        'a' => 
-        array (
-            'apimatic\\jsonmapper\\' => 20,
-        ),
         'T' => 
         array (
             'Twig\\' => 5,
@@ -93,7 +89,7 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
             'Symfony\\Component\\Console\\' => 26,
             'Symfony\\Cmf\\Component\\Routing\\' => 30,
             'Symfony\\Bridge\\PsrHttpMessage\\' => 30,
-            'Square\\' => 7,
+            'SquareConnect\\' => 14,
         ),
         'P' => 
         array (
@@ -165,10 +161,6 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         'cweagans\\Composer\\' => 
         array (
             0 => __DIR__ . '/..' . '/cweagans/composer-patches/src',
-        ),
-        'apimatic\\jsonmapper\\' => 
-        array (
-            0 => __DIR__ . '/..' . '/apimatic/jsonmapper/src',
         ),
         'Twig\\' => 
         array (
@@ -298,9 +290,9 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         array (
             0 => __DIR__ . '/..' . '/symfony/psr-http-message-bridge',
         ),
-        'Square\\' => 
+        'SquareConnect\\' => 
         array (
-            0 => __DIR__ . '/..' . '/square/square/src',
+            0 => __DIR__ . '/..' . '/square/connect/lib',
         ),
         'Psr\\Log\\' => 
         array (
@@ -417,7 +409,7 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         ),
         'Doctrine\\Common\\Collections\\' => 
         array (
-            0 => __DIR__ . '/..' . '/doctrine/collections/lib/Doctrine/Common/Collections',
+            0 => __DIR__ . '/..' . '/doctrine/collections/src',
         ),
         'Doctrine\\Common\\Annotations\\' => 
         array (
@@ -450,13 +442,6 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
     );
 
     public static $prefixesPsr0 = array (
-        'U' => 
-        array (
-            'Unirest\\' => 
-            array (
-                0 => __DIR__ . '/..' . '/apimatic/unirest-php/src',
-            ),
-        ),
         'T' => 
         array (
             'Twig_' => 

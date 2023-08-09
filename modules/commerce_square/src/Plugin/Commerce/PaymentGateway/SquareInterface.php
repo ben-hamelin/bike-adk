@@ -14,8 +14,10 @@ interface SquareInterface extends OnsitePaymentGatewayInterface, SupportsAuthori
   /**
    * Gets a configured API client.
    *
-   * @return \Square\SquareClient
+   * @return \SquareConnect\ApiClient
    *   The API client.
+   *
+   * @deprecated Use \Drupal\commerce_square\Connect::getClient
    */
   public function getApiClient();
 

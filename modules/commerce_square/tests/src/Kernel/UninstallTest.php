@@ -11,10 +11,7 @@ use Drupal\KernelTests\KernelTestBase;
  */
 class UninstallTest extends KernelTestBase {
 
-  /**
-   * {@inheritdoc}
-   */
-  protected static $modules = [
+  public static $modules = [
     'system',
     'commerce_square',
     'commerce_number_pattern',

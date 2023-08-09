@@ -18,7 +18,7 @@ class ConfigureGatewayTest extends CommerceWebDriverTestBase {
    *
    * @var array
    */
-  protected static $modules = [
+  public static $modules = [
     'commerce_payment',
     'commerce_square',
   ];

@@ -2,83 +2,17 @@
 
 namespace Drupal\commerce_square\Form;
 
-use Drupal\commerce_square\Connect;
-use Drupal\Core\Access\CsrfTokenGenerator;
-use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Form\ConfigFormBase;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Routing\TrustedRedirectResponse;
 use Drupal\Core\Url;
-use Square\Environment;
-use Square\Exceptions\ApiException;
-use Square\Models\ObtainTokenRequest;
-use Symfony\Component\DependencyInjection\ContainerInterface;
+use SquareConnect\Api\OAuthApi;
+use SquareConnect\ApiException;
+use SquareConnect\Model\ObtainTokenRequest;
 use Symfony\Component\HttpFoundation\RedirectResponse;
-use Drupal\commerce_square\ErrorHelper;
-use Drupal\Core\State\State;
 
-/**
- * Provides a configuration form for Square settings.
- */
 class SquareSettings extends ConfigFormBase {
 
-  /**
-   * The state store.
-   *
-   * @var \Drupal\Core\State\State
-   */
-  protected $state;
-
-  /**
-   * The Connect application.
-   *
-   * @var \Drupal\commerce_square\Connect
-   */
-  protected $connect;
-
-  /**
-   * The csrf token generator.
-   *
-   * @var \Drupal\Core\Access\CsrfTokenGenerator
-   */
-  protected $csrfToken;
-
-  /**
-   * Constructs a new SquareSettings object.
-   *
-   * @param \Drupal\Core\Config\ConfigFactoryInterface $config_factory
-   *   The config factory.
-   * @param \Drupal\Core\State\State $state
-   *   The object State.
-   * @param \Drupal\commerce_square\Connect $connect
-   *   The Connect application.
-   * @param \Drupal\Core\Access\CsrfTokenGenerator $csrf_token_generator
-   *   The CSRF token generator.
-   */
-  public function __construct(ConfigFactoryInterface $config_factory, State $state, Connect $connect, CsrfTokenGenerator $csrf_token_generator) {
-    parent::__construct($config_factory);
-    $this->state = $state;
-    $this->connect = $connect;
-    $this->csrfToken = $csrf_token_generator;
-  }
-
-  /**
-   * {@inheritdoc}
-   */
-  public static function create(ContainerInterface $container) {
-    return new static(
-      $container->get('config.factory'),
-      $container->get('state'),
-      $container->get('commerce_square.connect'),
-      $container->get('csrf_token')
-    );
-  }
-
-  /**
-   * Scope of the permissions for the request.
-   *
-   * @var array
-   */
   protected $permissionScope = [
     'MERCHANT_PROFILE_READ',
     'PAYMENTS_READ',
@@ -87,13 +21,6 @@ class SquareSettings extends ConfigFormBase {
     'CUSTOMERS_WRITE',
     'ORDERS_WRITE',
   ];
-
-  /**
-   * Returns the Authorize URL for requesting an OAuth authorization code.
-   */
-  public function getAuthorizeUrl() {
-    return 'https://squareup.com/oauth2/authorize';
-  }
 
   /**
    * {@inheritdoc}
@@ -116,17 +43,36 @@ class SquareSettings extends ConfigFormBase {
     $form = parent::buildForm($form, $form_state);
     $config = $this->config('commerce_square.settings');
 
-    // When merchants return from the Square OAuth authorize page with a valid
-    // authorization code, they are redirected to this settings form. If this
-    // form builder sees a code in the query parameters, it attempts to obtain
-    // the OAuth access token and refresh token, storing both in the site's
-    // state via key / value pairs, and returning a redirect response that
-    // reloads the settings form route without query parameters.
     $code = $this->getRequest()->query->get('code');
     if (!empty($code)) {
-      return $this->requestAccessToken($code);
-    }
+      try {
+        /** @var \Drupal\commerce_square\Connect $connect */
+        $connect = \Drupal::service('commerce_square.connect');
+        $client = $connect->getClient('production');
+        $oauth_api = new OAuthApi($client);
+        $obtain_token_request = new ObtainTokenRequest();
+        $obtain_token_request
+          ->setClientId($config->get('production_app_id'))
+          ->setClientSecret($config->get('app_secret'))
+          ->setCode($code)
+          ->setGrantType('authorization_code');
+        $token_response = $oauth_api->obtainToken($obtain_token_request);
 
+        $state = \Drupal::state();
+        $state->setMultiple([
+          'commerce_square.production_access_token' => $token_response->getAccessToken(),
+          'commerce_square.production_access_token_expiry' => strtotime($token_response->getExpiresAt()),
+          'commerce_square.production_refresh_token' => $token_response->getRefreshToken(),
+        ]);
+        $this->messenger()->addStatus($this->t('Your Drupal Commerce store and Square have been successfully connected.'));
+
+      }
+      catch (ApiException $e) {
+        $this->messenger()->addError($e->getResponseBody()->message);
+      }
+      // Redirect back to the form so the OAuth code is removed from the URL.
+      return new RedirectResponse(Url::fromRoute('commerce_square.settings')->toString());
+    }
     if (!$form_state->isProcessingInput()) {
       $this->messenger()->addWarning($this->t('After clicking save you will be redirected to Square to sign in and connect your Drupal Commerce store.'));
     }
@@ -219,69 +165,13 @@ class SquareSettings extends ConfigFormBase {
     $options = [
       'query' => [
         'client_id' => $config->get('production_app_id'),
-        'state' => $this->csrfToken->get(),
+        'state' => \Drupal::csrfToken()->get(),
         'scope' => implode(' ', $this->permissionScope),
       ],
     ];
-    $url = Url::fromUri($this->getAuthorizeUrl(), $options);
+    $url = Url::fromUri('https://connect.squareup.com/oauth2/authorize', $options);
     $form_state->setResponse(new TrustedRedirectResponse($url->toString()));
     parent::submitForm($form, $form_state);
-  }
-
-  /**
-   * Requests an OAuth access token from Square using the authorization code.
-   *
-   * @param string $code
-   *   An authorization code for the grants required by this integration.
-   *
-   * @return \Symfony\Component\HttpFoundation\RedirectResponse
-   *   A redirect response that will reload the settings form.
-   */
-  public function requestAccessToken($code) {
-    $config = $this->config('commerce_square.settings');
-
-    try {
-      $oauth_api = $this->connect->getClient(Environment::PRODUCTION)->getOAuthApi();
-
-      // Prepare and submit an obtain token request.
-      $request = new ObtainTokenRequest(
-        $config->get('production_app_id'),
-        $config->get('app_secret'),
-        'authorization_code'
-      );
-      $request->setCode($code);
-      $response = $oauth_api->obtainToken($request);
-
-      // If the request succeeded, store the result in the site state. The
-      // code is only good for 5 minutes, but absent a failure to redirect
-      // properly, there shouldn't be any reason for it to fail.
-      if ($response->isSuccess()) {
-        $result = $response->getResult();
-        $this->state->setMultiple([
-          'commerce_square.production_access_token' => $result->getAccessToken(),
-          'commerce_square.production_access_token_expiry' => strtotime($result->getExpiresAt()),
-          'commerce_square.production_refresh_token' => $result->getRefreshToken(),
-        ]);
-        $this->messenger()->addStatus($this->t('Your Drupal Commerce store and Square have been successfully connected.'));
-      }
-      else {
-        // Otherwise, throw an exception that is caught and displayed as an
-        // error message on the page when the form builds.
-        throw ErrorHelper::convertException(
-          new ApiException(
-            $response->getBody(),
-            $response->getRequest()
-          )
-        );
-      }
-    }
-    catch (ApiException $e) {
-      $this->messenger()->addError($e->getResponseBody()->message);
-    }
-
-    // Interrupt the form building process at this point, reloading the page
-    // with the temporary OAuth code removed from the URL.
-    return new RedirectResponse(Url::fromRoute('commerce_square.settings')->toString());
   }
 
 }

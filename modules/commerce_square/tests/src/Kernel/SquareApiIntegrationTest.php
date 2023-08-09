@@ -13,7 +13,7 @@ use Drupal\commerce_price\Price;
 use Drupal\commerce_square\Plugin\Commerce\PaymentGateway\Square;
 use Drupal\profile\Entity\Profile;
 use Drupal\Tests\commerce\Kernel\CommerceKernelTestBase;
-use Square\SquareClient;
+use SquareConnect\ApiClient;
 
 /**
  * Tests the Square SDK integration with Commerce.
@@ -25,7 +25,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   /**
    * {@inheritdoc}
    */
-  protected static $modules = [
+  public static $modules = [
     'profile',
     'entity_reference_revisions',
     'state_machine',
@@ -38,14 +38,14 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   /**
    * The test gateway.
    *
-   * @var \Drupal\commerce_payment\Entity\PaymentGatewayInterface
+   * @var \Drupal\commerce_payment\Entity\PaymentGateway
    */
   protected $gateway;
 
   /**
    * {@inheritdoc}
    */
-  public function setUp(): void {
+  public function setUp() {
     parent::setUp();
 
     $this->installEntitySchema('profile');
@@ -89,7 +89,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testGetApiClient() {
     $plugin = $this->gateway->getPlugin();
     $this->assertInstanceOf(Square::class, $plugin);
-    $this->assertInstanceOf(SquareClient::class, $plugin->getApiClient());
+    $this->assertInstanceOf(ApiClient::class, $plugin->getApiClient());
   }
 
   /**
@@ -107,7 +107,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testCreatePaymentBadCvv() {
     $this->expectException(SoftDeclineException::class);
     $this->expectExceptionCode(0);
-    $this->expectExceptionMessage('Authorization error: \'CVV_FAILURE\'');
+    $this->expectExceptionMessage('Card verification code check failed.');
     /** @var \Drupal\commerce_square\Plugin\Commerce\PaymentGateway\SquareInterface $gateway_plugin */
     $gateway_plugin = $this->gateway->getPlugin();
     $gateway_plugin->createPayment($this->generateTestPayment('cnon:card-nonce-rejected-cvv'));
@@ -119,7 +119,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testCreatePaymentBadPostalCode() {
     $this->expectException(SoftDeclineException::class);
     $this->expectExceptionCode(0);
-    $this->expectExceptionMessage('Authorization error: \'ADDRESS_VERIFICATION_FAILURE\'');
+    $this->expectExceptionMessage('Postal code check failed.');
     /** @var \Drupal\commerce_square\Plugin\Commerce\PaymentGateway\SquareInterface $gateway_plugin */
     $gateway_plugin = $this->gateway->getPlugin();
     $gateway_plugin->createPayment($this->generateTestPayment('cnon:card-nonce-rejected-postalcode'));
@@ -131,7 +131,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testCreatePaymentBadExpiryDate() {
     $this->expectException(SoftDeclineException::class);
     $this->expectExceptionCode(0);
-    $this->expectExceptionMessage('Authorization error: \'INVALID_EXPIRATION\'');
+    $this->expectExceptionMessage('Invalid card expiration date.');
     /** @var \Drupal\commerce_square\Plugin\Commerce\PaymentGateway\SquareInterface $gateway_plugin */
     $gateway_plugin = $this->gateway->getPlugin();
     $gateway_plugin->createPayment($this->generateTestPayment('cnon:card-nonce-rejected-expiration'));
@@ -145,7 +145,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testCreatePaymentDeclined() {
     $this->expectException(SoftDeclineException::class);
     $this->expectExceptionCode(0);
-    $this->expectExceptionMessage('Authorization error: \'GENERIC_DECLINE\'');
+    $this->expectExceptionMessage('Card declined.');
     /** @var \Drupal\commerce_square\Plugin\Commerce\PaymentGateway\SquareInterface $gateway_plugin */
     $gateway_plugin = $this->gateway->getPlugin();
     $gateway_plugin->createPayment($this->generateTestPayment('cnon:card-nonce-declined'));
@@ -157,7 +157,7 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
   public function testCreatePaymentAlreadyUsed() {
     $this->expectException(SoftDeclineException::class);
     $this->expectExceptionCode(0);
-    $this->expectExceptionMessage('Authorization error: \'CVV_FAILURE\'');
+    $this->expectExceptionMessage('Card verification code check failed.');
     /** @var \Drupal\commerce_square\Plugin\Commerce\PaymentGateway\SquareInterface $gateway_plugin */
     $gateway_plugin = $this->gateway->getPlugin();
     $gateway_plugin->createPayment($this->generateTestPayment('cnon:card-nonce-rejected-cvv'));
@@ -219,7 +219,8 @@ class SquareApiIntegrationTest extends CommerceKernelTestBase {
     $payment_method = PaymentMethod::create([
       'type' => 'credit_card',
       'payment_gateway' => $this->gateway->id(),
-      'expires' => '1804158057',
+      // 01/10/2022
+      'expires' => '1641772800',
       'uid' => $user->id(),
       'remote_id' => $nonce,
     ]);

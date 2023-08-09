@@ -4,8 +4,8 @@ namespace Drupal\commerce_square;
 
 use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\State\StateInterface;
-use Square\SquareClient;
-use Square\Environment;
+use SquareConnect\ApiClient;
+use SquareConnect\Configuration;
 
 /**
  * Represents the Connect application for Square.
@@ -68,11 +68,11 @@ class Connect {
    * @return string
    *   The application ID.
    */
-  public function getAppId(string $mode) {
-    if ($mode == Environment::PRODUCTION) {
+  public function getAppId($mode) {
+    if ($mode == 'production') {
       return $this->settings->get('production_app_id');
-    }
 
+    }
     return $this->settings->get('sandbox_app_id');
   }
 
@@ -85,11 +85,10 @@ class Connect {
    * @return string
    *   The access token.
    */
-  public function getAccessToken(string $mode) {
-    if ($mode == Environment::PRODUCTION) {
+  public function getAccessToken($mode) {
+    if ($mode == 'production') {
       return $this->state->get('commerce_square.production_access_token');
     }
-
     return $this->settings->get('sandbox_access_token');
   }
 
@@ -102,11 +101,10 @@ class Connect {
    * @return string
    *   The refresh token.
    */
-  public function getRefreshToken(string $mode) {
-    if ($mode === Environment::PRODUCTION) {
+  public function getRefreshToken($mode) {
+    if ($mode === 'production') {
       return $this->state->get('commerce_square.production_refresh_token');
     }
-
     return '';
   }
 
@@ -119,8 +117,8 @@ class Connect {
    * @return int
    *   The expiration timestamp. Or -1 if sandbox.
    */
-  public function getAccessTokenExpiration(string $mode) {
-    if ($mode == Environment::PRODUCTION) {
+  public function getAccessTokenExpiration($mode) {
+    if ($mode == 'production') {
       return $this->state->get('commerce_square.production_access_token_expiry');
     }
 
@@ -133,14 +131,16 @@ class Connect {
    * @param string $mode
    *   The mode.
    *
-   * @return \Square\SquareClient
+   * @return \SquareConnect\ApiClient
    *   A configured API client for the Connect application.
    */
-  public function getClient(string $mode) {
-    return new SquareClient([
-      'accessToken' => $this->getAccessToken($mode),
-      'environment' => $mode,
-    ]);
+  public function getClient($mode) {
+    $config = new Configuration();
+    if ($mode === 'sandbox') {
+      $config->setHost('https://connect.squareupsandbox.com');
+    }
+    $config->setAccessToken($this->getAccessToken($mode));
+    return new ApiClient($config);
   }
 
 }

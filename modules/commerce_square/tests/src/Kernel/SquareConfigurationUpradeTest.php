@@ -12,10 +12,7 @@ use Drupal\Tests\commerce\Kernel\CommerceKernelTestBase;
  */
 class SquareConfigurationUpradeTest extends CommerceKernelTestBase {
 
-  /**
-   * {@inheritdoc}
-   */
-  protected static $modules = [
+  public static $modules = [
     'entity_reference_revisions',
     'profile',
     'state_machine',
