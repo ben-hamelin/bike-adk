@@ -2,7 +2,7 @@ name: Bike Adirondacks
 description: A custom Drupal theme developed by bh and gs.
 type: theme
 base theme: false
-core_version_requirement: ^8.8 || ^9
+core_version_requirement: ">=9"
 
 libraries:
   - bikeadk/custom-css

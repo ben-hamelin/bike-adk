@@ -1,0 +1,86 @@
+#ddev-generated
+
+http:
+  routers:
+    
+    
+    cvsc-web-80-http:
+      
+      rule: HostRegexp(`cvsc.ddev.site`)
+      
+      service: "cvsc-web-80-http"
+      tls: false
+      entrypoints:
+        - http-80
+    
+    
+    cvsc-web-8025-http:
+      
+      rule: HostRegexp(`cvsc.ddev.site`)
+      
+      service: "cvsc-web-8025-http"
+      tls: false
+      entrypoints:
+        - http-8025
+    
+    
+    
+    
+    
+    
+    cvsc-web-80-https:
+      
+      rule: HostRegexp(`cvsc.ddev.site`)
+      
+      service: "cvsc-web-80-https"
+      
+      tls: true
+      
+      entrypoints:
+        - http-443
+    
+    
+    cvsc-web-8025-https:
+      
+      rule: HostRegexp(`cvsc.ddev.site`)
+      
+      service: "cvsc-web-8025-https"
+      
+      tls: true
+      
+      entrypoints:
+        - http-8026
+    
+    
+
+  services:
+    
+    cvsc-web-80-http:
+      loadbalancer:
+        servers:
+          - url: http://ddev-cvsc-web:80
+    
+    cvsc-web-8025-http:
+      loadbalancer:
+        servers:
+          - url: http://ddev-cvsc-web:8025
+    
+    cvsc-web-80-https:
+    
+      loadbalancer:
+        servers:
+          - url: http://ddev-cvsc-web:80
+    
+    cvsc-web-8025-https:
+    
+      loadbalancer:
+        servers:
+          - url: http://ddev-cvsc-web:8025
+    
+
+
+tls:
+  certificates:
+    - certFile: /mnt/ddev-global-cache/traefik/certs/cvsc.crt
+      keyFile: /mnt/ddev-global-cache/traefik/certs/cvsc.key
+

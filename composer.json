@@ -40,7 +40,8 @@
         "drupal/redirect": "^1.5",
         "drupal/token": "^1.7",
         "drupal/upgrade_status": "^3.8",
-        "drupal/webform": "^6.2@beta"
+        "drupal/webform": "^6.2",
+        "drush/drush": "^11.6"
     },
     "conflict": {
         "drupal/drupal": "*"
