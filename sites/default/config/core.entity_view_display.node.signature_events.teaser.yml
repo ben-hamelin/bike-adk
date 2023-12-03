@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
     - field.field.node.signature_events.field_end_date
+    - field.field.node.signature_events.field_event_logo
     - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
@@ -47,6 +48,7 @@ hidden:
   field_amenities: true
   field_date: true
   field_end_date: true
+  field_event_logo: true
   field_event_schedule: true
   field_faqs: true
   field_featured_image: true

@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
     - field.field.node.signature_events.field_end_date
+    - field.field.node.signature_events.field_event_logo
     - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
@@ -65,6 +66,17 @@ content:
       format_type: month_day
     third_party_settings: {  }
     weight: 12
+    region: content
+  field_event_logo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 18
     region: content
   field_event_schedule:
     type: text_default

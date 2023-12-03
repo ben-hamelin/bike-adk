@@ -86,6 +86,7 @@
     <div class="featured-img--full__caption__wrapper">
       <h1>{{ label }}</h1>
       <div class="featured-img--full__caption__sub">
+        {{ content.field_event_logo }}
         {% if content.field_sub_heading is empty or content.field_sub_heading|render|striptags|trim is empty %}
           {{ content.field_date }}
         {% else %}

@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.signature_events.field_amenities
     - field.field.node.signature_events.field_date
     - field.field.node.signature_events.field_end_date
+    - field.field.node.signature_events.field_event_logo
     - field.field.node.signature_events.field_event_schedule
     - field.field.node.signature_events.field_faqs
     - field.field.node.signature_events.field_featured_image
@@ -26,6 +27,7 @@ dependencies:
     - datetime
     - image
     - image_widget_crop
+    - inline_entity_form
     - link
     - paragraphs
     - path
@@ -53,7 +55,7 @@ content:
     third_party_settings: {  }
   field_amenities:
     type: text_textarea
-    weight: 12
+    weight: 13
     region: content
     settings:
       rows: 5
@@ -71,9 +73,17 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  field_event_logo:
+    type: image_image
+    weight: 26
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
   field_event_schedule:
     type: text_textarea
-    weight: 13
+    weight: 14
     region: content
     settings:
       rows: 5
@@ -81,7 +91,7 @@ content:
     third_party_settings: {  }
   field_faqs:
     type: entity_reference_paragraphs
-    weight: 15
+    weight: 16
     region: content
     settings:
       title: Paragraph
@@ -108,7 +118,7 @@ content:
     third_party_settings: {  }
   field_gallery:
     type: image_image
-    weight: 14
+    weight: 15
     region: content
     settings:
       progress_indicator: throbber
@@ -116,15 +126,33 @@ content:
     third_party_settings: {  }
   field_offsite_registration_link:
     type: string_textfield
-    weight: 18
+    weight: 19
     region: content
     settings:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_panels:
+    type: inline_entity_form_complex
+    weight: 11
+    region: content
+    settings:
+      form_mode: default
+      override_labels: false
+      label_singular: ''
+      label_plural: ''
+      allow_new: true
+      allow_existing: false
+      match_operator: CONTAINS
+      allow_duplicate: false
+      collapsible: false
+      collapsed: false
+      revision: false
+      removed_reference: optional
+    third_party_settings: {  }
   field_registration_buttons:
     type: link_default
-    weight: 27
+    weight: 22
     region: content
     settings:
       placeholder_url: ''
@@ -132,7 +160,7 @@ content:
     third_party_settings: {  }
   field_registration_embed:
     type: text_textarea
-    weight: 17
+    weight: 18
     region: content
     settings:
       rows: 5
@@ -140,7 +168,7 @@ content:
     third_party_settings: {  }
   field_routes:
     type: entity_reference_paragraphs
-    weight: 11
+    weight: 12
     region: content
     settings:
       title: Paragraph
@@ -152,7 +180,7 @@ content:
     third_party_settings: {  }
   field_sponsors:
     type: entity_reference_autocomplete
-    weight: 16
+    weight: 17
     region: content
     settings:
       match_operator: CONTAINS
@@ -176,7 +204,7 @@ content:
     third_party_settings: {  }
   field_tracking_scripts:
     type: text_textarea
-    weight: 26
+    weight: 21
     region: content
     settings:
       rows: 5
@@ -214,11 +242,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   url_redirects:
-    weight: 19
+    weight: 20
     region: content
     settings: {  }
     third_party_settings: {  }
 hidden:
-  field_panels: true
   promote: true
   sticky: true

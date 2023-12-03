@@ -12,6 +12,19 @@
         {
             "type": "composer",
             "url": "https://packages.drupal.org/8"
+        },
+        {
+            "type": "package",
+            "package": {
+                "name": "drupalcode/content_type_clone",
+                "version": "3357574",
+                "type": "drupal-module",
+                "source": {
+                    "type": "git",
+                    "url": "https://git.drupalcode.org/issue/content_type_clone-3357574.git",
+                    "reference": "3357574-drupal-10-compatibility"
+                }
+            }
         }
     ],
     "require": {
@@ -36,10 +49,12 @@
         "drupal/paragraphs": "^1.12",
         "drupal/pathauto": "^1.6",
         "drupal/redirect": "^1.5",
+        "drupal/sfds": "^1.0@alpha",
         "drupal/stage_file_proxy": "^2.1",
         "drupal/token": "^1.7",
         "drupal/upgrade_status": "^4.0",
         "drupal/webform": "^6.2",
+        "drupalcode/content_type_clone": "3357574",
         "drush/drush": "^12.0"
     },
     "conflict": {

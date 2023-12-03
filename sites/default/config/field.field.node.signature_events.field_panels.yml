@@ -5,6 +5,9 @@ dependencies:
   config:
     - field.storage.node.field_panels
     - node.type.signature_events
+    - paragraphs.paragraphs_type.50_50_promotion
+    - paragraphs.paragraphs_type.content
+    - paragraphs.paragraphs_type.faqs
   module:
     - entity_reference_revisions
 id: node.signature_events.field_panels
@@ -20,14 +23,26 @@ default_value_callback: ''
 settings:
   handler: 'default:paragraph'
   handler_settings:
-    target_bundles: null
-    negate: 1
+    target_bundles:
+      50_50_promotion: 50_50_promotion
+      content: content
+      faqs: faqs
+    negate: 0
     target_bundles_drag_drop:
       50_50_promotion:
         weight: 6
-        enabled: false
+        enabled: true
       content:
         weight: 7
+        enabled: true
+      faq:
+        weight: 10
+        enabled: false
+      faqs:
+        weight: 11
+        enabled: true
+      full_width_image:
+        weight: 12
         enabled: false
       promotion:
         weight: 8

@@ -1,0 +1,27 @@
+uuid: a530e6fc-c5b0-4985-96fc-0b0575c66966
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_amenities
+    - node.type.landing_page
+  module:
+    - allowed_formats
+    - text
+third_party_settings:
+  allowed_formats:
+    allowed_formats:
+      - basic_html
+id: node.landing_page.field_amenities
+field_name: field_amenities
+entity_type: node
+bundle: landing_page
+label: Amenities
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

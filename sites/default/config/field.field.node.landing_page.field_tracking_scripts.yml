@@ -1,0 +1,27 @@
+uuid: 385cfe1f-1248-4560-892d-fca8a7b8ffea
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tracking_scripts
+    - node.type.landing_page
+  module:
+    - allowed_formats
+    - text
+third_party_settings:
+  allowed_formats:
+    allowed_formats:
+      - iframe_embed
+id: node.landing_page.field_tracking_scripts
+field_name: field_tracking_scripts
+entity_type: node
+bundle: landing_page
+label: 'Tracking Scripts'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

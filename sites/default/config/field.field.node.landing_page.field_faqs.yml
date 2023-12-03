@@ -1,0 +1,46 @@
+uuid: 17218d27-a8bf-495e-8e8d-cc3db034745c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_faqs
+    - node.type.landing_page
+    - paragraphs.paragraphs_type.faqs
+  module:
+    - entity_reference_revisions
+id: node.landing_page.field_faqs
+field_name: field_faqs
+entity_type: node
+bundle: landing_page
+label: FAQs
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      faqs: faqs
+    negate: 0
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 7
+        enabled: false
+      content:
+        weight: 8
+        enabled: false
+      faq:
+        weight: 9
+        enabled: false
+      faqs:
+        weight: 10
+        enabled: true
+      promotion:
+        weight: 11
+        enabled: false
+      ride_with_gps_embed:
+        weight: 12
+        enabled: false
+field_type: entity_reference_revisions
