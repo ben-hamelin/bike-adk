@@ -28,12 +28,12 @@ class CacheFlushEntityTest extends BrowserTestBase {
    *
    * @var array
    */
-  public static $modules = ['cacheflush_entity'];
+  protected static $modules = ['cacheflush_entity'];
 
   /**
    * Sets up the test.
    */
-  protected function setUp() {
+  protected function setUp(): void {
     parent::setUp();
     $this->adminUser = $this->createUser();
   }
@@ -61,20 +61,20 @@ class CacheFlushEntityTest extends BrowserTestBase {
     $entity->save();
 
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'test']));
-    $this->assertEqual($entities[0]->getTitle(), 'test', 'Created and loaded entity.');
-    $this->assertEqual($entities[1]->getTitle(), 'test', 'Created and loaded entity.');
+    $this->assertEquals($entities[0]->getTitle(), 'test', 'Created and loaded entity.');
+    $this->assertEquals($entities[1]->getTitle(), 'test', 'Created and loaded entity.');
 
     $loaded = cacheflush_load($entity->id());
-    $this->assertEqual($loaded->id(), $entity->id(), 'Loaded the entity unrelated to a user.');
+    $this->assertEquals($loaded->id(), $entity->id(), 'Loaded the entity unrelated to a user.');
 
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'test2']));
     cacheflush_delete($entities[0]->id());
 
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'test2']));
-    $this->assertEqual($entities, [], 'Entity successfully deleted.');
+    $this->assertEquals($entities, [], 'Entity successfully deleted.');
 
     $entity->save();
-    $this->assertEqual($entity->id(), $loaded->id(), 'Entity successfully updated.');
+    $this->assertEquals($entity->id(), $loaded->id(), 'Entity successfully updated.');
 
     // Try deleting multiple test entities by deleting all.
     $ids = array_keys(cacheflush_load_multiple());

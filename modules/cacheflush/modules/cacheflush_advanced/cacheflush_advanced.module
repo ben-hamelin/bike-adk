@@ -118,6 +118,18 @@ function _cacheflush_advanced_form(&$form, &$form_state, $op = 'add') {
       }
     }
   }
+
+  // Add configuration widgets to define cache tags.
+  $tags = [];
+  if(!empty($data['cache_tags']['functions'])) {
+    $tags = $data['cache_tags']['functions'][0]['#params'];
+  }
+  $form['vertical_tabs_advance']['cacheflush_advanced_cache_tags'] = [
+    '#type' => 'textfield',
+    '#title' => t('Cache tags'),
+    '#description' => t('List of cache tags separated by comma.'),
+    '#default_value' => reset($tags)
+  ];
 }
 
 /**
@@ -199,6 +211,19 @@ function cacheflush_advanced_tab_validation($tab, $form, $form_state) {
         }
       }
     }
+
+    // Store cache tags.
+    if($tags = $form_state->getValues()['vertical_tabs_advance']['cacheflush_advanced_cache_tags']) {
+      $storage['presets']['cache_tags'] = [
+        'functions' => [
+          [
+            '#name' => "\Drupal\cacheflush\Controller\CacheflushApi::clearCacheTags",
+            '#params' => [$tags]
+          ]
+        ]
+      ];
+    }
+
     $form_state->setStorage($storage);
   }
 }

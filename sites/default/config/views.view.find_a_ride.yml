@@ -349,7 +349,7 @@ display:
           exposed: true
           expose:
             operator_id: field_tags_target_id_op
-            label: 'Let''s narrow that down'
+            label: "Let's narrow that down"
             description: ''
             use_operator: false
             operator: field_tags_target_id_op
@@ -1633,7 +1633,7 @@ display:
         type: normal
         title: 'Area Events'
         description: ''
-        weight: -50
+        weight: -49
         enabled: false
         expanded: false
         menu_name: main
@@ -1945,7 +1945,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: 'Sorry, we couldn''t find any rides to match your search. '
+            value: "Sorry, we couldn't find any rides to match your search. "
             format: basic_html
           tokenize: false
       filters:
@@ -2434,7 +2434,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: 'Sorry, we couldn''t find any rides to match your search. '
+            value: "Sorry, we couldn't find any rides to match your search. "
             format: basic_html
           tokenize: false
       filters:
@@ -2923,7 +2923,7 @@ display:
           plugin_id: text
           empty: true
           content:
-            value: 'Sorry, we couldn''t find any rides to match your search. '
+            value: "Sorry, we couldn't find any rides to match your search. "
             format: basic_html
           tokenize: false
       filters:

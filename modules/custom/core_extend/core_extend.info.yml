@@ -1,7 +1,0 @@
-name: Core Extend
-type: module
-description: A module with reusable components that should have already been in core.
-core_version_requirement: ^8.9 || ^9
-package: Core
-dependencies:
-  - inline_entity_form

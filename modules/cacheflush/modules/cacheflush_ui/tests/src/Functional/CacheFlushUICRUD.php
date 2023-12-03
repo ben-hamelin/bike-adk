@@ -25,7 +25,7 @@ class CacheFlushUICRUD extends BrowserTestBase {
    *
    * @var array
    */
-  public static $modules = ['cacheflush_ui'];
+  protected static $modules = ['cacheflush_ui'];
 
   /**
    * User roles.
@@ -71,7 +71,7 @@ class CacheFlushUICRUD extends BrowserTestBase {
    * @param \Symfony\Component\DependencyInjection\ContainerInterface $container
    *   The messenger service.
    */
-  public function __construct(ModuleHandler $module_handler, EntityTypeManagerInterface $entity_type_manager, ContainerInterface $container) {
+  public function __construct(ModuleHandler $module_handler, EntityTypeManagerInterface $entity_type_manager, $container) {
     parent::__construct();
     $this->moduleHandler = $module_handler;
     $this->entityTypeManager = $entity_type_manager;
@@ -81,7 +81,7 @@ class CacheFlushUICRUD extends BrowserTestBase {
   /**
    * Sets up the test.
    */
-  public function setUp() {
+  public function setUp(): void {
     parent::setUp();
     $user = $this->drupalCreateUser(self::$roles);
     $this->drupalLogin($user);
@@ -101,22 +101,22 @@ class CacheFlushUICRUD extends BrowserTestBase {
    */
   public function addInterfaceIntegrity() {
     $this->drupalGet('admin/structure/cacheflush/add');
-    $this->assertResponse(200);
+    $this->assertSession()->statusCodeEquals(200);
 
-    $this->assertFieldByName('title');
-    $this->assertFieldByName('op', t('Save'));
+    $this->assertSession()->fieldExists('title');
+    $this->assertSession()->fieldValueEquals('op', t('Save'));
 
     $tabs = $this->moduleHandler->invokeAll('cacheflush_ui_tabs');
     if ($tabs) {
       foreach ($tabs as $key => $value) {
-        $this->assertText($value['name']);
+        $this->assertSession()->pageTextContains($value['name']);
       }
     }
 
     $checkboxes = CacheflushApi::create($this->container)->getOptionList();
     if ($checkboxes) {
       foreach ($checkboxes as $key => $value) {
-        $this->assertFieldByName($value['category'] . "[$key]");
+        $this->assertSession()->fieldExists($value['category'] . "[$key]");
       }
     }
   }
@@ -125,9 +125,10 @@ class CacheFlushUICRUD extends BrowserTestBase {
    * Check if form requring is working on title field.
    */
   public function fieldRequiring() {
-    $this->drupalPostForm('admin/structure/cacheflush/add', [], t('Save'));
-    $this->assertResponse(200);
-    $this->assertRaw('error');
+    $this->drupalGet('admin/structure/cacheflush/add');
+    $this->submitForm([], t('Save'));
+    $this->assertSession()->statusCodeEquals(200);
+    $this->assertSession()->responseContains('error');
   }
 
   /**
@@ -140,10 +141,11 @@ class CacheFlushUICRUD extends BrowserTestBase {
       'vertical_tabs_core[bootstrap]' => 1,
       'vertical_tabs_core[config]' => 1,
     ];
-    $this->drupalPostForm('admin/structure/cacheflush/add', $data, t('Save'));
+    $this->drupalGet('admin/structure/cacheflush/add');
+    $this->submitForm($data, t('Save'));
 
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'NewEntityTitle']));
-    $this->assertEqual($entities[0]->getTitle(), 'NewEntityTitle', 'Entity successfully created.');
+    $this->assertEquals($entities[0]->getTitle(), 'NewEntityTitle', 'Entity successfully created.');
 
     // Test Entity update.
     $data2 = [
@@ -152,30 +154,31 @@ class CacheFlushUICRUD extends BrowserTestBase {
       'vertical_tabs_core[config]' => FALSE,
     ];
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/edit');
-    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
+    $this->drupalGet('cacheflush/' . $entities[0]->id() . '/edit');
 
-    $this->drupalPostForm('cacheflush/' . $entities[0]->id() . '/edit', $data2, t('Save'));
+    $this->submitForm($data2, t('Save'));
 
     $this->entityTypeManager
       ->getStorage('cacheflush')
       ->resetCache([$entities[0]->id()]);
     $entities = array_values(cacheflush_load_multiple_by_properties(['title' => 'UpdatedEntityTitle']));
-    $this->assertEqual($entities[0]->getTitle(), 'UpdatedEntityTitle', 'Entity successfully updated.');
+    $this->assertEquals($entities[0]->getTitle(), 'UpdatedEntityTitle', 'Entity successfully updated.');
 
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/edit');
-    $this->assertFieldByName('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
-    $this->assertFieldByName('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[bootstrap]', 'Entity 1: vertical_tabs_core[bootstrap] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[config]', 'Entity 1: vertical_tabs_core[config] value appears correctly in the form.');
+    $this->assertSession()->fieldValueEquals('vertical_tabs_core[default]', 'Entity 1: vertical_tabs_core[default] value appears correctly in the form.');
 
     // Test delete page and delete.
     $this->drupalGet('cacheflush/' . $entities[0]->id() . '/delete');
-    $this->assertLink(t('Cancel'));
-    $this->assertFieldByName('op', t('Delete'));
-    $this->drupalPostForm(NULL, [], t('Delete'));
+    $this->assertSession()->linkExists(t('Cancel'));
+    $this->assertSession()->fieldValueEquals('op', t('Delete'));
+    $this->submitForm([], t('Delete'));
     $this->drupalGet('cacheflush/' . $entities[0]->id());
-    $this->assertResponse(404);
+    $this->assertSession()->statusCodeEquals(404);
   }
 
 }

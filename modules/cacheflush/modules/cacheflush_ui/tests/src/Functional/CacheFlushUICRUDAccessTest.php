@@ -24,7 +24,7 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
    *
    * @var array
    */
-  public static $modules = ['cacheflush_ui'];
+  protected static $modules = ['cacheflush_ui'];
 
   /**
    * CRUD urls.
@@ -97,7 +97,7 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
   /**
    * Sets up the test.
    */
-  public function setUp() {
+  public function setUp(): void {
     parent::setUp();
 
     $role1 = [
@@ -218,14 +218,14 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
 
     // Check Access on the list interface.
     $this->drupalGet('admin/structure/cacheflush');
-    $this->assertRaw('LoggedUserEntity');
-    $this->assertRaw('AdminUserEntity');
-    $this->assertRaw('InterfaceUserEntity');
-    $this->assertRaw('InterfaceUser2Entity');
+    $this->assertSession()->responseContains('LoggedUserEntity');
+    $this->assertSession()->responseContains('AdminUserEntity');
+    $this->assertSession()->responseContains('InterfaceUserEntity');
+    $this->assertSession()->responseContains('InterfaceUser2Entity');
 
     // User has access on the 4 entities to all operations.
-    $this->assertLink('Edit', 3);
-    $this->assertLink('Delete', 3);
+    $this->assertSession()->linkExists('Edit', 3);
+    $this->assertSession()->linkExists('Delete', 3);
 
     $this->drupalLogout();
   }
@@ -239,14 +239,14 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
 
     // Check Access on the list interface.
     $this->drupalGet('admin/structure/cacheflush');
-    $this->assertNoRaw('LoggedUserEntity');
-    $this->assertNoRaw('AdminUserEntity');
-    $this->assertRaw('InterfaceUserEntity');
-    $this->assertNoRaw('InterfaceUser2Entity');
+    $this->assertSession()->responseNotContains('LoggedUserEntity');
+    $this->assertSession()->responseNotContains('AdminUserEntity');
+    $this->assertSession()->responseContains('InterfaceUserEntity');
+    $this->assertSession()->responseNotContains('InterfaceUser2Entity');
 
     // User has access on the own entity to all operations.
-    $this->assertLink('Edit', 0);
-    $this->assertLink('Delete', 0);
+    $this->assertSession()->linkExists('Edit', 0);
+    $this->assertSession()->linkExists('Delete', 0);
 
     $this->drupalLogout();
   }
@@ -260,16 +260,16 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
 
     // Check Access on the list interface.
     $this->drupalGet('admin/structure/cacheflush');
-    $this->assertRaw('LoggedUserEntity');
-    $this->assertRaw('AdminUserEntity');
-    $this->assertRaw('InterfaceUserEntity');
-    $this->assertRaw('InterfaceUser2Entity');
+    $this->assertSession()->responseContains('LoggedUserEntity');
+    $this->assertSession()->responseContains('AdminUserEntity');
+    $this->assertSession()->responseContains('InterfaceUserEntity');
+    $this->assertSession()->responseContains('InterfaceUser2Entity');
 
     // User has access to all entities.
     // Edit 1 -> own.
     // No delete.
-    $this->assertLink('Edit', 0);
-    $this->assertNoLink('Delete');
+    $this->assertSession()->linkExists('Edit', 0);
+    $this->assertSession()->linkNotExists('Delete');
 
     $this->drupalLogout();
   }
@@ -284,7 +284,7 @@ class CacheFlushUICRUDAccessTest extends BrowserTestBase {
    */
   public function cacheflushUrlAccess($url, $code) {
     $this->drupalGet($url);
-    $this->assertResponse($code);
+    $this->assertSession()->statusCodeEquals($code);
   }
 
   /**

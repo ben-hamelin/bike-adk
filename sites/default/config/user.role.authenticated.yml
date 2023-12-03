@@ -6,6 +6,7 @@ dependencies:
     - filter.format.basic_html
     - filter.format.iframe_embed
   module:
+    - file
     - filter
     - honeypot
     - search
@@ -22,6 +23,7 @@ permissions:
   - 'access shortcuts'
   - 'administer honeypot'
   - 'bypass honeypot protection'
+  - 'delete own files'
   - 'search content'
   - 'use text format basic_html'
   - 'use text format iframe_embed'

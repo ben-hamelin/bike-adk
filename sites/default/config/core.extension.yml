@@ -12,8 +12,7 @@ module:
   cacheflush: 0
   cacheflush_entity: 0
   captcha: 0
-  ckeditor: 0
-  color: 0
+  ckeditor5: 0
   config: 0
   contextual: 0
   crop: 0
@@ -52,8 +51,7 @@ module:
   page_cache: 0
   path: 0
   path_alias: 0
-  quickedit: 0
-  rdf: 0
+  phpass: 0
   redirect: 0
   redirect_404: 0
   search: 0
@@ -76,7 +74,6 @@ module:
   paragraphs: 11
   standard: 1000
 theme:
-  bartik: 0
-  seven: 0
   bikeadk: 0
+  claro: 0
 profile: standard

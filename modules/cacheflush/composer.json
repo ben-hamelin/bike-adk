@@ -8,8 +8,5 @@
     "support": {
         "issues": "https://www.drupal.org/project/issues/cacheflush",
         "source": "http://cgit.drupalcode.org/cacheflush"
-    },
-    "require": {
-        "drupal/core": "^8 || ^9"
     }
 }

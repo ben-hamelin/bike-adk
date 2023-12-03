@@ -101,18 +101,19 @@ class CacheflushEntityForm extends ContentEntityForm {
    */
   public function save(array $form, FormStateInterface $form_state) {
     $entity = $this->entity;
+    $entity->setStatus(TRUE);
     $entity->setData($form_state->getStorage()['presets']);
     $status = $entity->save();
 
     switch ($status) {
       case SAVED_NEW:
-        $this->messenger->addMessage($this->t('Created the %label Cacheflush entity.', [
+        $this->messenger()->addMessage($this->t('Created the %label Cacheflush entity.', [
           '%label' => $entity->label(),
         ]));
         break;
 
       default:
-        $this->messenger->addMessage($this->t('Saved the %label Cacheflush entity.', [
+        $this->messenger()->addMessage($this->t('Saved the %label Cacheflush entity.', [
           '%label' => $entity->label(),
         ]));
     }

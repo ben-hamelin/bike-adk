@@ -1,5 +1,0 @@
-client_connection_square.settings:
-  title: 'Square'
-  description: 'Configure connection to the eCommerce platform Square.'
-  route_name: client_connection_square.settings
-  parent: client_connection.settings

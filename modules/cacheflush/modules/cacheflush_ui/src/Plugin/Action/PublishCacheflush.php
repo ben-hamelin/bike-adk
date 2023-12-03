@@ -4,6 +4,7 @@ namespace Drupal\cacheflush_ui\Plugin\Action;
 
 use Drupal\cacheflush_ui\CacheflushUIConstantsInterface;
 use Drupal\Core\Action\ActionBase;
+use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\Core\Routing\RouteBuilderInterface;
 use Drupal\Core\Session\AccountInterface;
 use Symfony\Component\DependencyInjection\ContainerInterface;
@@ -17,7 +18,7 @@ use Symfony\Component\DependencyInjection\ContainerInterface;
  *   type = "cacheflush"
  * )
  */
-class PublishCacheflush extends ActionBase {
+class PublishCacheflush extends ActionBase implements ContainerFactoryPluginInterface {
 
   /**
    * The route builder.

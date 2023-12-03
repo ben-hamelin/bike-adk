@@ -10,3 +10,4 @@ enable_connected: false
 connected_id: null
 connected_paths: null
 webhook_hash: a5772e77dc12ed385b130c40a1f0b9d5
+optin_check_email_msg: 'Please check your email to confirm your subscription.'

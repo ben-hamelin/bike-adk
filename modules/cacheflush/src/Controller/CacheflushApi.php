@@ -9,6 +9,7 @@ use Symfony\Component\HttpKernel\Exception\HttpException;
 use Drupal\cacheflush_entity\Entity\CacheflushEntity;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\PhpStorage\PhpStorageFactory;
+use Drupal\Core\Cache\Cache;
 
 /**
  * Returns responses for Cacheflush routes.
@@ -277,6 +278,16 @@ class CacheflushApi extends ControllerBase {
       $path = $base_url;
     }
     return new RedirectResponse($path);
+  }
+
+  /**
+   * Invalidate cache tags.
+   *
+   * @param string $tags
+   *   List of cache tags, formatted as comma separated string.
+   */
+  public function clearCacheTags($tags) {
+    Cache::invalidateTags(explode(',', $tags));
   }
 
 }

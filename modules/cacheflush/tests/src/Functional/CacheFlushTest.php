@@ -30,7 +30,7 @@ class CacheFlushTest extends BrowserTestBase {
    *
    * @var array
    */
-  public static $modules = ['cacheflush'];
+  protected static $modules = ['cacheflush'];
 
   /**
    * Drupal container.
@@ -53,7 +53,7 @@ class CacheFlushTest extends BrowserTestBase {
   /**
    * Sets up the test.
    */
-  protected function setUp() {
+  protected function setUp(): void {
     parent::setUp();
     $this->testUser = $this->drupalCreateUser(['cacheflush clear cache']);
   }
@@ -72,15 +72,15 @@ class CacheFlushTest extends BrowserTestBase {
   public function menuAccessAnonymusUser() {
     // Check access of the menus - access denied expected - Anonymus user.
     $this->drupalGet('admin/cacheflush');
-    $this->assertResponse(403);
+    $this->assertSession()->statusCodeEquals(403);
 
     $this->drupalGet('admin/cacheflush/clear/all');
-    $this->assertResponse(403);
+    $this->assertSession()->statusCodeEquals(403);
 
     // No entity created yet, the route will try to load entity - 404 will be
     // returned by Entity Manager.
     $this->drupalGet('admin/cacheflush/clear/1');
-    $this->assertResponse(404);
+    $this->assertSession()->statusCodeEquals(404);
   }
 
   /**
@@ -94,28 +94,28 @@ class CacheFlushTest extends BrowserTestBase {
       'title' => 'Enabled',
       'status' => 1,
     ]));
-    $this->assertEqual($enabled[0]->title->value, 'Enabled', 'Created and loaded entity: enabled.');
+    $this->assertEquals($enabled[0]->title->value, 'Enabled', 'Created and loaded entity: enabled.');
     $disabled = array_values(cacheflush_load_multiple_by_properties([
       'title' => 'Disabled',
       'status' => 0,
     ]));
-    $this->assertEqual($disabled[0]->title->value, 'Disabled', 'Created and loaded entity: disabled.');
+    $this->assertEquals($disabled[0]->title->value, 'Disabled', 'Created and loaded entity: disabled.');
 
     $this->drupalLogin($this->testUser);
 
     // Check access of the menus - access TRUE expected.
     $this->drupalGet('admin/cacheflush');
-    $this->assertResponse(200);
+    $this->assertSession()->statusCodeEquals(200);
 
     $this->drupalGet('admin/cacheflush/clear/all');
-    $this->assertResponse(200);
+    $this->assertSession()->statusCodeEquals(200);
 
     $this->drupalGet('admin/cacheflush/clear/' . $enabled[0]->id->value);
-    $this->assertResponse(200);
+    $this->assertSession()->statusCodeEquals(200);
 
     // Check if the disabled entity will be refused.
     $this->drupalGet('admin/cacheflush/clear/' . $disabled[0]->id->value);
-    $this->assertResponse(403);
+    $this->assertSession()->statusCodeEquals(403);
 
     $this->drupalLogout();
   }
