@@ -1,9 +1,5 @@
 services:
-  pinpoint.twig.TwigRemoveComments:
-    class: Drupal\bikeadk_misc\TwigRemoveComments
-    tags:
-      - { name: twig.extension }
-  pinpoint.twig.TwigStripTags:
-    class: Drupal\bikeadk_misc\TwigStripTags
+  bikeadk_misc.twig.TwigCustomFunctions:
+    class: Drupal\bikeadk_misc\TwigCustomFunctions
     tags:
       - { name: twig.extension }
