@@ -169,7 +169,8 @@ nav#mainMenu ul.adwMenu li ul li .openChild {
 }
 fieldset#edit-road-tags--2--wrapper legend,
 fieldset#edit-mountain-tags--2--wrapper legend,
-fieldset#edit-gravel-tags--2--wrapper legend {display: none;}
+fieldset#edit-gravel-tags--2--wrapper legend,
+fieldset#edit-field-tags-target-id--2--wrapper legend {display: none;}
 
 #views-exposed-form-blog-block-1 {
   margin-bottom: 2em;
