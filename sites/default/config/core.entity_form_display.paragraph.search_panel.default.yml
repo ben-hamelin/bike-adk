@@ -1,0 +1,23 @@
+uuid: ce8f0c91-37a5-4194-9050-7ae94d463c67
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.search_panel.field_region_search_label
+    - paragraphs.paragraphs_type.search_panel
+id: paragraph.search_panel.default
+targetEntityType: paragraph
+bundle: search_panel
+mode: default
+content:
+  field_region_search_label:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

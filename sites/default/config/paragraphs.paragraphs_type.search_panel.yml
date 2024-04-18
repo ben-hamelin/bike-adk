@@ -1,0 +1,10 @@
+uuid: 6c1cb1dd-139c-489a-9a7f-d79243d2e3f1
+langcode: en
+status: true
+dependencies: {  }
+id: search_panel
+label: 'Search Panel'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

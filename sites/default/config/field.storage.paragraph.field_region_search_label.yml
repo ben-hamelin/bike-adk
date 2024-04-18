@@ -1,0 +1,27 @@
+uuid: dad4f789-a0ad-49ac-9cb9-a717d9f60019
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - sfds
+third_party_settings:
+  sfds:
+    enabled: false
+    mode: bundle
+    bundle: search_panel
+id: paragraph.field_region_search_label
+field_name: field_region_search_label
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false
