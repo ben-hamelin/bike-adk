@@ -5,8 +5,7 @@ dependencies:
   config:
     - field.field.node.landing_page.body
     - field.field.node.landing_page.field_amenities
-    - field.field.node.landing_page.field_date
-    - field.field.node.landing_page.field_end_date
+
     - field.field.node.landing_page.field_event_logo
     - field.field.node.landing_page.field_event_schedule
     - field.field.node.landing_page.field_faqs
@@ -14,12 +13,9 @@ dependencies:
     - field.field.node.landing_page.field_gallery
     - field.field.node.landing_page.field_offsite_registration_link
     - field.field.node.landing_page.field_panels
-    - field.field.node.landing_page.field_registration_buttons
-    - field.field.node.landing_page.field_registration_embed
     - field.field.node.landing_page.field_routes
     - field.field.node.landing_page.field_sponsors
     - field.field.node.landing_page.field_sub_heading
-    - field.field.node.landing_page.field_tags
     - field.field.node.landing_page.field_tracking_scripts
     - image.style.thumbnail
     - node.type.landing_page
