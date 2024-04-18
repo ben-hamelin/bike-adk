@@ -180,3 +180,11 @@ div#toolbar-administration {
   z-index: 9999;
   position: absolute;
 }
+
+/* Search Panel */
+.panel-search-region {
+  flex: 0 0 50%;
+}
+.panel-search-type {
+  flex: 0 0 50%;
+}

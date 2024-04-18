@@ -39,6 +39,10 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         array (
             'mglaman\\PHPStanDrupal\\' => 22,
         ),
+        'e' => 
+        array (
+            'enshrined\\svgSanitize\\' => 22,
+        ),
         'c' => 
         array (
             'cweagans\\Composer\\' => 18,
@@ -172,6 +176,10 @@ class ComposerStaticInite8702bfef063398b9180ea9f3b563725
         'mglaman\\PHPStanDrupal\\' => 
         array (
             0 => __DIR__ . '/..' . '/mglaman/phpstan-drupal/src',
+        ),
+        'enshrined\\svgSanitize\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/enshrined/svg-sanitize/src',
         ),
         'cweagans\\Composer\\' => 
         array (
