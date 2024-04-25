@@ -181,10 +181,21 @@ div#toolbar-administration {
   position: absolute;
 }
 
-/* Search Panel */
-.panel-search-region {
-  flex: 0 0 50%;
+/* New Search Panel */
+.panel-search-region, .panel-search-type {
+  flex: 0 0 100%;
+  max-width: 100%;
+  position: relative;
+  display: flex;
 }
-.panel-search-type {
-  flex: 0 0 50%;
+.panel-search-region svg, .panel-search-type svg {
+  width: 100%;
 }
+  @media only screen and (min-width: 1000px) {
+    .panel-search-region {
+      flex: 0 0 50%;
+    }
+    .panel-search-type {
+      flex: 0 0 50%;
+    }
+  }
