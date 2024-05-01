@@ -3634,16 +3634,6 @@
             }
         },
         {
-            "name": "drupalcode/content_type_clone",
-            "version": "3357574",
-            "source": {
-                "type": "git",
-                "url": "https://git.drupalcode.org/issue/content_type_clone-3357574.git",
-                "reference": "3357574-drupal-10-compatibility"
-            },
-            "type": "drupal-module"
-        },
-        {
             "name": "drush/drush",
             "version": "12.4.3",
             "source": {
