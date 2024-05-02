@@ -148,18 +148,19 @@
             </div>
             <!--END Tab: Summary/Overview-->
 
-            <!--Tab: Contact-->
+            <!--Tab: Map -->
             <div class="tab__content" id="tab__2" role="tabpanel">
+              <h2>Map</h2>
               <section class="content-region">
                 {{ content.field_routes }}
               </section>
 
             </div>
-            <!--END Tab: Contact-->
+            <!--END Tab: Map -->
 
             <!--Tab: news-->
             <div class="tab__content" id="tab__3" role="tabpanel">
-
+              <h2>News &amp; Info</h2>
               <div class="registration-panel registration-buttons">
                 {{ drupal_view('blog', 'block_2') }}
               </div>
@@ -180,7 +181,7 @@
             <!--Tab: Rentals-->
             <section class="tab__content" id="tab__5" role="tabpanel">
               <section class="content-region">
-
+                <h2>Bike Rental</h2>
                 {{ content.field_amenities }}
 
               </section>
@@ -190,7 +191,7 @@
             <!--Tab: FAQs-->
             <div class="tab__content" id="tab__6" role="tabpanel">
               <div class="faq-panel light-panel">
-                <h2>Faqs</h2>
+                <h2>FAQ</h2>
                 <div class="faqs-container">
                   {{ content.field_faqs }}
                 </div>
