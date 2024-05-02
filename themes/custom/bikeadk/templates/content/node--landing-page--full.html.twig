@@ -145,7 +145,6 @@
                 {{ content.body }}
               </section>
 
-              {{ content.field_panels }}
             </div>
             <!--END Tab: Summary/Overview-->
 
@@ -219,6 +218,8 @@
     </div>
   {% endif %}
 
+  {{ content.field_panels }}
+
   {% if remove_comments(content.field_sponsors|render)|trim != '' %}
   <!--Sponsors-->
   <section class="panel__sponsor">
@@ -233,11 +234,11 @@
 
       </div>
       <!--END Sponsor Wrapper-->
-      {% endif %}
 
     </div>
   </section>
   <!--END Sponsors-->
+  {% endif %}
 
 </main>
 {{ content.field_tracking_scripts }}

@@ -3,7 +3,7 @@
         'name' => 'drupal/legacy-project',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'a1c91432de4cbd642596e78e07749b7d5d182405',
+        'reference' => '6d0b473becbbb29680d06cfad14d8749355dddbe',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -526,7 +526,7 @@
         'drupal/legacy-project' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'a1c91432de4cbd642596e78e07749b7d5d182405',
+            'reference' => '6d0b473becbbb29680d06cfad14d8749355dddbe',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
