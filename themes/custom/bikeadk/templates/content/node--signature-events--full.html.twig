@@ -140,7 +140,7 @@
               {% endif %}
               <li><a href="#tab__4" role="tab">Routes</a></li>
               <li><a href="#tab__5" role="tab">FAQ</a></li>
-              <li><a href="#tab__6" role="tab">Amenities</a></li>
+              <li><a href="#tab__6" role="tab">Lodging</a></li>
             </ul>
           </div>
           <!--END Tab Navigation-->
@@ -231,7 +231,7 @@
     {{ attach_library('bikeadk/fslightbox') }}
     <div class="globalWidth">
       <div class="photos-grid">
-        {{ remove_comments(content.field_gallery|render) }}
+        {{ content.field_gallery }}
       </div>
     </div>
   {% endif %}

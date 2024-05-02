@@ -44,6 +44,6 @@
 {% for item in items %}
   <a data-fslightbox href="{{ file_url(item.content['#item'].entity.uri.value) }}" data-caption="{{ item.content['#item'].alt }}">
     <picture>
-      {{ remove_comments(item.content|render) }}
+      {{ item.content }}
     </picture></a>
 {% endfor %}

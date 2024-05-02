@@ -125,16 +125,11 @@
           <div class="tab__header">
             <ul class="tab__nav" role="tablist">
               <li><a class="active" href="#tab__1" role="tab" aria-selected="true">Overview</a></li>
-              <li><a href="#tab__2" role="tab">Event Schedule</a></li>
-              {# Link directly to the offsite reg page #}
-              {% if offsite_reg_url != '' %}
-                <li><a href="{{ offsite_reg_url }}" onclick="document.location='{{ offsite_reg_url }}';" role="tab" id="registration_action">Register Now</a></li>
-              {% else %}
-                <li><a href="#tab__3" role="tab" id="registration_action">Registration</a></li>
-              {% endif %}
-              <li><a href="#tab__4" role="tab">Routes</a></li>
-              <li><a href="#tab__5" role="tab">FAQ</a></li>
-              <li><a href="#tab__6" role="tab">Amenities</a></li>
+              <li><a href="#tab__2" role="tab">Map</a></li>
+              <li><a href="#tab__3" role="tab" id="registration_action">News &amp; Info</a></li>
+              <li><a href="#tab__4" role="tab">Parking</a></li>
+              <li><a href="#tab__5" role="tab">Bike Rental</a></li>
+              <li><a href="#tab__6" role="tab">FAQ</a></li>
             </ul>
           </div>
           <!--END Tab Navigation-->
@@ -157,40 +152,44 @@
             <!--Tab: Contact-->
             <div class="tab__content" id="tab__2" role="tabpanel">
               <section class="content-region">
-                <h2>Event Schedule</h2>
-
-                {{ content.field_event_schedule }}
+                {{ content.field_routes }}
               </section>
 
             </div>
             <!--END Tab: Contact-->
 
-            <!--Tab: Registration-->
+            <!--Tab: news-->
             <div class="tab__content" id="tab__3" role="tabpanel">
-              {% if offsite_reg_url != '' %}
-                Register online at <a href="{{ remove_comments(strip_tags(content.field_offsite_registration_link|render))|trim }}" title="Online Event Registration" class="brand-button" target="_blank">{{ content.field_offsite_registration_link }}</a>
-              {% else %}
-                {{ content.field_registration_embed }}
-              {% endif %}
 
               <div class="registration-panel registration-buttons">
-                {{ content.field_registration_buttons }}
+                {{ drupal_view('blog', 'block_2') }}
               </div>
 
             </div>
-            <!--END Tab: Registration-->
+            <!--END Tab: News-->
 
-            <!--Tab: Routes-->
+            <!--Tab: Parking-->
             <div class="tab__content" id="tab__4" role="tabpanel">
-              <h2>Routes</h2>
+              <h2>Parking</h2>
               <div class="tabs">
-                {{ content.field_routes }}
+                {{ content.field_event_schedule }}
               </div>
             </div>
-            <!--END Tab: Routes-->
+            <!--END Tab: Parking-->
+
+
+            <!--Tab: Rentals-->
+            <section class="tab__content" id="tab__5" role="tabpanel">
+              <section class="content-region">
+
+                {{ content.field_amenities }}
+
+              </section>
+            </section>
+            <!--END Tab: Rentals-->
 
             <!--Tab: FAQs-->
-            <div class="tab__content" id="tab__5" role="tabpanel">
+            <div class="tab__content" id="tab__6" role="tabpanel">
               <div class="faq-panel light-panel">
                 <h2>Faqs</h2>
                 <div class="faqs-container">
@@ -199,16 +198,6 @@
               </div>
             </div>
             <!--END Tab: FAQs-->
-
-            <!--Tab: Meta-->
-            <section class="tab__content" id="tab__6" role="tabpanel">
-              <section class="content-region">
-
-                {{ content.field_amenities }}
-
-              </section>
-            </section>
-            <!--END Tab: Meta-->
 
           </div>
           <!--END Tab Content Wrappers-->
@@ -225,7 +214,7 @@
     {{ attach_library('bikeadk/fslightbox') }}
     <div class="globalWidth">
       <div class="photos-grid">
-        {{ remove_comments(content.field_gallery|render) }}
+        {{ content.field_gallery }}
       </div>
     </div>
   {% endif %}
