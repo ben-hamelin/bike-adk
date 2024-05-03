@@ -3,7 +3,7 @@
         'name' => 'drupal/legacy-project',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'ffcb44bd37b027a65a16f746d552e3a6946e31c9',
+        'reference' => '59d0991f58480125c4b0e61d43a2e85a4d327b70',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -451,6 +451,15 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
+        'drupal/entity_clone' => array(
+            'pretty_version' => '2.0.0-beta6',
+            'version' => '2.0.0.0-beta6',
+            'reference' => '2.0.0-beta6',
+            'type' => 'drupal-module',
+            'install_path' => __DIR__ . '/../../modules/entity_clone',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
         'drupal/entity_reference_revisions' => array(
             'pretty_version' => '1.11.0',
             'version' => '1.11.0.0',
@@ -526,7 +535,7 @@
         'drupal/legacy-project' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'ffcb44bd37b027a65a16f746d552e3a6946e31c9',
+            'reference' => '59d0991f58480125c4b0e61d43a2e85a4d327b70',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
