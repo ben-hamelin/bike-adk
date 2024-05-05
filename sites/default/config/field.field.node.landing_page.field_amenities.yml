@@ -16,7 +16,7 @@ id: node.landing_page.field_amenities
 field_name: field_amenities
 entity_type: node
 bundle: landing_page
-label: Amenities
+label: 'Bike Rentals'
 description: ''
 required: false
 translatable: false

@@ -6,5 +6,6 @@ dependencies:
     - paragraphs
 id: paragraph.full_width
 label: 'Full Width'
+description: ''
 targetEntityType: paragraph
 cache: true

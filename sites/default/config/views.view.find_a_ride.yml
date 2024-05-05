@@ -32,8 +32,8 @@ dependencies:
   module:
     - better_exposed_filters
     - datetime
-    - image
     - node
+    - svg_image
     - taxonomy
     - text
     - user
@@ -405,7 +405,6 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -1645,7 +1644,6 @@ display:
         - 'languages:language_content'
         - 'languages:language_interface'
         - url
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -2017,6 +2015,7 @@ display:
             16: 16
             5: 5
             6: 6
+            4: 4
             7: 7
             8: 8
             10: 10
@@ -2092,7 +2091,6 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -2581,7 +2579,6 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -3070,7 +3067,6 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
@@ -3559,7 +3555,6 @@ display:
         - 'languages:language_interface'
         - url
         - url.query_args
-        - user
         - 'user.node_grants:view'
         - user.permissions
       tags:
