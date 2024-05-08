@@ -128,8 +128,9 @@
               <li><a href="#tab__2" role="tab">Map</a></li>
               <li><a href="#tab__3" role="tab" id="registration_action">News &amp; Info</a></li>
               <li><a href="#tab__4" role="tab">Parking</a></li>
-              <li><a href="#tab__5" role="tab">Bike Rental</a></li>
-              <li><a href="#tab__6" role="tab">FAQ</a></li>
+              <li><a href="#tab__5" role="tab">Shuttle Service</a></li>
+              <li><a href="#tab__6" role="tab">Bike Rental</a></li>
+              <li><a href="#tab__7" role="tab">FAQ</a></li>
             </ul>
           </div>
           <!--END Tab Navigation-->
@@ -177,9 +178,18 @@
             </div>
             <!--END Tab: Parking-->
 
+            <!--Tab: Shuttles-->
+            <section class="tab__content" id="tab__5" role="tabpanel">
+              <section class="content-region">
+                <h2>Shuttle Service</h2>
+                {{ content.field_shuttle_service }}
+
+              </section>
+            </section>
+            <!--END Tab: Shuttles-->
 
             <!--Tab: Rentals-->
-            <section class="tab__content" id="tab__5" role="tabpanel">
+            <section class="tab__content" id="tab__6" role="tabpanel">
               <section class="content-region">
                 <h2>Bike Rental</h2>
                 {{ content.field_amenities }}
@@ -189,7 +199,7 @@
             <!--END Tab: Rentals-->
 
             <!--Tab: FAQs-->
-            <div class="tab__content" id="tab__6" role="tabpanel">
+            <div class="tab__content" id="tab__7" role="tabpanel">
               <div class="faq-panel light-panel">
                 <h2>FAQ</h2>
                 <div class="faqs-container">
@@ -222,23 +232,23 @@
   {{ content.field_panels }}
 
   {% if remove_comments(content.field_sponsors|render)|trim != '' %}
-  <!--Sponsors-->
-  <section class="panel__sponsor">
-    <div class="globalWidth">
+    <!--Sponsors-->
+    <section class="panel__sponsor">
+      <div class="globalWidth">
 
-      <h2>Partners</h2>
+        <h2>Partners</h2>
 
-      <!--Sponsor Wrapper-->
-      <div class="panel__sponsor__wrapper sequence-anim-parent">
+        <!--Sponsor Wrapper-->
+        <div class="panel__sponsor__wrapper sequence-anim-parent">
 
-        {{ content.field_sponsors }}
+          {{ content.field_sponsors }}
+
+        </div>
+        <!--END Sponsor Wrapper-->
 
       </div>
-      <!--END Sponsor Wrapper-->
-
-    </div>
-  </section>
-  <!--END Sponsors-->
+    </section>
+    <!--END Sponsors-->
   {% endif %}
 
 </main>

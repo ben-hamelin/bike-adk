@@ -1,0 +1,29 @@
+uuid: 77f08488-45d6-4966-916d-99a7d202afa2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_shuttle_service
+    - filter.format.basic_html
+    - node.type.landing_page
+  module:
+    - allowed_formats
+    - text
+third_party_settings:
+  allowed_formats:
+    allowed_formats:
+      - basic_html
+id: node.landing_page.field_shuttle_service
+field_name: field_shuttle_service
+entity_type: node
+bundle: landing_page
+label: 'Shuttle Service'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long
