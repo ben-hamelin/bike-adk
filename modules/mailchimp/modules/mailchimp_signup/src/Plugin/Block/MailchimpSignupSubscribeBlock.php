@@ -83,7 +83,7 @@ class MailchimpSignupSubscribeBlock extends BlockBase implements ContainerFactor
   public function build() {
     $signup_id = $this->getDerivativeId();
 
-    /* @var $signup \Drupal\mailchimp_signup\Entity\MailchimpSignup */
+    /** @var \Drupal\mailchimp_signup\Entity\MailchimpSignup $signup */
     $signup = mailchimp_signup_load($signup_id);
 
     $form = new MailchimpSignupPageForm($this->messenger);

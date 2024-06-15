@@ -50,11 +50,15 @@ class MailchimpEventAccessControlHandler extends EntityAccessControlHandler {
     return AccessResult::allowedIfHasPermission($account, 'add mailchimp event types');
   }
 
-  public function overview(){
+  /**
+   * {@inheritdoc}
+   */
+  public function overview() {
     return [
       'description' => [
-        '#markup' => 'Hey cool'
-      ]
+        '#markup' => 'Hey cool',
+      ],
     ];
   }
+
 }

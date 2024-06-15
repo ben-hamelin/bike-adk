@@ -119,9 +119,13 @@ CONFIGURATION
 3. Visit the OAuth Settings Tab.
 4. Enter a domain (or leave the default value).
 5. Click "Authenticate."
-6. This will trigger a new window (or tab) to open where you will be prompted to log in to Mailchimp and grant access to Mailchimp for Drupal.
-7. Follow the prompts to do so and then you will be returned to the OAuth Settings tab. That page will automatically refresh and present a success message stating that you are connected to the Mailchimp API.
-8. That's it! Now that you have granted access to Mailchimp for Drupal. You can configure your Mailchimp audiences, campaigns, forms, and pages.
+6. This will trigger a new window (or tab) to open where you will be prompted to
+log in to Mailchimp and grant access to Mailchimp for Drupal.
+7. Follow the prompts to do so and then you will be returned to the OAuth
+Settings tab. That page will automatically refresh and present a success message
+stating that you are connected to the Mailchimp API.
+8. That's it! Now that you have granted access to Mailchimp for Drupal. You can
+configure your Mailchimp audiences, campaigns, forms, and pages.
 
 ### Using API Key (Deprecated)
 

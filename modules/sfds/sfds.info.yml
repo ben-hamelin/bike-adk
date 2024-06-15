@@ -4,7 +4,7 @@ description: 'Provide a way to share entity field display settings across all fi
 package: Fields
 core_version_requirement: ^10.2 || ^11
 
-# Information added by Drupal.org packaging script on 2024-03-29
-version: '1.0.0-alpha2'
+# Information added by Drupal.org packaging script on 2024-05-01
+version: '1.0.0-alpha3'
 project: 'sfds'
-datestamp: 1711740910
+datestamp: 1714565034

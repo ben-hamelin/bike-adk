@@ -80,7 +80,8 @@ class FormatterPluginManagerOverride extends FormatterPluginManager {
    */
   public function getInstance(array $options) {
     // Check the route and use defaults when on the field ui form.
-    if (!empty($this->routeMatch->getRouteName()) && str_starts_with($this->routeMatch->getRouteName(), 'entity.entity_view_display.')) {
+    if (!empty($this->routeMatch->getRouteName()) && 
+      str_starts_with($this->routeMatch->getRouteName(), 'entity.entity_view_display.')) {
       return parent::getInstance($options);
     }
 
