@@ -6,47 +6,142 @@ const QUANTITY_RANGES = [
   { min: 100, max: Infinity }
 ];
 
-// Product pricing data
+// Product pricing data - keys match the data-drupal-selector prefix
 const PRODUCT_PRICES = {
-  'roadie': [58, 55, 52, 48]  // Prices correspond to QUANTITY_RANGES
+  'roadie-jersey': [58, 55, 52, 48]  // Prices correspond to QUANTITY_RANGES
 };
 
 class OrderCalculator {
   constructor(formSelector) {
     this.form = document.querySelector(formSelector);
     this.productRows = new Map(); // Stores product rows by product ID
+    this.debug = true;
+    this.boundInputHandler = this.handleInput.bind(this);
   }
 
-  // Initialize the calculator with product rows
-  initialize() {
-    // Get all product rows and group them by product ID
+  log(...args) {
+    if (this.debug) {
+      console.log(...args);
+    }
+  }
+
+  getProductId(row) {
+    const table = row.closest('table[data-drupal-selector]');
+    if (!table) return null;
+
+    const selector = table.getAttribute('data-drupal-selector');
+    const match = selector.match(/edit-(.*)-items/);
+    return match ? match[1] : null;
+  }
+
+  // Reset and rebuild product rows mapping
+  rebuildProductRows() {
+    this.productRows.clear();
     const rows = this.form.querySelectorAll('div.product-row table tr');
     rows.forEach(row => {
-      const productId = row.getAttribute('data-product-id');
-      if (!this.productRows.has(productId)) {
-        this.productRows.set(productId, []);
+      const productId = this.getProductId(row);
+      if (productId) {
+        if (!this.productRows.has(productId)) {
+          this.productRows.set(productId, []);
+        }
+        this.productRows.get(productId).push(row);
       }
-      this.productRows.get(productId).push(row);
+    });
+    this.log('Rebuilt product rows:', Array.from(this.productRows.keys()));
+  }
+
+  // Initialize the calculator
+  initialize() {
+    this.removeEventListeners();
+    this.rebuildProductRows();
+    this.attachEventListeners();
+    this.updatePriceDisplay();
+  }
+
+  removeEventListeners() {
+    const quantityInputs = this.form.querySelectorAll('.form-number');
+    quantityInputs.forEach(input => {
+      input.removeEventListener('input', this.boundInputHandler);
+      input.removeEventListener('change', this.boundInputHandler);
+    });
+
+    if (this.observer) {
+      this.observer.disconnect();
+    }
+  }
+
+  handleInput(event) {
+    this.log('Input event triggered:', event.type);
+    this.updatePriceDisplay();
+  }
+
+  attachEventListeners() {
+    // Attach to all quantity inputs
+    const quantityInputs = this.form.querySelectorAll('.form-number');
+    quantityInputs.forEach(input => {
+      input.addEventListener('input', this.boundInputHandler);
+      input.addEventListener('change', this.boundInputHandler);
+      this.log('Attached listeners to input:', input);
+    });
+
+    // Handle newly added rows
+    this.observer = new MutationObserver(mutations => {
+      let hasNewRows = false;
+
+      mutations.forEach(mutation => {
+        mutation.addedNodes.forEach(node => {
+          if (node.nodeType === Node.ELEMENT_NODE) {
+            // Check if this node or any of its children are new rows
+            const newRows = node.matches('div.product-row table tr') ?
+              [node] :
+              Array.from(node.querySelectorAll('div.product-row table tr'));
+
+            if (newRows.length > 0) {
+              hasNewRows = true;
+            }
+          }
+        });
+      });
+
+      if (hasNewRows) {
+        this.log('New rows detected, rebuilding product rows and reattaching event listeners');
+        this.rebuildProductRows();
+
+        // Reattach event listeners to all quantity inputs
+        const allQuantityInputs = this.form.querySelectorAll('.form-number');
+        allQuantityInputs.forEach(input => {
+          input.removeEventListener('input', this.boundInputHandler);
+          input.removeEventListener('change', this.boundInputHandler);
+          input.addEventListener('input', this.boundInputHandler);
+          input.addEventListener('change', this.boundInputHandler);
+        });
+
+        this.updatePriceDisplay();
+      }
+    });
+
+    this.observer.observe(this.form, {
+      childList: true,
+      subtree: true
     });
   }
 
-  // Get price for a given quantity
   getPriceForQuantity(productId, quantity) {
     const prices = PRODUCT_PRICES[productId];
     if (!prices) {
-      console.warn(`No pricing found for product: ${productId}`);
+      this.log(`No pricing found for product: ${productId}`);
       return 0;
     }
 
-    // Find the applicable range
     const rangeIndex = QUANTITY_RANGES.findIndex(range =>
       quantity >= range.min && quantity <= range.max
     );
 
-    return rangeIndex !== -1 ? prices[rangeIndex] : 0;
+    const price = rangeIndex !== -1 ? prices[rangeIndex] : 0;
+    this.log(`Price for ${productId} (quantity: ${quantity}): $${price}`);
+    return price;
   }
 
-  // Calculate price for a specific product based on total quantity across all its rows
   calculateProductPrice(productId) {
     const rows = this.productRows.get(productId) || [];
     const totalQuantity = rows.reduce((sum, row) => {
@@ -63,8 +158,9 @@ class OrderCalculator {
     };
   }
 
-  // Calculate total price for all products
   calculateTotalPrice() {
+    this.log('Calculating total price...');
+
     let orderSummary = {
       products: {},
       totalPrice: 0
@@ -75,62 +171,34 @@ class OrderCalculator {
       orderSummary.products[productId] = productCalc;
       orderSummary.totalPrice += productCalc.totalPrice;
 
-      // Update individual row totals
       rows.forEach((row, index) => {
         const quantityInput = row.querySelector('.form-number');
         const quantity = parseInt(quantityInput?.value) || 0;
         const rowTotal = quantity * productCalc.pricePerUnit;
 
-        // Find the total_cost input for this row
         const totalCostInput = row.querySelector('input[name$="[total_cost]"]');
         if (totalCostInput) {
           totalCostInput.value = rowTotal.toFixed(2);
+          this.log(`Updated row ${index} total for ${productId}: $${rowTotal.toFixed(2)}`);
         }
       });
     }
 
+    this.log('Order summary:', orderSummary);
     return orderSummary;
   }
 
-  // Add event listeners for automatic calculation
-  attachEventListeners() {
-    this.form.addEventListener('input', event => {
-      if (event.target.classList.contains('form-number')) {
-        this.updatePriceDisplay();
-      }
-    });
-
-    // Handle newly added rows
-    const observer = new MutationObserver(mutations => {
-      mutations.forEach(mutation => {
-        mutation.addedNodes.forEach(node => {
-          if (node.matches('div.product-row table tr')) {
-            const productId = node.getAttribute('data-product-id');
-            if (!this.productRows.has(productId)) {
-              this.productRows.set(productId, []);
-            }
-            this.productRows.get(productId).push(node);
-          }
-        });
-      });
-    });
-
-    observer.observe(this.form, { childList: true, subtree: true });
-  }
-
-  // Update price display in the UI
   updatePriceDisplay() {
     const summary = this.calculateTotalPrice();
 
-    // Update grand total if there's a display element for it
     const grandTotalElement = this.form.querySelector('#grand-total');
     if (grandTotalElement) {
-      grandTotalElement.textContent = `$${summary.totalPrice.toFixed(2)}`;
+      grandTotalElement.value = `$${summary.totalPrice.toFixed(2)}`;
+      this.log('Updated grand total:', summary.totalPrice.toFixed(2));
     }
   }
 }
 
 // Example usage:
-// const calculator = new OrderCalculator('#order-form');
+// const calculator = new OrderCalculator('#your-form-id');
 // calculator.initialize();
-// calculator.attachEventListeners();
