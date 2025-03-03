@@ -1,18 +1,18 @@
 div[role='contentinfo'] {
 
-    text-align: center;
-    font-size: larger;
-    margin: 1em;
-    background-color: #155e67;
-    color: white;
-    padding: 1em;
+  text-align: center;
+  font-size: larger;
+  margin: 1em;
+  background-color: #155e67;
+  color: white;
+  padding: 1em;
 }
 
 
 div[role='contentinfo'] a {
 
-    color: white;
-		font-style:italic;
+  color: white;
+  font-style:italic;
 
 }
 
@@ -191,11 +191,11 @@ div#toolbar-administration {
 .panel-search-region svg, .panel-search-type svg {
   width: 100%;
 }
-  @media only screen and (min-width: 1000px) {
-    .panel-search-region {
-      flex: 0 0 50%;
-    }
-    .panel-search-type {
-      flex: 0 0 50%;
-    }
+@media only screen and (min-width: 1000px) {
+  .panel-search-region {
+    flex: 0 0 50%;
   }
+  .panel-search-type {
+    flex: 0 0 50%;
+  }
+}
