@@ -19,6 +19,9 @@ const PRODUCT_PRICES = {
   'mtb-jersey': {
     default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES
   },
+  't-grit-gravel': {
+    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
+  },
 
 };
 
@@ -331,3 +334,17 @@ class OrderCalculator {
 // Usage:
 const calculator = new OrderCalculator('#webform-submission-wholesale-order-form-add-form');
 calculator.initialize();
+
+
+jQuery(document).ready(function() {
+
+  /**
+   * FIELDSET TOGGLE
+   */
+  jQuery( '.webform-submission-form fieldset').addClass('collapse');
+  jQuery( '.webform-submission-form legend' ).click(function() {
+    jQuery( this ).closest( '.webform-submission-form fieldset' ).toggleClass( 'collapse' );
+  });
+
+}); // document ready
+
