@@ -15,7 +15,11 @@ const PRODUCT_PRICES = {
       'short-sleeve': [58, 55, 52, 48],
       'long-sleeve': [65, 62, 59, 52]
     }
-  }
+  },
+  'mtb-jersey': {
+    default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES
+  },
+
 };
 
 class OrderCalculator {
@@ -324,6 +328,6 @@ class OrderCalculator {
   }
 }
 
-// Example usage:
-// const calculator = new OrderCalculator('#your-form-id');
-// calculator.initialize();
+// Usage:
+const calculator = new OrderCalculator('#webform-submission-wholesale-order-form-add-form');
+calculator.initialize();
