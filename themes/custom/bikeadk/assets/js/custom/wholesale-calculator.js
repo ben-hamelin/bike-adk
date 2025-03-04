@@ -22,6 +22,45 @@ const PRODUCT_PRICES = {
   't-grit-gravel': {
     default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
   },
+  'lightning-bolt-unisex': {
+    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'bikeadk-logo': {
+    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'bright-idea': {
+    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'rail-trail': {
+    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'grit-gravel-full-zip': {
+    default: [35, 33, 30, 30],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'logo-hoodie-pullover': {
+    default: [40, 38, 35, 35],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'carhartt-dad': {
+    default: [25, 22, 22, 22],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'camper-cap': {
+    default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'trucker-snapback': {
+    default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'six-inch-cuff': {
+    default: [13, 12, 11, 10],  // Default prices correspond to QUANTITY_RANGES
+  },
+  '4-inch-cuff': {
+    default: [11, 10, 9, 8],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'transfer': {
+    default: [3, 2.50, 2.25, 2],  // Default prices correspond to QUANTITY_RANGES
+  },
+  'die-cut': {
+    default: [3, 2.50, 2.25, 2],  // Default prices correspond to QUANTITY_RANGES
+  },
 
 };
 
