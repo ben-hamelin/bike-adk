@@ -49,7 +49,7 @@ const PRODUCT_PRICES = {
   'trucker-snapback': {
     default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES
   },
-  'six-inch-cuff': {
+  'six-inch-cup': {
     default: [13, 12, 11, 10],  // Default prices correspond to QUANTITY_RANGES
   },
   '4-inch-cuff': {
@@ -380,10 +380,88 @@ jQuery(document).ready(function() {
   /**
    * FIELDSET TOGGLE
    */
-  jQuery( '.webform-submission-form fieldset').addClass('collapse');
-  jQuery( '.webform-submission-form legend' ).click(function() {
-    jQuery( this ).closest( '.webform-submission-form fieldset' ).toggleClass( 'collapse' );
+  jQuery( '#edit-main-product-container fieldset').addClass('collapse');
+  jQuery( '#edit-main-product-container legend' ).click(function() {
+    jQuery( this ).closest( '#edit-main-product-container fieldset' ).toggleClass( 'collapse' );
   });
 
 }); // document ready
 
+function loadScript(src, type = 'script') {
+  return new Promise((resolve, reject) => {
+    let element;
+
+    if (type === 'stylesheet') {
+      element = document.createElement('link');
+      element.rel = 'stylesheet';
+      element.href = src;
+      element.onload = () => resolve(src);
+    } else {
+      element = document.createElement('script');
+      element.src = src;
+      element.async = true;
+    }
+
+    element.onerror = () => reject(new Error(`Failed to load ${src}`));
+
+    if (type === 'script') {
+      element.onload = () => resolve(src);
+    }
+
+    document.head.appendChild(element);
+  });
+}
+
+
+// Initialize Swiper image gallery
+function swiperInit() {
+
+  // Code that depends on Swiper.js
+  if (window.Swiper) {
+    const myCustomSlider = document.querySelectorAll('.gallery-top');
+    const myCustomGalleryThumbs = document.querySelectorAll('.thumbs-class');
+
+    for (i = 0; i < myCustomSlider.length; i++) {
+
+      myCustomSlider[i].classList.add('gallery-top-' + i);
+      myCustomGalleryThumbs[i].classList.add('thumbs-class-' + i);
+
+      var galleryThumbs = new Swiper('.thumbs-class-' + i , {
+        spaceBetween: 10,
+        slidesPerView: 4,
+        freeMode: true,
+        watchSlidesVisibility: true,
+        watchSlidesProgress: true,
+      });
+
+      var galleryTop = new Swiper('.gallery-top-' + i, {
+        spaceBetween: 10,
+        thumbs: {
+          swiper: galleryThumbs
+        }
+      });
+    }
+  }
+}
+
+
+async function loadDependencies() {
+  try {
+    // Load CSS first
+    await loadScript('https://unpkg.com/swiper/swiper-bundle.min.css', 'stylesheet');
+
+    // Then load JS files in sequence
+    await loadScript('https://unpkg.com/swiper/swiper-bundle.min.js');
+
+    // Confirm all scripts are loaded
+    console.log('All dependencies loaded successfully');
+
+    // Run your dependent code here
+    swiperInit();
+  } catch (error) {
+    console.error('Error loading dependencies:', error);
+  }
+}
+
+// Start loading dependencies when DOM is ready
+document.addEventListener('DOMContentLoaded', loadDependencies);
