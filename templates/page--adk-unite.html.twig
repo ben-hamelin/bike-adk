@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * ADK Unite page template with photo galleries.
+ */
+#}
+
+{{ attach_library('bikeadk/fullwidth-photo-gallery') }}
+
+
+{# Photo Galleries Section #}
+<div class="globalWidth">
+
+
+  {# Full Width Swiper Gallery #}
+  <div class="fullwidth-photo-gallery">
+    <div class="swiper fullwidth-swiper">
+      <div class="swiper-wrapper">
+        {% for image in gallery_images %}
+          <div class="swiper-slide">
+            <img src="{{ image.url }}" alt="{{ image.alt }}" />
+          </div>
+        {% endfor %}
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </div>
+
+</div>

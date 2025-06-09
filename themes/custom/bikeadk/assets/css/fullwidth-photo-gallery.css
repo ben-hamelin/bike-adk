@@ -1,0 +1,54 @@
+/**
+ * Full Width Photo Gallery Styles
+ * Swiper-based gallery component
+ */
+
+.inline-photo-gallery {
+  max-width: 700px;
+  margin: 2em auto 3em auto;
+}
+
+.inline-photo-gallery .swiper {
+  width: 100%;
+  height: 400px;
+}
+
+.inline-photo-gallery .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.fullwidth-photo-gallery {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: 2em;
+  margin-bottom: 3em;
+  background: #f8f8f8;
+  padding: 2em 0;
+}
+
+.fullwidth-photo-gallery .swiper {
+  width: 90vw;
+  max-width: 1600px;
+  height: 350px;
+}
+
+.fullwidth-photo-gallery .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 700px) {
+  .fullwidth-photo-gallery .swiper {
+    height: 220px;
+  }
+}
