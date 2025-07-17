@@ -6,11 +6,14 @@
 .inline-photo-gallery {
   max-width: 700px;
   margin: 2em auto 3em auto;
+  padding: 0 60px;
+  position: relative;
 }
 
 .inline-photo-gallery .swiper {
   width: 100%;
   height: 400px;
+  overflow: visible;
 }
 
 .inline-photo-gallery .swiper-slide img {
@@ -30,13 +33,16 @@
   margin-top: 2em;
   margin-bottom: 3em;
   background: #f8f8f8;
-  padding: 2em 0;
+  padding: 2em 60px;
+  overflow: visible;
 }
 
 .fullwidth-photo-gallery .swiper {
-  width: 90vw;
-  max-width: 1600px;
+  width: calc(90vw - 120px);
+  max-width: 1480px;
   height: 350px;
+  margin: 0 auto;
+  overflow: visible;
 }
 
 .fullwidth-photo-gallery .swiper-slide img {
@@ -50,5 +56,92 @@
 @media (max-width: 700px) {
   .fullwidth-photo-gallery .swiper {
     height: 220px;
+  }
+
+  .inline-photo-gallery {
+    padding: 0 50px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 50px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    width: calc(90vw - 100px);
+  }
+}
+
+/* Swiper Navigation Controls */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.5);
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50%;
+  margin-top: -22px !important;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: scale(1.1);
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.swiper-button-next {
+  right: 10px !important;
+}
+
+.swiper-button-prev {
+  left: 10px !important;
+}
+
+/* Swiper Pagination */
+.swiper-pagination {
+  bottom: 15px !important;
+  z-index: 10;
+}
+
+.swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  border: 2px solid #fff !important;
+  opacity: 1 !important;
+  margin: 0 4px !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #fff !important;
+  transform: scale(1.2);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 36px !important;
+    height: 36px !important;
+    margin-top: -18px !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 14px !important;
+  }
+
+  .swiper-pagination-bullet {
+    width: 10px !important;
+    height: 10px !important;
   }
 }
