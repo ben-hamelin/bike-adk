@@ -34,16 +34,11 @@
  * - label_display: The display settings for the label.
  *
  * @see template_preprocess_field()
- */{% for item in items %}
-  <a data-fslightbox href="{{ remove_comments(item.content|render) }}">
-    <picture>
-      <img src="{{ remove_comments(item.content|render) }}" alt="" />
-    </picture></a>
-{% endfor %}
+ */
+
 #}
 {% for item in items %}
-  <a data-fslightbox href="{{ file_url(item.content['#item'].entity.uri.value) }}" data-caption="{{ item.content['#item'].alt }}">
-    <picture>
-      {{ item.content }}
-    </picture></a>
+<div class="swiper-slide">
+  {{ item.content }}
+  </div>
 {% endfor %}

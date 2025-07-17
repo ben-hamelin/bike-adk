@@ -3,7 +3,7 @@
         'name' => 'drupal/legacy-project',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '8fc400ca7e5cb2121d5f7da1553e673bcfc4f86f',
+        'reference' => 'd141f88045ef3aa67a79c5c356fe7edf054598d3',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -553,7 +553,7 @@
         'drupal/legacy-project' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '8fc400ca7e5cb2121d5f7da1553e673bcfc4f86f',
+            'reference' => 'd141f88045ef3aa67a79c5c356fe7edf054598d3',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -632,9 +632,9 @@
             'dev_requirement' => false,
         ),
         'drupal/stage_file_proxy' => array(
-            'pretty_version' => '2.1.5',
-            'version' => '2.1.5.0',
-            'reference' => '2.1.5',
+            'pretty_version' => '3.1.5',
+            'version' => '3.1.5.0',
+            'reference' => '3.1.5',
             'type' => 'drupal-module',
             'install_path' => __DIR__ . '/../../modules/stage_file_proxy',
             'aliases' => array(),
@@ -919,8 +919,8 @@
         'psr/container-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '^1.0',
-                1 => '1.1|2.0',
+                0 => '1.1|2.0',
+                1 => '^1.0',
             ),
         ),
         'psr/event-dispatcher' => array(
