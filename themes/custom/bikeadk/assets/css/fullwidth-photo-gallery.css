@@ -1,8 +1,3 @@
-/**
- * Full Width Photo Gallery Styles
- * Swiper-based gallery component
- */
-
 .inline-photo-gallery {
   max-width: 700px;
   margin: 2em auto 3em auto;
@@ -125,9 +120,35 @@
   transform: scale(1.2);
 }
 
+/* Mobile pagination - hide on mobile for better UX */
+@media (max-width: 768px) {
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
 /* Mobile adjustments */
 @media (max-width: 768px) {
 
+  /* Adjust gallery containers for mobile */
+  .inline-photo-gallery {
+    padding: 0 40px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 40px;
+  }
+
+  /* Adjust swiper height for mobile */
+  .inline-photo-gallery .swiper {
+    height: 300px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    height: 200px;
+  }
+
+  /* Navigation button adjustments */
   .swiper-button-next,
   .swiper-button-prev {
     width: 36px !important;
@@ -140,8 +161,49 @@
     font-size: 14px !important;
   }
 
+  /* Pagination bullet adjustments for mobile */
   .swiper-pagination-bullet {
     width: 10px !important;
     height: 10px !important;
+    margin: 0 3px !important;
+  }
+
+  /* Ensure pagination is visible and not overlapping */
+  .swiper-pagination {
+    position: relative !important;
+    bottom: auto !important;
+    text-align: center;
+    padding: 10px 0;
+  }
+}
+
+/* Extra small mobile adjustments */
+@media (max-width: 480px) {
+  .inline-photo-gallery {
+    padding: 0 30px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 30px;
+  }
+
+  .inline-photo-gallery .swiper {
+    height: 250px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    height: 180px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 32px !important;
+    height: 32px !important;
+    margin-top: -16px !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 12px !important;
   }
 }
