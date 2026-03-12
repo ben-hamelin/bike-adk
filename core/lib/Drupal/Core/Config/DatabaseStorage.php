@@ -273,7 +273,7 @@ class DatabaseStorage implements StorageInterface {
    *   be unserialized.
    */
   public function decode($raw) {
-    $data = @unserialize($raw, ['allowed_classes' => FALSE]);
+    $data = @unserialize($raw);
     return is_array($data) ? $data : FALSE;
   }
 

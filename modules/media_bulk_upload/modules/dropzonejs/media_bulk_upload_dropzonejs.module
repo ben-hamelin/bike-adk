@@ -54,7 +54,7 @@ function media_bulk_upload_dropzonejs_form_media_bulk_upload_form_alter(
   $form['file_upload']['#disable_form_buttons'] = '.button.form-submit';
   $form['file_upload']['#dropzone_description'] = new TranslatableMarkup('Click or drop your files here');
 
-  if (isset($form['file_upload']['#upload_validators']['FileExtension']['extensions'])) {
-    $form['file_upload']['#extensions'] = $form['file_upload']['#upload_validators']['FileExtension']['extensions'];
+  if (isset($form['file_upload']['#upload_validators']['file_validate_extensions'][0])) {
+    $form['file_upload']['#extensions'] = $form['file_upload']['#upload_validators']['file_validate_extensions'][0];
   }
 }

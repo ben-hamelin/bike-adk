@@ -238,8 +238,8 @@ class MediaBulkUploadForm extends FormBase {
     }
 
     $validators = array(
-      'FileExtension' => ['extensions' => implode(' ', $this->allowed_extensions)],
-      'FileSizeLimit' => ['fileLimit' => Bytes::toNumber($this->maxFileSizeForm)],
+      'file_validate_extensions' => [implode(' ', $this->allowed_extensions)],
+      'file_validate_size' => [Bytes::toNumber($this->maxFileSizeForm)],
     );
 
     $form['file_upload'] = [

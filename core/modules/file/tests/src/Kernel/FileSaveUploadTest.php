@@ -6,7 +6,6 @@ namespace Drupal\Tests\file\Kernel;
 
 use Drupal\Core\Messenger\MessengerInterface;
 use Drupal\KernelTests\KernelTestBase;
-use org\bovigo\vfs\vfsStream;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;
@@ -33,17 +32,14 @@ class FileSaveUploadTest extends KernelTestBase {
    * {@inheritdoc}
    */
   protected function setUp(): void {
-    parent::setUp();
-    $filename = 'test.bbb';
-    vfsStream::newFile($filename)
-      ->at($this->vfsRoot)
-      ->withContent('test');
+    \file_put_contents('test.bbb', 'test');
 
+    parent::setUp();
     $request = new Request();
     $request->files->set('files', [
       'file' => new UploadedFile(
-        path: vfsStream::url("root/$filename"),
-        originalName: $filename,
+        path: 'test.bbb',
+        originalName: 'test.bbb',
         mimeType: 'text/plain',
         error: \UPLOAD_ERR_OK,
         test: TRUE
