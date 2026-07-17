@@ -9,8 +9,42 @@
  * @param $form_state
  * @param $form_id
  */
-function bikeadk_form_alter(&$form, $form_state, $form_id) {
+function bikeadk_misc_form_alter(&$form, $form_state, $form_id) {
   if ($form_id === 'views-exposed-form-find-a-ride-page-3') {
     $form['#action'] = \Drupal::service('path.current')->getPath();
+  }
+}
+
+/**
+ * Implements hook_webform_submission_form_alter().
+ *
+ * Attaches each webform's custom CSS/JS asset libraries directly to the form.
+ *
+ * Webform 6.3 only attaches these per-webform assets from
+ * _webform_page_attachments(), which bails out when the current webform cannot
+ * be resolved from the route (e.g. when the form is rendered via a block, an
+ * AJAX request, or a paragraph). Prior to 6.3 they were attached in
+ * WebformSubmissionForm::attachLibraries(). Attaching them here restores that
+ * behavior for every embedding method and is deduplicated by Drupal when the
+ * page-level attachments also add them.
+ *
+ * @see https://www.drupal.org/project/webform/issues/3571688
+ */
+function bikeadk_misc_webform_submission_form_alter(array &$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  $form_object = $form_state->getFormObject();
+  if (!$form_object instanceof \Drupal\webform\WebformSubmissionForm) {
+    return;
+  }
+
+  $webform = $form_object->getWebform();
+  if (!$webform) {
+    return;
+  }
+
+  // @see webform_library_info_build() for the dynamic library definitions.
+  foreach ($webform->getAssets() as $type => $value) {
+    if ($value) {
+      $form['#attached']['library'][] = 'webform/webform.' . $type . '.' . $webform->id();
+    }
   }
 }
