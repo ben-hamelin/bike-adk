@@ -173,7 +173,7 @@ class MediaBulkUploadForm extends FormBase {
    *
    * @throws \Exception
    */
-  public function buildForm(array $form, FormStateInterface $form_state, MediaBulkConfigInterface $media_bulk_config = NULL) {
+  public function buildForm(array $form, FormStateInterface $form_state, ?MediaBulkConfigInterface $media_bulk_config = NULL) {
     $mediaBulkConfig = $media_bulk_config;
 
     if ($mediaBulkConfig === NULL) {
@@ -238,8 +238,8 @@ class MediaBulkUploadForm extends FormBase {
     }
 
     $validators = array(
-      'file_validate_extensions' => [implode(' ', $this->allowed_extensions)],
-      'file_validate_size' => [Bytes::toNumber($this->maxFileSizeForm)],
+      'FileExtension' => ['extensions' => implode(' ', $this->allowed_extensions)],
+      'FileSizeLimit' => ['fileLimit' => Bytes::toNumber($this->maxFileSizeForm)],
     );
 
     $form['file_upload'] = [
@@ -661,50 +661,6 @@ class MediaBulkUploadForm extends FormBase {
       $form_state->setValue(['fields', 'shared'], $shared);
     }
     return $this;
-  }
-
-  /**
-   * {@inheritdoc}
-   */
-  public function validateForm(array &$form, FormStateInterface $form_state) {
-    // Validate all uploaded files.
-    $uploaded_files = $form_state->getValue(['file_upload', 'uploaded_files']);
-    if (empty($uploaded_files)) {
-      $form_state->setErrorByName('file_upload', $this->t('No media files have been provided.'));
-    }
-    else {
-      foreach ($uploaded_files as $uploaded_file) {
-        // Create a new file entity since some modules only validate new files.
-        $file = $this->fileStorage->create([
-          'uri' => $uploaded_file['path']
-        ]);
-
-        // Let other modules perform validation on the new file.
-        $errors = \Drupal::moduleHandler()->invokeAll('file_validate', [
-          $file
-        ]);
-
-        // Process any reported errors.
-        if (!empty($errors)) {
-          $form_state->setErrorByName('file_upload', 'Errors for file ' . $file->getFilename() . ': ' . implode(', ', $errors));
-
-          try {
-            // Delete the uploaded file if it has validation errors.
-            $file_system = \Drupal::service('file_system');
-            $file_system->delete($uploaded_file['path']);
-          }
-          catch (Exception $e) {
-            if (method_exists(Error::class, 'logException')) {
-              Error::logException($this->getLogger('media_bulk_upload'), $e);
-            }
-            else {
-              // @phpstan-ignore-next-line
-              watchdog_exception('media_bulk_upload', $e);
-            }
-          }
-        }
-      }
-    }
   }
 
 }

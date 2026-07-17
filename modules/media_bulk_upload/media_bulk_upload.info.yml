@@ -7,7 +7,7 @@ dependencies:
   - drupal:media
 configure: entity.media_bulk_config.collection
 
-# Information added by Drupal.org packaging script on 2025-05-02
-version: '3.0.3'
+# Information added by Drupal.org packaging script on 2026-01-19
+version: '3.0.5'
 project: 'media_bulk_upload'
-datestamp: 1746160446
+datestamp: 1768830487

@@ -10,11 +10,28 @@ use Drupal\cacheflush_entity\Entity\CacheflushEntity;
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\PhpStorage\PhpStorageFactory;
 use Drupal\Core\Cache\Cache;
+use Drupal\Core\Extension\ModuleExtensionList;
+use Drupal\Core\Logger\LoggerChannelFactoryInterface;
+use Drupal\Core\Session\AccountProxyInterface;
 
 /**
  * Returns responses for Cacheflush routes.
  */
 class CacheflushApi extends ControllerBase {
+
+  /**
+   * The Logger service.
+   *
+   * @var \Psr\Log\LoggerInterface
+   */
+  protected $logger;
+
+  /**
+   * The Current User service.
+   *
+   * @var \Drupal\Core\Session\AccountProxyInterface
+   */
+  protected $currentUser;
 
   /**
    * Drupal container.
@@ -31,16 +48,34 @@ class CacheflushApi extends ControllerBase {
   protected $messenger;
 
   /**
+   * The module extension list.
+   *
+   * @var \Drupal\Core\Extension\ModuleExtensionList
+   */
+  protected $moduleExtensionList;
+
+  /**
    * CacheflushApi constructor.
    *
    * @param \Symfony\Component\DependencyInjection\ContainerInterface $container
    *   The Drupal container.
    * @param \Drupal\Core\Messenger\MessengerInterface $messenger
    *   The messenger service.
+   * @param \Drupal\Core\Extension\ModuleExtensionList $extension_list_module
+   *   The module extension list.
    */
-  public function __construct(ContainerInterface $container, MessengerInterface $messenger) {
+  public function __construct(
+    ContainerInterface $container,
+    MessengerInterface $messenger,
+    ModuleExtensionList $extension_list_module,
+    LoggerChannelFactoryInterface $logger_factory,
+    AccountProxyInterface $current_user
+  ) {
     $this->container = $container;
     $this->messenger = $messenger;
+    $this->moduleExtensionList = $extension_list_module;
+    $this->logger      = $logger_factory->get('cacheflush');
+    $this->currentUser = $current_user;
   }
 
   /**
@@ -49,7 +84,10 @@ class CacheflushApi extends ControllerBase {
   public static function create(ContainerInterface $container) {
     return new static(
       $container,
-      $container->get('messenger')
+      $container->get('messenger'),
+      $container->get('extension.list.module'),
+      $container->get('logger.factory'),
+      $container->get('current_user')
     );
   }
 
@@ -64,6 +102,11 @@ class CacheflushApi extends ControllerBase {
   public function clearAll() {
     drupal_flush_all_caches();
     $this->messenger->addMessage($this->t('Cache cleared.'));
+
+    // Log the cache clear event.
+    $username = $this->currentUser->getAccountName();
+    $this->logger->notice('Caches were cleared from the Cacheflush module by @username.', ['@username' => $username]);
+
     return $this->redirectUrl();
   }
 
@@ -185,7 +228,7 @@ class CacheflushApi extends ControllerBase {
     $this->container->get('kernel')->invalidateContainer();
 
     // Rebuild module and theme data.
-    $module_data = system_rebuild_module_data();
+    $module_data = $this->moduleExtensionList->reset()->getList();
     /** @var \Drupal\Core\Extension\ThemeHandlerInterface $theme_handler */
     $theme_handler = $this->container->get('theme_handler');
     $theme_handler->refreshInfo();

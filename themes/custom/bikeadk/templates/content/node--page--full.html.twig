@@ -120,7 +120,7 @@
     {{ attach_library('bikeadk/fslightbox') }}
     <div class="globalWidth">
       <div class="photos-grid">
-        {{ remove_comments(content.field_gallery|render) }}
+        {{ content.field_gallery }}
       </div>
     </div>
   {% endif %}

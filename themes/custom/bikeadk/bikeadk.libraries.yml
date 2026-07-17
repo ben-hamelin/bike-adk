@@ -77,25 +77,16 @@ googlefonts:
      https://use.typekit.net/jcf6bjo.css: {}
 
 
-
 fullwidth-photo-gallery:
-  version: 1.x
+  version: 11.x
   css:
     theme:
+      https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css: { type: external }
       assets/css/fullwidth-photo-gallery.css: {}
   js:
+    https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js: { type: external }
     assets/js/custom/fullwidth-photo-gallery.js: {}
   dependencies:
     - core/drupal
     - core/jquery
     - core/once
-    - bikeadk/swiper
-
-swiper:
-  version: 11.x
-  css:
-    theme:
-      https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css: { type: external }
-  js:
-    https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js: { type: external }
-
