@@ -1,0 +1,124 @@
+/*
+----------------------
+Split Promo
+----------------------
+*/
+
+.panel-split-promo {
+  
+  .panel-split-promo__wrapper {
+    display: flex;
+    flex-flow: row wrap;
+    min-height:60vh;
+    height:100%;
+    width:100%;
+  }
+  
+  .panel-split-promo__ind-item {
+    flex:0 0 100%;
+    max-width:100%;
+    position:relative;
+    display: flex;
+    
+    @media only screen and (min-width: 1000px) {
+      flex:0 0 50%;
+      max-width:50%;
+    }
+    
+    &__img {
+      position:absolute;
+      top:0;
+      right:0;
+      height:100%;
+      width:100%;
+      img {
+        height:100%;
+        max-width:100%;
+        width:100%;
+        object-fit:cover;
+      }
+    }
+    
+    &__caption {
+      position: relative;
+      align-self: flex-end;
+      flex: 0 0 100%;
+      margin-bottom: 7%;
+      margin-top: 200px;
+      padding-right: 7%;
+      padding-left: 7%;
+      
+      @media only screen and (min-width: 600px) {
+        max-width: 500px;
+        flex: 0 0 500px;
+        margin-bottom: 75px;
+      }
+      
+      &__inner {
+        background: rgba(188, 144, 74, 0.75);
+        padding: 30px;
+        display:inline-block;
+        width:100%;
+        color:$white;
+        
+        @media only screen and (min-width: 600px) {
+          max-width:355px;
+        }
+        
+        h2 {
+          font-family: $font-family__primary-condensed;
+          font-size: 32px;
+          font-weight: 700;
+          margin-bottom: 10px;
+          color:$white;
+        }
+        
+        .panel-split-promo__ind-item__caption__date {
+          font-family: $font-family__primary-condensed;
+          font-size: 22px;
+          font-weight: 700;
+        }
+        
+        .brand-button {
+          margin-top: 25px;
+        }
+        
+      }
+      
+    }
+    
+  }
+  
+  .panel-split-promo__ind-item--left {
+    margin-bottom:10px;
+    @media only screen and (min-width: 1000px) {
+      flex-direction: row-reverse;
+      margin-bottom:0;
+      .panel-split-promo__ind-item__caption {
+        padding-right: 30px;
+        padding-left:0;
+      }
+    }
+  }
+  
+  .panel-split-promo__ind-item--right {
+    @media only screen and (min-width: 1000px) {
+      .panel-split-promo__ind-item__caption {
+        display: flex;
+        justify-content: flex-end;
+        padding-left: 30px;
+        padding-right:0;
+      }
+    }
+  }
+  
+  &__see-all {
+    padding-top:30px;
+    padding-bottom:30px;
+    text-align: left;
+    @media only screen and (min-width: 600px) {
+      text-align: center;
+    }
+  }   
+  
+}

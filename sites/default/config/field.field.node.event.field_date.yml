@@ -1,0 +1,21 @@
+uuid: 37c44a65-cded-42ee-8b69-1f7edd1d3390
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.event
+  module:
+    - datetime
+id: node.event.field_date
+field_name: field_date
+entity_type: node
+bundle: event
+label: 'Start Date'
+description: 'This is used in display, and also for ordering the events in searches.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

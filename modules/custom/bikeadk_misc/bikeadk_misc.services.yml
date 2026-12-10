@@ -1,0 +1,5 @@
+services:
+  bikeadk_misc.twig.TwigCustomFunctions:
+    class: Drupal\bikeadk_misc\TwigCustomFunctions
+    tags:
+      - { name: twig.extension }

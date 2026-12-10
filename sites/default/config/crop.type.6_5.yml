@@ -1,0 +1,12 @@
+uuid: 23fc8304-483a-4c13-88ab-0515edc21c66
+langcode: en
+status: true
+dependencies: {  }
+label: '6:5'
+id: '6_5'
+description: ''
+aspect_ratio: '6:5'
+soft_limit_width: null
+soft_limit_height: null
+hard_limit_width: null
+hard_limit_height: null

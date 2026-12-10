@@ -1,0 +1,218 @@
+// File Name: _promos.scss
+// Description: Sidebar Fun
+// Used by:
+// Dependencies: slick
+// ------------------------------------------------------------
+
+.promo-slider {
+  
+  &--controller {
+    height:100vh;
+    min-height:100vh;
+    width: 100%;
+    @media only screen and (min-width: 1200px) {
+      position:fixed !important;
+      top:0;
+    }
+  }
+  
+  &__ind-element {
+    width: 100%;
+    display: inline-block;
+    position: relative;
+    
+    &__info {
+      position: absolute;
+      z-index: 2;
+      margin: 0 auto;
+      width: 100%;
+      bottom: 40px;
+      
+      @media only screen and (min-width: 1100px) {
+        bottom: 160px;
+      }
+    }
+  }
+  
+  .promo-slider__ind-element__info--wrapper {
+    background:rgba(188,144,74,.75);
+    padding: 30px 30px 80px;
+    width: 100%;
+    max-width: 500px;
+    color:$white;
+    @media only screen and (min-width: 1100px) {
+      padding: 30px;
+    }
+    
+    h2 {
+      font-family:$font-family__primary-condensed;
+      font-size:32px;
+      font-weight:700;
+      margin-bottom: 10px;
+      color:$white;
+    }
+    
+    .promo-slider__ind-element__info__date {
+      font-family:$font-family__primary-condensed;
+      font-size:22px;
+      font-weight:700;
+    }
+    
+    a {
+      display:inline-block;
+      border:2px solid $bike-green;
+      background:$bike-green;
+      padding: 15px 40px;
+      margin-top:25px;
+      color:$white !important;
+      font-family:$font-family__primary-condensed !important;
+      font-size:16px;
+      letter-spacing: .5px;
+      font-weight:700 !important;
+      line-height: 1.3;
+      position:relative;
+      transition: all .2s ease-in-out;
+      text-transform: uppercase;
+      width:auto;
+      text-decoration:none !important;
+
+      &:hover {
+        background:$white;
+        border:2px solid $bike-green;
+        color:$bike-green !important;
+        text-decoration:none !important;
+      }
+    }
+    
+  } 
+  
+  picture {
+    display:block;
+    height:100vh;
+    width:100vw;
+    position:relative;
+    img {
+      width:100vw;
+      max-width:100%;
+      height:100vh;
+      object-fit: cover;
+      line-height:0;
+      position:absolute;
+      top:0;
+    }
+  }
+  
+  .slick-slide {
+    margin:0;
+    outline: none !important;
+    * {
+      outline: none !important;
+    }
+  }
+  
+  .slick-dotted.slick-slider {
+    margin-bottom:0;
+  }
+
+	.slick-arrow {
+		position: absolute;
+		bottom:55px;
+		font-size: 44px;
+		background: transparent;
+		color:$white;
+		padding: 5px 5px 4px;
+		z-index:2;
+    border-radius:50%;
+    transition: all .6s ease;
+    @media only screen and (min-width: 1100px) {
+      bottom:auto;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+		&:hover {
+			color:$white;
+      background: $bike-green;
+		}
+	}
+	
+	.slick-arrow.slick-disabled {
+		opacity:.1;
+	}
+	
+	.fa-chevron-circle-left.slick-arrow {
+		left:calc(7% + 25px);
+    @media only screen and (min-width: 1100px) {
+      left: 30px;
+    }
+	}
+	
+	.fa-chevron-circle-right.slick-arrow {
+    left:calc(7% + 85px);
+    @media only screen and (min-width: 1100px) {
+      left:auto;
+      right: 30px;
+    }
+	}
+ 
+  &__alert {
+    background:$bike-green;
+    width:100%;
+    color:#FFF;
+    text-align:center;
+    padding:15px 0;
+    text-transform: uppercase;
+    
+    @media only screen and (min-width: 1100px) {
+      position:absolute;
+      bottom:0;
+      z-index:10;
+    }
+    
+    .promo-slider__alert__event {
+      font-weight:700;
+      font-size: 18px;
+      font-family:$font-family__primary-condensed;
+      margin:15px 0;
+      
+      @media only screen and (min-width: 768px) {
+        font-size: 20px;
+      }
+      
+      @media only screen and (min-width: 1000px) {
+        font-size: 22px;
+      }
+      
+      a {
+        color:$white;
+        font-family:$font-family__primary-condensed;
+        &:hover{
+          text-decoration:underline;
+        }
+      }
+    }
+    
+    .promo-slider__alert__count-down {
+      margin:15px 0;
+      font-size:14px;
+      @media only screen and (min-width: 1000px) {
+        font-size:16px;
+      }
+      
+      div {
+      display: inline-block;
+      line-height: 1;
+      padding: 0 5px;
+      font-weight:bold;
+      }
+
+      span {
+      display: inline-block;
+      margin-left:5px;
+      font-weight:normal;
+      }
+      
+    }
+    
+  }
+  
+}

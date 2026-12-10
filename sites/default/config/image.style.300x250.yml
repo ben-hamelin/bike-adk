@@ -1,0 +1,25 @@
+uuid: eb25898b-f95f-41ea-b421-1a6749cc6aa9
+langcode: en
+status: true
+dependencies:
+  config:
+    - crop.type.6_5
+  module:
+    - crop
+name: 300x250
+label: 300x250
+effects:
+  ca8152a7-87fd-417b-9439-64f5ecd1bd4e:
+    uuid: ca8152a7-87fd-417b-9439-64f5ecd1bd4e
+    id: image_scale_and_crop
+    weight: -9
+    data:
+      width: 300
+      height: 250
+      anchor: center-center
+  79cee564-3766-4119-9082-222a4acd57c1:
+    uuid: 79cee564-3766-4119-9082-222a4acd57c1
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: '6_5'

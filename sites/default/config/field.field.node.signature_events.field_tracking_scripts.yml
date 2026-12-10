@@ -1,0 +1,24 @@
+uuid: 5deef4c1-520b-415e-9833-faf249b83697
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tracking_scripts
+    - filter.format.iframe_embed
+    - node.type.signature_events
+  module:
+    - text
+id: node.signature_events.field_tracking_scripts
+field_name: field_tracking_scripts
+entity_type: node
+bundle: signature_events
+label: 'Tracking Scripts'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - iframe_embed
+field_type: text_long

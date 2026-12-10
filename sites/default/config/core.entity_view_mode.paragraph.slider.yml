@@ -1,0 +1,11 @@
+uuid: b4d78e66-3577-4704-8957-d770452ef8f4
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.slider
+label: Slider
+description: ''
+targetEntityType: paragraph
+cache: true

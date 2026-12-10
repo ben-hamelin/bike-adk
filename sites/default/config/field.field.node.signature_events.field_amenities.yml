@@ -1,0 +1,24 @@
+uuid: 63404d02-9498-416c-affc-7a87b3448477
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_amenities
+    - filter.format.basic_html
+    - node.type.signature_events
+  module:
+    - text
+id: node.signature_events.field_amenities
+field_name: field_amenities
+entity_type: node
+bundle: signature_events
+label: Amenities
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

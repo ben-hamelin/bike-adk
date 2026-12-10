@@ -1,0 +1,24 @@
+uuid: 8bde3584-aa2c-4ddb-9fb4-16b787365ce7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_event_schedule
+    - filter.format.basic_html
+    - node.type.landing_page
+  module:
+    - text
+id: node.landing_page.field_event_schedule
+field_name: field_event_schedule
+entity_type: node
+bundle: landing_page
+label: 'Event Schedule'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

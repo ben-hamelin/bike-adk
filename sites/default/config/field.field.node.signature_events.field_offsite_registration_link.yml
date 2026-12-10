@@ -1,0 +1,19 @@
+uuid: 012f62e8-e568-484e-982e-468ac1a6663a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_offsite_registration_link
+    - node.type.signature_events
+id: node.signature_events.field_offsite_registration_link
+field_name: field_offsite_registration_link
+entity_type: node
+bundle: signature_events
+label: 'Offsite Registration Link'
+description: 'Use this field if the event has an offsite registration form. Entering a value here will suppress the registration embed field / output.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

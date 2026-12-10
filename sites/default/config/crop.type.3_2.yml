@@ -1,0 +1,12 @@
+uuid: 2d3a6036-648a-4745-ab45-921eba365221
+langcode: en
+status: true
+dependencies: {  }
+label: '3:2'
+id: '3_2'
+description: ''
+aspect_ratio: '3:2'
+soft_limit_width: null
+soft_limit_height: null
+hard_limit_width: null
+hard_limit_height: null

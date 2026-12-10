@@ -1,0 +1,17 @@
+/vendor/
+/core/
+/modules/*
+!/modules/custom/
+/themes/*
+!/themes/custom/
+/sites/*/files/
+/sites/*/private/
+/sites/*/settings.local.php
+/sites/*/settings.ddev.php
+/.ddev/active-baseline/
+/.ddev/traefik/
+/themes/custom/bikeadk/plugins/fslightbox-pro-3.3.4/
+*.sql
+*.gz
+*.key
+.DS_Store

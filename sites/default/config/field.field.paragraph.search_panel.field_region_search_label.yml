@@ -1,0 +1,19 @@
+uuid: ec40329a-e4e0-4f91-9cd7-6debbbad3781
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_region_search_label
+    - paragraphs.paragraphs_type.search_panel
+id: paragraph.search_panel.field_region_search_label
+field_name: field_region_search_label
+entity_type: paragraph
+bundle: search_panel
+label: 'Region Search Label'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

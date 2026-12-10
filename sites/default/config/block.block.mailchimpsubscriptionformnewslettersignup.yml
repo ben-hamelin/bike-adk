@@ -1,0 +1,25 @@
+uuid: 4219f450-61bd-42c3-a8e2-6845c61a8511
+langcode: en
+status: true
+dependencies:
+  module:
+    - mailchimp_signup
+    - system
+  theme:
+    - bikeadk
+id: mailchimpsubscriptionformnewslettersignup
+theme: bikeadk
+region: content
+weight: 0
+provider: null
+plugin: 'mailchimp_signup_subscribe_block:newsletter_signup'
+settings:
+  id: 'mailchimp_signup_subscribe_block:newsletter_signup'
+  label: 'Mailchimp Subscription Form: Newsletter Signup'
+  label_display: '0'
+  provider: mailchimp_signup
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /newsletter-signup

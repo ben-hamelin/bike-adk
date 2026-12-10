@@ -1,0 +1,24 @@
+uuid: f9d90a02-5189-42e5-a680-561453206a23
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.sponsors.field_logo
+    - field.field.node.sponsors.field_website
+    - node.type.sponsors
+  module:
+    - user
+id: node.sponsors.teaser
+targetEntityType: node
+bundle: sponsors
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_logo: true
+  field_website: true

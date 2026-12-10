@@ -1,0 +1,22 @@
+uuid: 27be848b-5ac6-4aa3-9438-af67605242b9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: signature_events
+label: 'Signature Events'
+type: 'canonical_entities:node'
+pattern: '/events/[node:title]'
+selection_criteria:
+  9b821af7-4661-4990-94cc-e3c03fc6d3a5:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 9b821af7-4661-4990-94cc-e3c03fc6d3a5
+    context_mapping:
+      node: node
+    bundles:
+      signature_events: signature_events
+selection_logic: and
+weight: -5
+relationships: {  }

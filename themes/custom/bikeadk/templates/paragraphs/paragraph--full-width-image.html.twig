@@ -1,0 +1,22 @@
+{#
+<!--Inline Image (with caption) Paragraph-->
+#}
+<section class="panel__full-width-image">
+
+  <!--Inline Img-->
+  {{ content.field_image }}
+  <!--END Inline Img-->
+
+  {% if remove_comments(strip_tags(content.field_title|render))|trim is not empty %}
+  <!--Inline Img -- Caption-->
+  <div class="globalWidth globalWidth--left">
+    <div class="panel__full-width-image__caption">
+      {{ content.field_title }}
+    </div>
+  </div>
+  <!--END Inline Img -- Caption-->
+  {% endif %}
+
+</section>
+
+<!--END Inline Image (with caption) Paragraph-->

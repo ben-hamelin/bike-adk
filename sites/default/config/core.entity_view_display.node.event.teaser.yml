@@ -1,0 +1,44 @@
+uuid: cf4bfb92-5c02-4551-960f-71793252d840
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.event.body
+    - field.field.node.event.field_date
+    - field.field.node.event.field_end_date
+    - field.field.node.event.field_featured_image
+    - field.field.node.event.field_promoted
+    - field.field.node.event.field_tags
+    - field.field.node.event.field_type
+    - field.field.node.event.field_website
+    - node.type.event
+  module:
+    - text
+    - user
+id: node.event.teaser
+targetEntityType: node
+bundle: event
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_date: true
+  field_end_date: true
+  field_featured_image: true
+  field_promoted: true
+  field_tags: true
+  field_type: true
+  field_website: true

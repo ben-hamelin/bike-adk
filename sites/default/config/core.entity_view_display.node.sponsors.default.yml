@@ -1,0 +1,42 @@
+uuid: 55c5e1bf-52ba-4740-9bf0-d38c4521bb5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.sponsors.field_logo
+    - field.field.node.sponsors.field_website
+    - image.style.medium
+    - node.type.sponsors
+  module:
+    - image
+    - user
+id: node.sponsors.default
+targetEntityType: node
+bundle: sponsors
+mode: default
+content:
+  field_logo:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_website:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

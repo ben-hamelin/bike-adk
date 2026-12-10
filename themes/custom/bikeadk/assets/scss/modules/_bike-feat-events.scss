@@ -1,0 +1,157 @@
+/*
+----------------------
+Newest Products
+----------------------
+*/
+
+.panel__feat-event-row {
+  background:#f7f7f7 url("../i/patterns/interlaced.png");
+  
+  &__wrapper {
+    display: block;
+    margin: 0 -20px;
+  }
+  
+  &__ind-event {
+    padding: 40px 10px;
+    
+    
+    &--wrapper {
+      background:#fff;
+      padding:30px;
+      -webkit-box-shadow: 0px 0px 11px -1px rgba(0,0,0,0.1);
+      -moz-box-shadow: 0px 0px 11px -1px rgba(0,0,0,0.1);
+      box-shadow: 0px 0px 11px -1px rgba(0,0,0,0.1);
+    }
+    
+    .panel__feat-event-row__ind-event__img {
+      img  {
+        width:100%;
+        max-width:100%;
+        height:auto;
+      }
+    }
+
+    .panel__feat-event-row__ind-event__txt {
+      display: flex;
+      flex-flow: row wrap;
+      margin-top:15px;
+      color:$bike-green;
+      font-family:$font-family__primary-condensed;
+      font-weight:700;
+
+      h3 {
+        display:block;
+        width:100%;
+        color:$dark;
+        margin-bottom: 10px;
+        @media only screen and (min-width: 820px) {
+          font-size: 26px;
+        }
+      }
+      
+      &__date {
+        font-weight: 700;
+        line-height: 1.2em;
+        display: block;
+        font-size:18px;
+        font-family:$font-family__primary-condensed;
+        color:$bike-green-mute;
+        width:100%;
+        @media only screen and (min-width: 820px) {
+          font-size: 24px;
+        }
+      }
+      
+      &__tags {
+        display:inline-block;
+        line-height: 1.2;
+        margin-top:5px;
+        a {
+          font-weight: 600;
+          font-style:italic;
+          color:$bike-green;
+          font-size:13px;
+          white-space: nowrap;
+          @media only screen and (min-width: 820px) {
+            font-size:16px;
+          }
+          &:hover {
+            color:$bike-green-dark;
+          }
+          &:after {
+            display:inline-block;
+            content:','
+          }
+          &:last-of-type {
+            &:after {
+              display:none;
+            }
+          }
+        }
+      }
+      
+      &__text {
+        width:100%;
+        font-family:$font-family__primary;
+        font-weight: normal;
+        font-size: 15px;
+        color:$color__primary;
+        line-height: 1.6;
+        margin-top: 10px;
+        p {
+          &:last-of-type {
+            margin:0;
+          }
+        }
+      }
+      
+      a.brand-button {
+         margin-top:25px;
+      }
+
+
+    }
+
+  }
+  
+  
+  .fa-chevron-circle-left.slick-arrow {
+    display:none !important;
+  }
+  
+  .fa-chevron-circle-right.slick-arrow {
+    position: absolute;
+    top: 50%;
+    right: -5px;
+    transform: translateY(-50%);
+    font-size: 36px;
+    background: $white;
+    padding: 5px 5px 4px 4px;
+    z-index: 2;
+    border-radius: 50%;
+    transition: all .6s ease;
+    color:$bike-green;
+    cursor: pointer;
+    &:hover {
+      color:$bike-gold;
+    }
+  }
+  
+  .slick-dots {
+    bottom: -10px;
+    left: 10px;
+    text-align:left;
+    margin:0;
+    
+    li button:before {
+      font-size: 8px;
+    }
+    
+  }
+  
+  .slick-dotted.slick-slider {
+    margin-bottom: 0;
+  }
+  
+}

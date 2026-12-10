@@ -1,0 +1,92 @@
+custom-css:
+  version: 1.x
+  css:
+    theme:
+      assets/css/style.css: {}
+      assets/css/developer-overrides.css: {}
+      assets/css/styles-restore.css: {}
+      plugins/font-awesome-v.4.5.0/css/font-awesome.min.css: {}
+
+fslightbox:
+  js:
+    plugins/fslightbox-pro-3.3.4/fslightbox.js: {}
+
+header-js:
+  header: true
+  version: 1.x
+  js:
+    assets/js/vendor/modernizr-3.5-custom.js: {}
+  dependencies:
+    - core/jquery
+
+custom-js:
+  version: 1.x
+  js:
+    assets/js/jquery.easing.1.3.js: {}
+    assets/js/animate.js: {}
+    assets/js/vendor/viewport.min.js: {}
+    assets/js/app.js: {}
+
+slick:
+  version: 1.x
+  css:
+    theme:
+      assets/js/plugins/slick/slick.css: {}
+      assets/js/plugins/slick/slick-theme.css: {}
+  js:
+    assets/js/plugins/slick/slick.min.js: {}
+
+instafeed:
+  version: 1.x
+  js:
+    assets/js/vendor/instafeed.min.js: {}
+    assets/js/my-instafeed.js: {}
+
+panels-js:
+  version: 1.x
+  js:
+    assets/js/modules/_promos-slider.js: {}
+    assets/js/modules/_new-products.js: {}
+
+vert-tabs-js:
+  version: 1.x
+  js:
+    assets/js/modules/_vert-tabs.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
+
+event-search:
+  version: 1.x
+  js:
+    assets/js/modules/_new-events.js: {}
+
+# example of an external library include
+# to load it, the following would need to be in .info.yml under libraries:
+# - bikeadk/googlefonts
+googlefonts:
+ version: 1.0
+ license:
+   name: google fonts
+   url: https://www.google.com/fonts#AboutPlace:about
+   gpl-compatible: true
+ css:
+   base:
+     https://fonts.googleapis.com/icon?family=Material+Icons: {}
+     https://fonts.googleapis.com/css?family=Nunito:400,400i,600,600i,700,700i&display=swap: {}
+     https://use.typekit.net/jcf6bjo.css: {}
+
+
+fullwidth-photo-gallery:
+  version: 11.x
+  css:
+    theme:
+      https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css: { type: external }
+      assets/css/fullwidth-photo-gallery.css: {}
+  js:
+    https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js: { type: external }
+    assets/js/custom/fullwidth-photo-gallery.js: {}
+  dependencies:
+    - core/drupal
+    - core/jquery
+    - core/once

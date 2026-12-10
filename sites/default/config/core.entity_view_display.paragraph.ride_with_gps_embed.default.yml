@@ -1,0 +1,31 @@
+uuid: 50ef0ac8-b10e-47d4-8080-5809e6ac9b99
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ride_with_gps_embed.field_embed
+    - field.field.paragraph.ride_with_gps_embed.field_title
+    - paragraphs.paragraphs_type.ride_with_gps_embed
+  module:
+    - text
+id: paragraph.ride_with_gps_embed.default
+targetEntityType: paragraph
+bundle: ride_with_gps_embed
+mode: default
+content:
+  field_embed:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

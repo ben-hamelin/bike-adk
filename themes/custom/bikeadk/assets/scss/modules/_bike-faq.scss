@@ -1,0 +1,63 @@
+/*
+----------------------
+FAQ rows
+----------------------
+*/
+
+.faq-panel {
+  
+  line-height: 1.8;
+  padding-top:50px;
+  padding-bottom:50px;
+  
+  @media only screen and (min-width: 600px) {
+    padding-top:60px;
+    padding-bottom:60px;
+  }
+  
+  @media only screen and (min-width: 1000px) {
+    padding-top:100px;
+    padding-bottom:100px;
+  }
+  
+  
+  .faq-panel__row {
+    margin-bottom:40px;
+    &:last-of-type {
+      margin-bottom:0;
+    }
+    
+    .faq-panel__row_question {
+      display:flex;
+      flex-flow: row wrap;
+      margin-bottom: 15px;
+    }
+    
+    .faq-panel__row_answer {
+      display:flex;
+      flex-flow: row wrap;
+    }
+    
+  }
+  
+  .faq-panel__row__letter {
+    flex: 0 0 30px;
+    span {
+      background:$bike-green-dark;
+      font-family:$font-family__primary-condensed;
+      font-weight:700;
+      color:$white;
+      padding:5px 10px;
+      font-size: 18px;
+      text-align: center;
+      display: block;
+    }
+  }
+  
+  .faq-panel__row__txt {
+    flex: 1;
+    padding-left:20px;
+    line-height: 1.5;
+  }
+  
+}

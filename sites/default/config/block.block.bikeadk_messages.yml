@@ -1,0 +1,22 @@
+uuid: 02fc2d19-b112-43c9-bb70-298a54c62d0e
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - bikeadk
+_core:
+  default_config_hash: KHQIJ7Vfl25lTjzIc7qIvnuistt-Mw2O0kG4jCofmkI
+id: bikeadk_messages
+theme: bikeadk
+region: content
+weight: -6
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

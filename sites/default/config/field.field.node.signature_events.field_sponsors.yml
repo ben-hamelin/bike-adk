@@ -1,0 +1,28 @@
+uuid: 98240636-8fd9-4c2b-af73-56bd36eaf167
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sponsors
+    - node.type.signature_events
+    - node.type.sponsors
+id: node.signature_events.field_sponsors
+field_name: field_sponsors
+entity_type: node
+bundle: signature_events
+label: Sponsors
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      sponsors: sponsors
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

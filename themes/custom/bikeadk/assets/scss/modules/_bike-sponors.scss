@@ -1,0 +1,100 @@
+/*
+----------------------
+Sponsor Grid Section
+----------------------
+*/
+
+.panel__sponsor {
+  padding-top:50px;
+  padding-bottom:50px;
+  
+  @media only screen and (min-width: 1000px) {
+    padding-top:80px;
+    padding-bottom:50px;
+  }
+  
+  
+  h2 {
+    text-align:left;
+    color:$bike-green;
+    font-size:18px;
+    text-transform: uppercase;
+    font-family:$font-family__primary-condensed;
+    font-weight:700;
+    
+    @media only screen and (min-width: 960px) {
+      text-align:center;
+    }
+    
+  }
+  
+  &__btn {
+    //margin-top:50px;
+    text-align: center;
+    a {
+      font-weight:normal;
+      font-style:italic;
+      color:$bike-green;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  &__wrapper {
+    display: flex;
+    flex-flow: row wrap;
+    width: calc(100% + 40px);
+    margin: 0 -20px;
+    padding-bottom:30px;
+    
+    .panel__sponsor__ind-item {
+      flex-basis: calc(100% / 3);
+      padding:20px;
+      
+      @media only screen and (min-width: 600px) {
+        flex-basis: calc(100% / 4);
+      }
+      
+      @media only screen and (min-width: 820px) {
+        flex-basis: calc(100% / 5);
+      }
+      
+      @media only screen and (min-width: 1000px) {
+        flex-basis: calc(100% / 7);
+      }
+      
+    }
+    
+    a {
+      display:inline-block;
+      line-height:0;
+      
+      img  {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        opacity:1;
+        
+        @media only screen and (min-width: 1000px) {
+          opacity:.3;
+        }
+      }
+      
+      &:hover {
+        img  {
+          opacity:1;
+        }
+      }
+      
+    }
+    
+  }
+  
+  
+  &__ind-item {
+    
+    
+  }
+  
+}

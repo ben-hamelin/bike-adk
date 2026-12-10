@@ -1,0 +1,24 @@
+uuid: 9078ef09-bc67-4785-82f9-d3957395d865
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.restricted_html
+  module:
+    - filter
+    - media
+    - protected_pages
+    - search
+    - system
+_core:
+  default_config_hash: pq_mEIu_B4widZN7Ap81iCJSjShFFdcL0jEiCi8VrDk
+id: anonymous
+label: 'Anonymous user'
+weight: 0
+is_admin: false
+permissions:
+  - 'access content'
+  - 'access protected page password screen'
+  - 'search content'
+  - 'use text format restricted_html'
+  - 'view media'

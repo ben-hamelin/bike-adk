@@ -1,0 +1,21 @@
+name: Bike Adirondacks
+description: A custom Drupal theme developed by bh and gs.
+type: theme
+base theme: false
+core_version_requirement: ">=9"
+
+libraries:
+  - bikeadk/custom-css
+  - bikeadk/header-js
+  - bikeadk/custom-js
+  - bikeadk/googlefonts
+
+# Define regions
+regions:
+  header: 'Header'
+  content: 'Main content'
+  search_form: 'Search Forms'
+  promoted: 'Promoted'
+  sponsors: 'Sponsors'
+  footer: 'Footer'
+

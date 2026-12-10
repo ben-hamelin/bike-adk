@@ -1,0 +1,24 @@
+uuid: 3bda789d-7248-4476-9dd5-e4b4a80915a3
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: no_full_display
+label: 'No Full Display'
+type: 'canonical_entities:node'
+pattern: '/no-full-display/[node:nid]'
+selection_criteria:
+  9503bc79-4f42-44e6-af6d-b27d04e571d9:
+    id: 'entity_bundle:node'
+    negate: false
+    uuid: 9503bc79-4f42-44e6-af6d-b27d04e571d9
+    context_mapping:
+      node: node
+    bundles:
+      event: event
+      route: route
+      sponsors: sponsors
+selection_logic: and
+weight: -5
+relationships: {  }

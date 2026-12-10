@@ -1,0 +1,253 @@
+
+.find-a-ride__panel__form__elements input[type="submit"] {
+  display: inline-block;
+  border: 2px solid #FFFFFF;
+  background: #FFFFFF;
+  padding: 15px 40px;
+  color: #246F80 !important;
+  font-family: "trade-gothic-next-condensed", sans-serif !important;
+  font-size: 16px;
+  letter-spacing: .5px;
+  font-weight: 700 !important;
+  line-height: 1.3;
+  position: relative;
+  transition: all .2s ease-in-out;
+  text-transform: uppercase;
+  width: auto;
+  text-decoration: none !important; }
+.find-a-ride__panel__form__elements input[type="submit"]:hover {
+  background: #246F80;
+  border: 2px solid #FFFFFF;
+  color: #FFFFFF !important;
+  text-decoration: none !important; }
+
+.page-section:last-of-type.module__checkboard-panel {
+  padding-bottom: 0;
+  border: none; }
+@media only screen and (min-width: 600px) {
+  .page-section:last-of-type.module__checkboard-panel {
+    padding-bottom: 0; } }
+@media only screen and (min-width: 1200px) {
+  .page-section:last-of-type.module__checkboard-panel {
+    padding-bottom: 0; } }
+.page-section:last-of-type.module__checkboard-panel .module__checkboard-panel__content {
+  padding-bottom: 120px; }
+@media only screen and (min-width: 600px) {
+  .page-section:last-of-type.module__checkboard-panel .module__checkboard-panel__content {
+    padding-bottom: 200px; } }
+@media only screen and (min-width: 1200px) {
+  .page-section:last-of-type.module__checkboard-panel .module__checkboard-panel__content {
+    padding-bottom: 250px; } }
+.page-section:last-of-type.module__short-cta-panel {
+  padding-bottom: 60px;
+  border: none; }
+@media only screen and (min-width: 600px) {
+  .page-section:last-of-type.module__short-cta-panel {
+    padding-bottom: 100px; } }
+@media only screen and (min-width: 1200px) {
+  .page-section:last-of-type.module__short-cta-panel {
+    padding-bottom: 150px; } }
+.page-section:last-of-type.module__fw-cta-panel {
+  padding-bottom: 60px;
+  border: none; }
+@media only screen and (min-width: 600px) {
+  .page-section:last-of-type.module__fw-cta-panel {
+    padding-bottom: 100px; } }
+@media only screen and (min-width: 1200px) {
+  .page-section:last-of-type.module__fw-cta-panel {
+    padding-bottom: 150px; } }
+
+
+
+
+.paragraph-media-gallery .lrg-element a:hover.video-element:after {
+  color: #8BA5B1; }
+
+
+
+.paragraph-media-gallery .small-element a:hover.video-element:after,
+.paragraph-media-gallery .mobile-media-slider a:hover.video-element:after {
+  color: #8BA5B1; }
+
+
+
+
+
+
+
+.faq-panel .faqs-container {
+  margin: 0 auto; }
+.faq-panel .faq {
+  background-color: transparent;
+  border: 3px solid #f3f3f3;
+  border-radius: 0;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+  margin: 20px 0;
+  transition: 0.3s ease; }
+.faq-panel .faq.active {
+  background-color: #fff;
+  border: 3px solid #94cad6;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1), 0 3px 6px rgba(0, 0, 0, 0.1); }
+.faq-panel .faq-title {
+  margin: 0 35px 0 0;
+  line-height: 1.4em; }
+.faq-panel .faq-text {
+  display: none;
+  margin: 30px 0 0; }
+.faq-panel .faq.active .faq-text {
+  display: block; }
+.faq-panel .faq-toggle {
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  padding: 0;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  height: 30px;
+  width: 30px; }
+.faq-panel .faq-toggle:focus {
+  outline: none; }
+.faq-panel .faq.active .faq-toggle {
+  background-color: #bc8f4b; }
+.faq-panel .faq-toggle .fa-times {
+  display: none; }
+.faq-panel .faq.active .faq-toggle .fa-times {
+  display: block; }
+.faq-panel .faq-toggle .fa-chevron-down {
+  color: #83888E; }
+.faq-panel .faq.active .faq-toggle .fa-chevron-down {
+  display: none; }
+
+
+
+
+
+
+
+.find-a-ride__panel .find-a-ride__panel__options .card {
+  clear: both;
+  display: block;
+  padding: 0px 0px;
+  -moz-column-count: 2;
+  column-count: 2;
+  -moz-column-gap: 0px;
+  column-gap: 0px;
+  max-width: 500px;
+  padding-top: 20px;
+  padding-bottom: 20px; }
+.find-a-ride__panel .find-a-ride__panel__options .card::after {
+  clear: both;
+  display: block;
+  content: ""; }
+.find-a-ride__panel .find-a-ride__panel__options .card .checkbox-container {
+  box-sizing: border-box;
+  margin: 5px 0; }
+.find-a-ride__panel .find-a-ride__panel__options .input-title {
+  clear: both;
+  padding: 0 0px 0px 30px;
+  font-size: 15px;
+  color: #666666;
+  font-weight: 300;
+  display: inline-block; }
+.find-a-ride__panel__form__image {
+  flex: 0 0 100%;
+  width: 100%;
+  position: relative; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__image {
+    flex: 0 0 50%;
+    width: 50%; } }
+.find-a-ride__panel__form__image picture {
+  width: 100%; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__image picture {
+    position: absolute;
+    height: 100%;
+    top: 0;
+    background: #222222; } }
+.find-a-ride__panel__form__image img {
+  width: 100%;
+  max-width: 100%;
+  height: auto; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__image img {
+    position: absolute;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover; } }
+.find-a-ride__panel__form__elements {
+  flex: 0 0 100%;
+  width: 100%;
+  min-height: 275px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  padding-right: 7%;
+  padding-left: 7%; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-right: 50px;
+    padding-left: 50px;
+    flex: 0 0 50%;
+    width: 50%;
+    min-height: 500px; } }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements__inner {
+    max-width: 500px; } }
+.find-a-ride__panel__form__elements h1 {
+  color: #FFFFFF;
+  margin-bottom: 0; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements h1 {
+    font-size: 36px; } }
+.find-a-ride__panel__form__elements p {
+  margin-top: 15px;
+  margin-bottom: 0;
+  font-style: italic;
+  font-size: .9rem;
+  color: #FFF; }
+.find-a-ride__panel__form__elements .card {
+  clear: both;
+  display: flex;
+  flex-flow: row wrap;
+  padding: 0px 0px;
+  padding-top: 20px;
+  padding-bottom: 20px; }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements .card {
+    max-width: 500px; } }
+.find-a-ride__panel__form__elements .card::after {
+  clear: both;
+  display: block;
+  content: ""; }
+.find-a-ride__panel__form__elements .card .checkbox-container {
+  box-sizing: border-box;
+  margin: 5px 0;
+  margin: 5px 0;
+  flex: 0 0 100%; }
+@media only screen and (min-width: 400px) {
+  .find-a-ride__panel__form__elements .card .checkbox-container {
+    flex: 0 0 50%; } }
+@media only screen and (min-width: 768px) {
+  .find-a-ride__panel__form__elements .card .checkbox-container {
+    flex: 0 0 33.333%; } }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements .card .checkbox-container {
+    flex: 0 0 50%; } }
+.find-a-ride__panel__form__elements .input-title {
+  clear: both;
+  padding: 0 0px 0px 40px;
+  font-size: .9rem;
+  color: #FFFFFF;
+  font-weight: 300;
+  display: inline-block; }

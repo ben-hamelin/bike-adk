@@ -1,0 +1,26 @@
+uuid: cc8d6a0b-c0ed-4747-85cc-412a4cfefd5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - filter.format.basic_html
+    - node.type.ride_search
+  module:
+    - text
+id: node.ride_search.body
+field_name: body
+entity_type: node
+bundle: ride_search
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+  allowed_formats:
+    - basic_html
+field_type: text_with_summary

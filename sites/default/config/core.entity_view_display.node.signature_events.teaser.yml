@@ -1,0 +1,64 @@
+uuid: c4b85c19-564c-4a1b-aa58-b8b1d8c61e4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.signature_events.body
+    - field.field.node.signature_events.field_amenities
+    - field.field.node.signature_events.field_date
+    - field.field.node.signature_events.field_end_date
+    - field.field.node.signature_events.field_event_logo
+    - field.field.node.signature_events.field_event_schedule
+    - field.field.node.signature_events.field_faqs
+    - field.field.node.signature_events.field_featured_image
+    - field.field.node.signature_events.field_gallery
+    - field.field.node.signature_events.field_offsite_registration_link
+    - field.field.node.signature_events.field_panels
+    - field.field.node.signature_events.field_registration_buttons
+    - field.field.node.signature_events.field_registration_embed
+    - field.field.node.signature_events.field_routes
+    - field.field.node.signature_events.field_sponsors
+    - field.field.node.signature_events.field_sub_heading
+    - field.field.node.signature_events.field_tags
+    - field.field.node.signature_events.field_tracking_scripts
+    - node.type.signature_events
+  module:
+    - text
+    - user
+id: node.signature_events.teaser
+targetEntityType: node
+bundle: signature_events
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_amenities: true
+  field_date: true
+  field_end_date: true
+  field_event_logo: true
+  field_event_schedule: true
+  field_faqs: true
+  field_featured_image: true
+  field_gallery: true
+  field_offsite_registration_link: true
+  field_panels: true
+  field_registration_buttons: true
+  field_registration_embed: true
+  field_routes: true
+  field_sponsors: true
+  field_sub_heading: true
+  field_tags: true
+  field_tracking_scripts: true

@@ -1,0 +1,6 @@
+name: Bike ADK Miscellaneous
+description: Perform common tasks.
+package: Custom
+
+type: module
+core_version_requirement: ">=9"

@@ -1,0 +1,48 @@
+uuid: 336c44d9-baac-47bf-9a96-c03ab6b3a950
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_panels
+    - node.type.ride_search
+    - paragraphs.paragraphs_type.faq
+    - paragraphs.paragraphs_type.ride_with_gps_embed
+  module:
+    - entity_reference_revisions
+id: node.ride_search.field_panels
+field_name: field_panels
+entity_type: node
+bundle: ride_search
+label: Panels
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      faq: faq
+      ride_with_gps_embed: ride_with_gps_embed
+    negate: 1
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 7
+        enabled: false
+      content:
+        weight: 8
+        enabled: false
+      faq:
+        weight: 9
+        enabled: true
+      faqs:
+        weight: 10
+        enabled: false
+      promotion:
+        weight: 11
+        enabled: false
+      ride_with_gps_embed:
+        weight: 12
+        enabled: true
+field_type: entity_reference_revisions

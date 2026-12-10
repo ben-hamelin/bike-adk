@@ -1,0 +1,91 @@
+<?php
+/**
+ * @param $variables
+ */
+function bikeadk_preprocess_page(&$variables) {
+  if ($variables['is_front']) {
+    // front page special stuff
+  }
+
+}
+
+function bikeadk_theme_suggestions_page_alter(array &$suggestions, array $variables) {
+  // Add content type suggestions.
+  if ($node = \Drupal::request()->attributes->get('node')) {
+    array_splice($suggestions, 1, 0, 'page__node__' . $node->getType());
+  }
+}
+
+
+/**
+ * @param $variables
+ */
+function bikeadk_preprocess_node(array &$variables) {
+
+  $variables['ride_search_form'] = [];
+  $variables['ride_search_results'] = [];
+
+  if ($variables['node']->getType() === 'ride_search') {
+    // Get the search value we want to show, should be `page_X`
+    $search_display = $variables['node']->get('field_search_type')->value;
+
+    $eformstring = "exposedformfind_a_ride" . $search_display;
+    // Build the search form.
+    $block = Drupal\block\Entity\Block::load($eformstring);
+    $render = \Drupal::entityTypeManager()
+      ->getViewBuilder('block')
+      ->view($block);
+
+    $variables['ride_search_form'] = $render;
+
+    // Build the search results.
+    $view = \Drupal\views\Views::getView('find_a_ride');
+    $view->setDisplay($search_display);
+    $view->preExecute();
+    $view->execute();
+    $variables['ride_search_results'] = $view->render();
+
+  }
+
+}
+
+
+/**
+ * Implements hook_theme_suggestions_fieldset_alter()
+ */
+function bikeadk_theme_suggestions_fieldset_alter(array &$suggestions, array $variables) {
+  /*foreach ($variables['element'] as $key => $val) {
+    \Drupal::messenger()->addMessage(print_r($key, TRUE));
+  }*/
+  if ($variables['element']['#id'] == 'edit-tags') {
+    $suggestions[] = 'fieldset__road_tags';
+  }
+  else if ($variables['element']['#id'] == 'edit-field-tags-target-id-1') {
+    $suggestions[] = 'fieldset__gravel_tags_shared';
+  }
+  else if ($variables['element']['#id'] == 'edit-road-tags') {
+    $suggestions[] = 'fieldset__road_tags_general';
+  }
+  else if ($variables['element']['#id'] == 'edit-gravel-tags') {
+    $suggestions[] = 'fieldset__gravel_tags';
+  }
+  else if ($variables['element']['#id'] == 'edit-mountain-tags') {
+    $suggestions[] = 'fieldset__mountain_tags';
+  }
+}
+
+/**
+ * Implements hook_theme_suggestions_container_alter().
+ */
+function bikeadk_theme_suggestions_container_alter(array &$suggestions, array $variables) {
+  if (!empty($variables['element']['#display_id']) && !empty($variables['element']['#name'])) {
+    $pieces = [
+      $variables['element']['#type'],
+      $variables['element']['#name'],
+      $variables['element']['#display_id'],
+    ];
+    $suggestions[] = 'container__' . implode('_', $pieces);
+  }
+}
+
+

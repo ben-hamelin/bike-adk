@@ -1,0 +1,28 @@
+uuid: f7d23996-b81f-431b-b201-70e8bc32adc6
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.home.field_next
+    - field.field.node.home.field_next_event
+    - field.field.node.home.field_panels
+    - field.field.node.home.field_slideshow
+    - node.type.home
+  module:
+    - user
+id: node.home.teaser
+targetEntityType: node
+bundle: home
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_next: true
+  field_next_event: true
+  field_panels: true
+  field_slideshow: true

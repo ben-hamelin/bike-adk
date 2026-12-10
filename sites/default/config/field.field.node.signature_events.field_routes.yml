@@ -1,0 +1,46 @@
+uuid: 94dbf3d8-de97-4eca-a7f2-2a30448acc82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_routes
+    - node.type.signature_events
+    - paragraphs.paragraphs_type.ride_with_gps_embed
+  module:
+    - entity_reference_revisions
+id: node.signature_events.field_routes
+field_name: field_routes
+entity_type: node
+bundle: signature_events
+label: Routes
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      ride_with_gps_embed: ride_with_gps_embed
+    negate: 0
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 7
+        enabled: false
+      content:
+        weight: 8
+        enabled: false
+      faq:
+        weight: 9
+        enabled: false
+      faqs:
+        weight: 10
+        enabled: false
+      promotion:
+        weight: 11
+        enabled: false
+      ride_with_gps_embed:
+        weight: 12
+        enabled: true
+field_type: entity_reference_revisions

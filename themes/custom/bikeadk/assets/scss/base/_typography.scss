@@ -1,0 +1,68 @@
+// File Name: _load_first.scss
+// Description: Add elements, which apply to typography including font-size, line-height, color, etc.
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+p {
+	margin-bottom: 30px; 
+}
+
+a {
+	font-family: $font-family__san-serif;
+}
+
+h1, h2, h3, h4, h5, h6{
+	font-family: $font-family__primary-condensed;
+	font-weight: normal;
+}
+
+h1 {
+  font-size: 28px;
+	font-weight:700;
+	font-size: 1.75rem;
+	line-height: 1.2em;
+	margin-bottom: 1em;
+  color:$bike-green-dark;
+  
+  @media only screen and (min-width: 820px) {
+    font-size: 32px;
+  }
+}
+
+h2 {
+	font-size: 24px;
+	line-height: 1.2em;
+	margin-bottom: 20px;
+  font-weight:700;
+  color:$bike-green-dark;
+  
+  @media only screen and (min-width: 820px) {
+    font-size: 28px;
+  }
+  
+}
+
+h3 {
+	font-size: 20px;
+	line-height: 1.2em;
+	text-transform: none;
+	margin-bottom: .75em;
+  color:$bike-green;
+  font-weight:700;
+  
+  @media only screen and (min-width: 820px) {
+    font-size: 22px;
+  }
+}
+
+h4 {
+	font-size: 18px;
+	line-height: 1.2em;
+  font-weight:700;
+  color:$dark;
+}
+
+li {
+	font-size: 1rem;
+}

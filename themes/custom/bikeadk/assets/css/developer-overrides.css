@@ -1,0 +1,209 @@
+div[role='contentinfo'] {
+
+    text-align: center;
+    font-size: larger;
+    margin: 1em;
+    background-color: #155e67;
+    color: white;
+    padding: 1em;
+}
+
+
+div[role='contentinfo'] a {
+
+    color: white;
+		font-style:italic;
+
+}
+
+div.content iframe {
+  width: 100%;
+  min-height:500px;
+}
+
+/* Hide the mountain or road select box */
+div.form-item-field-type {
+  display: none;
+}
+
+.panel-split-promo__ind-item__caption__inner a {
+  display: inline-block;
+  border: 2px solid #246F80;
+  background: #246F80;
+  padding: 15px 40px;
+  color: #FFFFFF !important;
+  font-family: "trade-gothic-next-condensed", sans-serif !important;
+  font-size: 16px;
+  letter-spacing: .5px;
+  font-weight: 700 !important;
+  line-height: 1.3;
+  position: static;
+  -webkit-transition: all .2s ease-in-out;
+  transition: all .2s ease-in-out;
+  text-transform: uppercase;
+  width: auto;
+  text-decoration: none !important; }
+
+.panel-split-promo__ind-item__caption__inner a:hover {
+  background: #FFFFFF;
+  border: 2px solid #246F80;
+  color: #246F80 !important;
+  text-decoration: none !important; }
+
+.panel__full__caption a,
+#mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit,
+.goldenButton {
+  display: inline-block;
+  border: none;
+  background: #BC904A;
+  padding: 15px 40px;
+  color: #FFFFFF !important;
+  font-family: "trade-gothic-next-condensed", sans-serif !important;
+  font-size: 16px;
+  letter-spacing: .5px;
+  font-weight: 700 !important;
+  line-height: 1.3;
+  position: relative;
+  -webkit-transition: all .2s ease-in-out;
+  transition: all .2s ease-in-out;
+  text-transform: uppercase;
+  width: -webkit-fit-content;
+  width: -moz-fit-content;
+  width: fit-content;
+  text-decoration: none !important; }
+
+.panel__full__caption a:hover,
+#mailchimp-signup-subscribe-block-sign-up-for-the-latest-updates-form #edit-submit:hover {
+  background: #f6f6f6;
+  border: none;
+  color: #BC904A !important;
+  text-decoration: none !important; }
+
+
+
+footer h2,
+footer h3 {
+  color: #BC904A;
+}
+
+#tab__4 {
+  min-height: 575px;
+}
+
+#views-exposed-form-find-a-ride-page-1 fieldset,
+#views-exposed-form-find-a-ride-page-2 fieldset {
+  margin: 5em;
+}
+
+
+#views-exposed-form-find-a-ride-page-3 fieldset,
+#views-exposed-form-find-a-ride-page-4 fieldset,
+#views-exposed-form-find-a-ride-page-5 fieldset{
+  margin: 2em;
+}
+
+
+
+
+
+ul.js-pager__items {text-align: center; margin-left: auto; margin-right: auto; margin-top: 2em; margin-bottom: 2em; width: 80%;}
+.js-pager__items li {display:inline-block; margin-right: 1em;}
+
+.content-region form {margin-bottom: 2em;}
+.panel-split-promo__ind-item__caption__date {margin-bottom: 1em;}
+
+.rideSearchIntro h2 {
+  margin-top: 2em;panel__feat-event-row
+}
+
+.panel__feat-event-row {
+  padding-top: 2em;
+}
+
+.panel__sponsor__wrapper a img {
+  opacity: 1;
+}
+
+/* Ben overrides. Some store and cart stuff */
+.cart table,
+#edit-sidebar-order-summary-summary table {
+  width: 100%
+}
+#edit-sidebar-order-summary-summary footer {
+  background: none;
+}
+input.delete-order-item {
+  margin-left: 5%;
+}
+
+.find-a-ride__panel .find-a-ride__panel__options .card .js-form-type-checkbox {
+  box-sizing: border-box;
+  margin: 5px 0; }
+
+.find-a-ride__panel__form__elements .card .checkbox-container {
+  box-sizing: border-box;
+  margin: 5px 0;
+  margin: 5px 0;
+  flex: 0 0 100%; }
+@media only screen and (min-width: 400px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox {
+    flex: 0 0 50%; } }
+@media only screen and (min-width: 768px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox {
+    flex: 0 0 33.333%; } }
+@media only screen and (min-width: 1000px) {
+  .find-a-ride__panel__form__elements .card .js-form-type-checkbox-container {
+    flex: 0 0 50%; } }
+.find-a-ride__panel__form__elements label {
+  clear: both;
+  padding: 0 0px 0px 40px;
+  font-size: .9rem;
+  color: #FFFFFF;
+  font-weight: 300;
+  display: inline-block;
+}
+
+nav#mainMenu ul.adwMenu li ul li .openChild {
+  display: inline-block;
+  background: none;
+}
+fieldset#edit-road-tags--2--wrapper legend,
+fieldset#edit-mountain-tags--2--wrapper legend,
+fieldset#edit-gravel-tags--2--wrapper legend,
+fieldset#edit-field-tags-target-id--2--wrapper legend {display: none;}
+
+#views-exposed-form-blog-block-1 {
+  margin-bottom: 2em;
+}
+
+div#toolbar-administration {
+  z-index: 9999;
+  position: absolute;
+}
+
+/* New Search Panel */
+.panel-search-region, .panel-search-type {
+  flex: 0 0 100%;
+  max-width: 100%;
+  position: relative;
+  display: flex;
+}
+.panel-search-region svg, .panel-search-type svg {
+  width: 100%;
+}
+  @media only screen and (min-width: 1000px) {
+    .panel-search-region {
+      flex: 0 0 50%;
+    }
+    .panel-search-type {
+      flex: 0 0 50%;
+    }
+  }
+
+
+/* Fix styling inside FAQs */
+div.faq-text > ul {
+  line-height: normal;
+  margin-left: 2em;
+  list-style: disc;
+}

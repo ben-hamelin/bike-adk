@@ -1,0 +1,32 @@
+uuid: 220f1919-c7a1-4e1b-875a-7d6a963bcf12
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.add_your_event
+  module:
+    - system
+    - webform
+  theme:
+    - bikeadk
+id: webform_2
+theme: bikeadk
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Webform - Add event'
+  label_display: '0'
+  provider: webform
+  webform_id: add_your_event
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    context_mapping: {  }
+    pages: /add-your-event

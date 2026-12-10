@@ -1,0 +1,23 @@
+uuid: 6c7d328a-72ba-4f60-bc43-3f892bfe62e3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_promoted
+    - node.type.event
+id: node.event.field_promoted
+field_name: field_promoted
+entity_type: node
+bundle: event
+label: Promoted
+description: 'Promoted area events will be shown prominently above any search results.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

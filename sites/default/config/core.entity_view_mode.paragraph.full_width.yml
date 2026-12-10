@@ -1,0 +1,11 @@
+uuid: 368d1e88-a9ad-4a25-a489-e19eae9becea
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.full_width
+label: 'Full Width'
+description: ''
+targetEntityType: paragraph
+cache: true

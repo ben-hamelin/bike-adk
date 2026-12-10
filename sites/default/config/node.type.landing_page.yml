@@ -1,0 +1,18 @@
+uuid: 86c38bf9-7242-49d0-a3cc-68c358232067
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Landing page'
+type: landing_page
+description: 'Works much like the signature events page, but with reduced fields'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

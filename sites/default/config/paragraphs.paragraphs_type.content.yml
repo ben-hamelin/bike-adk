@@ -1,0 +1,9 @@
+uuid: 44a51724-dc1c-4a4a-b4f7-c766d169f601
+langcode: en
+status: true
+dependencies: {  }
+id: content
+label: Content
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,9 @@
+uuid: 4f7f0ada-59b4-459f-a3e0-93b4c73833ed
+langcode: en
+status: true
+dependencies: {  }
+id: ride_with_gps_embed
+label: 'Ride with GPS Embed'
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

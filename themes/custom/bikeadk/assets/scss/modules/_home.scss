@@ -1,0 +1,48 @@
+// File Name: _home.scss
+// Description: 
+// Used by:
+// Dependencies: 
+// ------------------------------------------------------------
+
+
+
+//----------
+
+.home-page {
+  header {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width:100%;
+  }
+  
+  main {
+    position:relative;
+    z-index:3;
+    background:$white;
+    padding-top:0;
+    padding-bottom:0;
+    
+    @media only screen and (min-width: 1200px) {
+      margin-top:100vh;
+    }
+  }
+  
+} 
+
+
+.content-region--home {
+  padding-top:50px;
+  padding-bottom:20px;
+  line-height: 1.5;
+  
+  @media only screen and (min-width: 600px) {
+    padding-top:60px;
+    padding-bottom:30px;
+  }
+  
+  @media only screen and (min-width: 1000px) {
+    padding-top:100px;
+    padding-bottom:70px;
+  }
+}

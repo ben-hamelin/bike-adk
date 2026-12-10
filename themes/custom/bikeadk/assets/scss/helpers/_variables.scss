@@ -1,0 +1,89 @@
+// File Name: _variables.scss
+// Description: Sass variables, including fonts, weights, and colors
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+
+// Fonts
+
+$font-family__primary               : 'Nunito', sans-serif; // 400,400i,600,600i,700,700i //
+$font-family__primary-condensed     : 'trade-gothic-next-condensed', sans-serif;; // 400,700 //
+
+//*******//
+
+$font-family__san-serif             : 'Nunito', sans-serif; // 400,400i,600,600i,700,700i //
+$font-family__serif                 : 'tgn-soft-round-con', sans-serif; // 400,700 //
+$font-family__highlight             : "museo-slab", serif; // 500,500i,700,700i //
+
+
+ 
+
+
+//*******//
+
+$font-family__fa-5                  : 'Font Awesome 5 Pro'; // @include fa-5-solid, @include fa-5-light & @include fa-5-brands //
+
+//*******//
+
+// Colors
+$bike-green-dark:         #074747;
+$bike-green:              #246F80;
+$bike-green-mute:         #8BA5B1;
+
+$bike-gold:               #BC904A;
+
+
+
+
+
+
+
+$color__primary:           #555555;
+
+$black:                    #000000;
+$dark:                     #222222;
+$medium:                   #666666;
+
+
+$brand-red:                #c41230;   
+$brand-red__alt:           #9c011b;
+$brand-red__dark:          #500310;
+$brand-red__background:    #661201;
+
+$brand-gold:               #EEB32D;
+$brand-gold__light:        #F0E1AB;
+$brand-gold__medium:       #FFF5D1;
+$brand-gold__dark:         #DCBE50;
+$brand-gold__xtra-dark:    #857023;
+$brand-gold__background:   #987f24;
+
+$brand-gold-logo-dark:     #DAC556;
+$brand-gold-logo-light:    #EFE1AA;
+
+$gray__dark:               #505050;
+$gray__medium:             #777777;
+$gray__light:              #EEEEEE;
+$gray__xtra-light:         #F4F4F4;
+$gray__line:               #E4E4E4;
+$gray__text__background:   #AAAAAA;
+$gray__background:         #222328;
+
+
+
+$brand-blue:               #1C3664;
+$brand-green:              #9DCB3B;
+
+$brand-medium-blue:        #6C7FA1;
+$brand-light-blue:         #9CB8EB;
+
+$brand-medium-grey:        #e4e4e4;
+$brand-light-grey:         #f4f4f4;
+
+$white:                    #FFFFFF;
+
+
+// Transitions
+$all: all .3s ease-in-out;
+$all--slow: all .35s ease-in-out;
+$all--x_slow: all .4s cubic-bezier(0.700, -0.005, 0.185, 1.000);

@@ -1,0 +1,29 @@
+uuid: 75569e4f-4f17-4085-8161-89cfb454edad
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.find_a_ride
+  module:
+    - system
+    - views
+  theme:
+    - bikeadk
+id: exposedformfind_a_ridepage_1
+theme: bikeadk
+region: search_form
+weight: -6
+provider: null
+plugin: 'views_exposed_filter_block:find_a_ride-page_1'
+settings:
+  id: 'views_exposed_filter_block:find_a_ride-page_1'
+  label: ''
+  label_display: '0'
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    context_mapping: {  }
+    pages: /search/area-events

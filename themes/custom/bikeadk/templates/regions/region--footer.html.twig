@@ -1,0 +1,51 @@
+{#
+/**
+ * @file
+ * Bartik's theme implementation to display a header region.
+ *
+ * Available variables:
+ * - content: The content for this region, typically blocks.
+ * - attributes: HTML attributes for the region div.
+ * - region: The name of the region variable as defined in the theme's
+ *   .info.yml file.
+ *
+ * @see template_preprocess_region()
+ */
+#}
+
+
+<!--Footer-->
+<footer class="footer">
+  <div class="globalWidth">
+    <div class="footer__columns">
+
+      <!--logo/addy-->
+      <div class="footer__ind-column footer__addy">
+
+        <a href="/" title="" class="footer__addy__logo">
+          {% include directory ~ '/includes/logo-svg.twig' %}
+        </a>
+
+        {#<div class="footer__addy__address">1234 Street, Town, NY 12345</div>#}
+        <div class="footer__addy__phone"><a href="tel:5185244674" title="">518.524.4674</a></div>
+        <div class="footer__addy__email"><a href="mailto:fun@bikeadk.com" title="">fun@bikeadk.com</a></div>
+      </div>
+      <!--end logo/addy-->
+
+      <!--form item-->
+      <div class="footer__ind-column footer__signup">
+        {{ content }}
+      </div>
+      <!--end form item-->
+
+      <!--social-->
+      <div class="footer__ind-column footer__social">
+        <a href="https://www.facebook.com/BikeADK" title=""><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/bikeadirondacks/" title=""><i class="fab fa-instagram"></i></a>
+      </div>
+      <!--end social-->
+
+    </div>
+  </div>
+</footer>
+<!--END Footer-->

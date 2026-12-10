@@ -1,0 +1,313 @@
+// File Name: _header.scss
+// Description: General global header navigation styles
+// Used by:
+// Dependencies:
+// ------------------------------------------------------------
+
+
+/* ======================================================= */
+/*   HEADER/MAIN NAVIGATION                                */
+/* ======================================================= */	
+
+  header {
+    //position: relative;
+    position: absolute;
+    top:0;
+    width:100%;
+    z-index:1000;
+  }
+
+  .find-a-ride header {
+    position: relative;
+  }
+
+  .navigation {
+    width: 100%;
+    line-height: 0;
+    background:$bike-green-dark;
+    clear:both;
+  }
+  
+  .navigation.offset {
+    -webkit-transform: translate3d(0, -100%, 0);
+    transform: translate3d(0, -100%, 0);
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+  }
+  .navigation.scrolling {
+    -webkit-transform: translate3d(0, 0px, 0);
+    transform: translate3d(0, 0px, 0);
+  }
+  .navigation.sticky {
+    position: fixed;
+    background-color: $bike-green-dark;
+    visibility: hidden;
+    opacity: 0;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 120;
+  }
+  .navigation.sticky.scrolling {
+    opacity: 1; 
+    visibility: visible;
+  }
+  .navigation-overlay {
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+  }
+
+  /*Logo*/
+  .headerLogo {
+    display: inline-block;
+    padding: 20px 0;
+    line-height: 0;
+    transition: all .2s ease-in-out;
+
+    a {
+     display: inline-block;
+      opacity: 1;
+      transition: all .2s ease-in-out;
+      &:hover {
+        opacity:.6;
+      }
+    }
+
+    svg {
+      width: 80px;
+      height: 40px;
+      fill:$white;
+    }
+  }
+
+
+
+  
+/* ======================================================= */
+/*   MEDIA QUERIES                                         */
+/* ======================================================= */	
+  
+  
+  @media all and (min-width: 1200px) {
+  
+    /*Header*/   
+    header {
+      //position:relative;
+      width:100%;
+			//height:153px;
+    }
+
+    /*********************/
+    
+    .header-spacer {
+      display: flex;
+      align-items: center;
+    }
+
+    /*Logo*/ 
+    .headerLogo {
+      padding: 0;
+      flex: 0 0 200px;
+      svg {
+        width: 120px;
+        height: 60px;
+        padding:8px 0; 
+      }
+    }
+
+    /*********************/ 
+
+    nav#mainMenu.menuContainer {
+      position: relative;
+      flex: 1 1 0%;
+      text-align: right;
+    }
+
+    nav#mainMenu ul.adwMenu > li ul li ul,
+    nav#mainMenu ul.adwMenu > li ul li span.openChild {
+      display: none;
+    }
+    
+  }
+
+
+.feature-header__container {
+  display:flex;
+  flex-flow: row wrap;
+  
+  .feature-header__container__title--wrapper {
+    width:100%;
+    display:block;
+    order:2;
+    
+    .page-title {
+      padding:60px 7% 40px;
+    }
+    
+    @media all and (max-width: 1199px) {
+      .globalWidth {
+        padding:0;
+      }
+    }
+    
+    @media all and (min-width: 1200px) {
+      height: 60vh;
+      max-height: 760px;
+      min-height: 450px;
+      order:1;
+      
+      .globalWidth {
+        height:100%;
+      }
+      
+      .page-title {
+        position: absolute;
+        right: 0;
+        text-align: right;
+        bottom: 0;
+        width: 70%;
+        padding:60px 0;
+      }
+      
+    }
+    
+  }
+  
+  
+  @media all and (min-width: 1200px) {
+  
+    .feature-header__container__image-container {
+      position: absolute;
+      width: 1600px;
+      display: block;
+      height: 60vh;
+      max-height: 760px;
+      min-height: 450px;
+      top: 0;
+      left: -720px;
+      overflow: hidden;
+      display:flex;
+    }
+
+    .feature-header__container__image-container__left {
+      flex:0 0 50%;
+      width:50%;
+      position: relative;
+      z-index: 2;
+      &--wrapper {
+        position: absolute;
+        width: 900px;
+        height: 1600px;
+        bottom: -830px;
+        left: -31.5%;
+        display: block;
+        background: rgba(255,255,255,.5);
+        transform: rotate(-45deg);
+        overflow: hidden;
+      }
+    }
+
+    .feature-header__container__image-container__left__side {
+      background: linear-gradient(-270deg, rgba(255,255,255,1) 20%, rgba(255,255,255,0) 95%);
+      position: absolute;
+      bottom: 180px;
+      left: 424px;
+      height: 100%;
+      width: 600px;
+      z-index: 2;
+      transform: rotate(33deg);
+    }
+
+    .feature-header__container__image-container__left__bottom {
+      background: linear-gradient(0deg, rgba(255,255,255,1) 1%, rgba(255,255,255,0) 60%);
+      position: absolute;
+      top: 640px;
+      right: -268px;
+      height: 20%;
+      width: 100%;
+      z-index: 2;
+      transform: rotate(45deg);
+    }
+
+
+    .feature-header__container__image-container__right {
+      flex:0 0 50%;
+      width:50%;
+      position: relative;
+      z-index: 2;
+      &--wrapper {
+        position: absolute;
+        width: 900px;
+        height: 1600px;
+        bottom: -830px;
+        right: -39.5%;
+        display: block;
+        background: rgba(255,255,255,.5);
+        transform: rotate(45deg);
+        overflow: hidden;
+      }
+    }
+
+    .feature-header__container__image-container__right__side {
+      background: linear-gradient(270deg, rgba(255,255,255,1) 20%, rgba(255,255,255,0) 95%);
+      position: absolute;
+      bottom: 180px;
+      right: 480px;
+      height: 100%;
+      width: 600px;
+      z-index: 2;
+      transform: rotate(-33deg);
+    }
+
+    .feature-header__container__image-container__right__bottom {
+      background: linear-gradient(0deg, rgba(255,255,255,1) 1%, rgba(255,255,255,0) 60%);
+      position: absolute;
+      top: 640px;
+      left: -268px;
+      height: 20%;
+      width: 100%;
+      z-index: 2;
+      transform: rotate(-45deg);
+    }
+  }
+  
+  picture {
+    width: 100%;
+    display: block;
+    img  {
+      width:100%;
+      max-width:100%;
+      height:auto;
+    }
+    
+    @media all and (min-width: 1200px) {
+      position: absolute;
+      height:100%;
+      top: 0;
+      img {
+        position: absolute;
+        height:100%;
+        top: 0;
+        object-fit: cover;
+      }
+      
+    }
+    
+  }
+  
+  header {
+    order:1;
+    @media all and (min-width: 1200px) {
+      margin-top: -90px;
+      margin-bottom:80px;
+      order:2;
+      .navigation {
+        background: transparent;
+      }
+      .navigation.sticky {
+        background: $brand-blue;
+      }
+    }
+  }
+  
+}

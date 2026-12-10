@@ -1,0 +1,7 @@
+uuid: 6646c9d5-f61a-45de-9f17-286524ad4e76
+langcode: en
+status: true
+dependencies: {  }
+formId: mailchimp_signup_subscribe_block_sign_up_for_the_latest_updates_
+captchaType: captcha/Math
+label: mailchimp_signup_subscribe_block_newsletter_signup_form

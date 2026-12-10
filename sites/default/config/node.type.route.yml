@@ -1,0 +1,17 @@
+uuid: f6b4961f-1b85-4872-8249-9f3aba629572
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Route
+type: route
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

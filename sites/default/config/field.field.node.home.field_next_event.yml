@@ -1,0 +1,30 @@
+uuid: eb9cd01d-2116-4deb-ade6-20ebf6de367f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_next_event
+    - node.type.event
+    - node.type.home
+    - node.type.signature_events
+id: node.home.field_next_event
+field_name: field_next_event
+entity_type: node
+bundle: home
+label: 'Next Event'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      event: event
+      signature_events: signature_events
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: event
+field_type: entity_reference

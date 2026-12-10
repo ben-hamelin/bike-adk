@@ -1,0 +1,25 @@
+uuid: d2ba38ee-ae1f-4ab2-8a3c-bb72cb964382
+langcode: en
+status: true
+dependencies:
+  config:
+    - crop.type.1440x1000
+  module:
+    - crop
+name: 1440x1000
+label: 1440x1000
+effects:
+  98e37d4a-f462-41ae-be4a-da66fc3b5cf0:
+    uuid: 98e37d4a-f462-41ae-be4a-da66fc3b5cf0
+    id: image_scale_and_crop
+    weight: -9
+    data:
+      width: 1440
+      height: 1000
+      anchor: center-center
+  2d0d4f81-75c1-46bd-a87d-76da82c11b91:
+    uuid: 2d0d4f81-75c1-46bd-a87d-76da82c11b91
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: 1440x1000

@@ -1,0 +1,9 @@
+uuid: fca2d3af-7ed9-4d95-83eb-5d31c99670e5
+langcode: en
+status: true
+dependencies: {  }
+id: 50_50_promotion
+label: '50 / 50 Promotion'
+icon_uuid: null
+description: ''
+behavior_plugins: {  }

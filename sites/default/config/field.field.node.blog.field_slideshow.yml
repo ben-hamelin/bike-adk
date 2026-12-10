@@ -1,0 +1,46 @@
+uuid: 07b19a3c-7948-4328-a5a7-870733e1b272
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_slideshow
+    - node.type.blog
+    - paragraphs.paragraphs_type.promotion
+  module:
+    - entity_reference_revisions
+id: node.blog.field_slideshow
+field_name: field_slideshow
+entity_type: node
+bundle: blog
+label: Header
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      promotion: promotion
+    negate: 0
+    target_bundles_drag_drop:
+      50_50_promotion:
+        weight: 7
+        enabled: false
+      content:
+        weight: 8
+        enabled: false
+      faq:
+        weight: 9
+        enabled: false
+      faqs:
+        weight: 10
+        enabled: false
+      promotion:
+        weight: 11
+        enabled: true
+      ride_with_gps_embed:
+        weight: 12
+        enabled: false
+field_type: entity_reference_revisions

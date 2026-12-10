@@ -1,0 +1,210 @@
+.inline-photo-gallery {
+  max-width: 700px;
+  margin: 2em auto 3em auto;
+  padding: 0 60px;
+  position: relative;
+}
+
+.inline-photo-gallery .swiper {
+  width: 100%;
+  height: 400px;
+  overflow: visible;
+}
+
+.inline-photo-gallery .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.fullwidth-photo-gallery {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  margin-top: 2em;
+  margin-bottom: 3em;
+  background: #f8f8f8;
+  padding: 2em 60px;
+  overflow: visible;
+}
+
+.fullwidth-photo-gallery .swiper {
+  width: calc(90vw - 120px);
+  max-width: 1480px;
+  height: 350px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+.fullwidth-photo-gallery .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 700px) {
+  .fullwidth-photo-gallery .swiper {
+    height: 220px;
+  }
+
+  .inline-photo-gallery {
+    padding: 0 50px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 50px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    width: calc(90vw - 100px);
+  }
+}
+
+/* Swiper Navigation Controls */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.5);
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50%;
+  margin-top: -22px !important;
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: scale(1.1);
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.swiper-button-next {
+  right: 10px !important;
+}
+
+.swiper-button-prev {
+  left: 10px !important;
+}
+
+/* Swiper Pagination */
+.swiper-pagination {
+  bottom: 15px !important;
+  z-index: 10;
+}
+
+.swiper-pagination-bullet {
+  width: 12px !important;
+  height: 12px !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  border: 2px solid #fff !important;
+  opacity: 1 !important;
+  margin: 0 4px !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #fff !important;
+  transform: scale(1.2);
+}
+
+/* Mobile pagination - hide on mobile for better UX */
+@media (max-width: 768px) {
+  .swiper-pagination {
+    display: none !important;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+
+  /* Adjust gallery containers for mobile */
+  .inline-photo-gallery {
+    padding: 0 40px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 40px;
+  }
+
+  /* Adjust swiper height for mobile */
+  .inline-photo-gallery .swiper {
+    height: 300px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    height: 200px;
+  }
+
+  /* Navigation button adjustments */
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 36px !important;
+    height: 36px !important;
+    margin-top: -18px !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 14px !important;
+  }
+
+  /* Pagination bullet adjustments for mobile */
+  .swiper-pagination-bullet {
+    width: 10px !important;
+    height: 10px !important;
+    margin: 0 3px !important;
+  }
+
+  /* Ensure pagination is visible and not overlapping */
+  .swiper-pagination {
+    position: relative !important;
+    bottom: auto !important;
+    text-align: center;
+    padding: 10px 0;
+  }
+}
+
+/* Extra small mobile adjustments */
+@media (max-width: 480px) {
+  .inline-photo-gallery {
+    padding: 0 30px;
+  }
+
+  .fullwidth-photo-gallery {
+    padding: 2em 30px;
+  }
+
+  .inline-photo-gallery .swiper {
+    height: 250px;
+  }
+
+  .fullwidth-photo-gallery .swiper {
+    height: 180px;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 32px !important;
+    height: 32px !important;
+    margin-top: -16px !important;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 12px !important;
+  }
+}
+

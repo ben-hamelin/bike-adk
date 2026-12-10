@@ -1,0 +1,24 @@
+uuid: 037bc7c1-da33-4ab7-9133-05e109f7374b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.50_50_promotion.field_promotions
+    - paragraphs.paragraphs_type.50_50_promotion
+  module:
+    - entity_reference_revisions
+id: paragraph.50_50_promotion.default
+targetEntityType: paragraph
+bundle: 50_50_promotion
+mode: default
+content:
+  field_promotions:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: split
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }
