@@ -2,6 +2,7 @@
 
 namespace GuzzleHttp\Handler;
 
+use GuzzleHttp\Psr7;
 use GuzzleHttp\Psr7\Response;
 use GuzzleHttp\Utils;
 use Psr\Http\Message\RequestInterface;
@@ -31,6 +32,17 @@ final class EasyHandle
     public $headers = [];
 
     /**
+     * @var array Valid trailer lines, retained only when an on_trailers
+     *            callback is configured
+     */
+    public $trailers = [];
+
+    /**
+     * @var bool Whether this handle was configured with CURLOPT_PIPEWAIT
+     */
+    public $usesPipewait = false;
+
+    /**
      * @var ResponseInterface|null Received response (if any)
      */
     public $response;
@@ -51,14 +63,34 @@ final class EasyHandle
     public $errno = 0;
 
     /**
+     * @var bool Whether libcurl read from the request body and may still want
+     *           to rewind it
+     */
+    public $bodyRewindPending = false;
+
+    /**
      * @var string|null Effective CURLOPT_PROXY value the handle was created with (if any)
      */
     public $effectiveProxy;
 
     /**
+     * Proxy tunnel or SOCKS proxy section signature for connection-reuse
+     * isolation, or null when the request does not require sectioning.
+     *
+     * @var string|null
+     */
+    public $proxyTunnelSignature;
+
+    /**
      * @var \Throwable|null Exception during on_headers (if any)
      */
     public $onHeadersException;
+
+    /**
+     * @var \Throwable|null Exception during a callback other than
+     *                      on_headers (if any)
+     */
+    public $callbackException;
 
     /**
      * @var \Throwable|null Exception during createResponse (if any)
@@ -84,12 +116,10 @@ final class EasyHandle
             unset($headers[$normalizedKeys['content-encoding']]);
             if (isset($normalizedKeys['content-length'])) {
                 $headers['x-encoded-content-length'] = $headers[$normalizedKeys['content-length']];
-
-                $bodyLength = (int) $this->sink->getSize();
-                if ($bodyLength) {
-                    $headers[$normalizedKeys['content-length']] = [(string) $bodyLength];
-                } else {
-                    unset($headers[$normalizedKeys['content-length']]);
+                foreach (\array_keys($headers) as $name) {
+                    if (Psr7\Utils::caselessEquals((string) $name, 'Content-Length')) {
+                        unset($headers[$name]);
+                    }
                 }
             }
         }

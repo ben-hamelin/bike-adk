@@ -4,11 +4,16 @@ declare(strict_types=1);
 
 namespace Drupal\Tests\inline_entity_form\FunctionalJavascript;
 
+use PHPUnit\Framework\Attributes\Group;
+use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
+
 /**
  * Tests the IEF element on a custom form.
  *
  * @group inline_entity_form
  */
+#[Group('inline_entity_form')]
+#[RunTestsInSeparateProcesses]
 class ElementWebTest extends InlineEntityFormTestBase {
 
   /**
@@ -32,10 +37,6 @@ class ElementWebTest extends InlineEntityFormTestBase {
     ]);
 
     $this->drupalLogin($this->user);
-
-    $this->fieldStorageConfigStorage = $this->container
-      ->get('entity_type.manager')
-      ->getStorage('field_storage_config');
   }
 
   /**
@@ -58,6 +59,7 @@ class ElementWebTest extends InlineEntityFormTestBase {
 
       $page->pressButton('Save');
       $assert_session->pageTextNotContains("Created Content $title");
+
       // @todo How do we test Chrome's HTML 5 validation?
       // $assert_session->pageTextContains('Please fill out this field.');
       // Fix in https://www.drupal.org/project/inline_entity_form/issues/3100883
@@ -77,6 +79,7 @@ class ElementWebTest extends InlineEntityFormTestBase {
       $node = $this->getNodeByTitle($title);
 
       $this->drupalGet("ief-test/$form_mode_possibility/{$node->id()}");
+
       // Assert node title appears in form.
       $assert_session->elementExists('xpath', $title_field_xpath);
       $this->checkFormDisplayFields("node.ief_test_custom.$form_mode_possibility", 'inline_entity_form');

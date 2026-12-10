@@ -12,8 +12,6 @@
  * @see template_preprocess_link_formatter_link_separate()
  */
 #}
-{% apply spaceless %}
   <a class="brand-button" href="{{ link|render|striptags|trim }}">
     {{ title }}
   </a>
-{% endapply %}

@@ -4,7 +4,7 @@ namespace Drupal\protected_pages\Form;
 
 use Drupal\Core\Form\ConfirmFormBase;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\Messenger\Messenger;
+use Drupal\Core\Messenger\MessengerInterface;
 use Drupal\Core\Url;
 use Drupal\protected_pages\ProtectedPagesStorage;
 use Symfony\Component\DependencyInjection\ContainerInterface;
@@ -31,7 +31,7 @@ class ProtectedPagesDeleteConfirmForm extends ConfirmFormBase {
   /**
    * Provides messenger service.
    *
-   * @var \Drupal\Core\Messenger\Messenger
+   * @var \Drupal\Core\Messenger\MessengerInterface
    */
   protected $messenger;
 
@@ -40,10 +40,10 @@ class ProtectedPagesDeleteConfirmForm extends ConfirmFormBase {
    *
    * @param \Drupal\protected_pages\ProtectedPagesStorage $protectedPagesStorage
    *   The protected pages storage service.
-   * @param \Drupal\Core\Messenger\Messenger $messenger
+   * @param \Drupal\Core\Messenger\MessengerInterface $messenger
    *   The messenger service.
    */
-  public function __construct(ProtectedPagesStorage $protectedPagesStorage, Messenger $messenger) {
+  public function __construct(ProtectedPagesStorage $protectedPagesStorage, MessengerInterface $messenger) {
     $this->protectedPagesStorage = $protectedPagesStorage;
     $this->messenger = $messenger;
   }

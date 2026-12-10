@@ -10,27 +10,29 @@ use Drupal\Core\Entity\EntityReferenceSelection\SelectionPluginManagerInterface;
 use Drupal\Core\Entity\EntityTypeBundleInfoInterface;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
 use Drupal\Core\Extension\ModuleHandlerInterface;
+use Drupal\Core\Field\Attribute\FieldWidget;
 use Drupal\Core\Field\FieldDefinitionInterface;
 use Drupal\Core\Field\FieldItemListInterface;
 use Drupal\Core\Form\FormStateInterface;
 use Drupal\Core\Plugin\ContainerFactoryPluginInterface;
 use Drupal\Core\Render\Element;
+use Drupal\Core\StringTranslation\TranslatableMarkup;
 use Drupal\inline_entity_form\TranslationHelper;
+use Drupal\rat\v1\RenderArray;
 use Symfony\Component\DependencyInjection\ContainerInterface;
 
 /**
  * Complex inline widget.
- *
- * @FieldWidget(
- *   id = "inline_entity_form_complex",
- *   label = @Translation("Inline entity form - Complex"),
- *   field_types = {
- *     "entity_reference",
- *     "entity_reference_revisions",
- *   },
- *   multiple_values = true
- * )
  */
+#[FieldWidget(
+  id: 'inline_entity_form_complex',
+  label: new TranslatableMarkup('Inline entity form - Complex'),
+  field_types: [
+    'entity_reference',
+    'entity_reference_revisions',
+  ],
+  multiple_values: TRUE,
+)]
 class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerFactoryPluginInterface {
 
   /**
@@ -325,7 +327,10 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
       // be referenced, otherwise we set the variable to false.
       /** @var \Drupal\Core\Entity\EntityReferenceSelection\SelectionInterface $handler */
       $handler = $this->selectionManager->getInstance($options);
-      $have_multiple_existing_entities = $handler->countReferenceableEntities() > 1;
+      // getReferenceableEntities() groups results by bundle, so flatten before
+      // counting — otherwise a single bundle with many entities counts as 1.
+      $reference_items = $handler->getReferenceableEntities(NULL, 'CONTAINS', 2);
+      $have_multiple_existing_entities = array_sum(array_map('count', $reference_items)) > 1;
     }
     else {
       $have_multiple_existing_entities = FALSE;
@@ -432,6 +437,8 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
         $row['title'] = [];
         $row['delta'] = [
           '#type' => 'weight',
+          '#title' => $this->t('Weight for row @number', ['@number' => $key + 1]),
+          '#title_display' => 'invisible',
           '#delta' => $weight_delta,
           '#default_value' => $value['weight'],
           '#attributes' => ['class' => ['ief-entity-delta']],
@@ -507,6 +514,7 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
             '#submit' => ['inline_entity_form_open_row_form'],
             '#ief_row_delta' => $key,
             '#ief_row_form' => 'remove',
+            // It's OK to set #access when creating the whole element.
             '#access' => !$element['#translating'],
           ];
         }
@@ -518,7 +526,8 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
     if ($element['#translating']) {
       if (empty($entities)) {
         // There are no entities available for translation, hide the widget.
-        $element['#access'] = FALSE;
+        // Safely restrict access. Entity cacheability already set.
+        RenderArray::alter($element)->restrictAccess(FALSE, NULL);
       }
       return $element;
     }
@@ -881,10 +890,12 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
   public static function hideCancel(array $element) {
     // @todo Name both buttons the same and simplify this logic.
     if (isset($element['actions']['ief_add_cancel'])) {
-      $element['actions']['ief_add_cancel']['#access'] = FALSE;
+      // Safely restrict access.
+      RenderArray::alter($element['actions']['ief_add_cancel'])->restrictAccess(FALSE, NULL);
     }
     elseif (isset($element['actions']['ief_reference_cancel'])) {
-      $element['actions']['ief_reference_cancel']['#access'] = FALSE;
+      // Safely restrict access.
+      RenderArray::alter($element['actions']['ief_reference_cancel'])->restrictAccess(FALSE, NULL);
     }
 
     return $element;
@@ -1015,7 +1026,10 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
     // has decided to delete.
     if ($entity_id) {
       $removed_reference = $remove_button['#removed_reference'];
-      if ($removed_reference === self::REMOVED_DELETE || ($removed_reference === self::REMOVED_OPTIONAL && $form_values['delete'] === 1)) {
+      if (
+        ($removed_reference === self::REMOVED_OPTIONAL && !empty($form_values[self::REMOVED_DELETE]))
+        || $removed_reference === self::REMOVED_DELETE
+      ) {
         $widget_state['delete'][] = $entity;
       }
     }
@@ -1042,7 +1056,7 @@ class InlineEntityFormComplex extends InlineEntityFormBase implements ContainerF
       return $ief_settings['bundle'];
     }
     else {
-      $target_bundles = $this->getTargetBundles();
+      $target_bundles = $this->getCreateBundles();
       return reset($target_bundles);
     }
   }

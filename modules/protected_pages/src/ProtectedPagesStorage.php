@@ -131,6 +131,19 @@ class ProtectedPagesStorage {
    */
   public function loadAllProtectedPages() {
     $results = $this->connection->select('protected_pages', 'p')
+      ->fields('p')
+      ->orderBy('p.pid', 'DESC')
+      ->execute()
+      ->fetchAll();
+
+    return $results;
+  }
+
+  /**
+   * Lists all protected pages records from database.
+   */
+  public function listAllProtectedPages() {
+    $results = $this->connection->select('protected_pages', 'p')
       ->extend('Drupal\Core\Database\Query\PagerSelectExtender')
       ->fields('p')
       ->orderBy('p.pid', 'DESC')

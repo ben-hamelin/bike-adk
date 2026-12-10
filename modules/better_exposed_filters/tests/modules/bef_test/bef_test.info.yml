@@ -10,7 +10,7 @@ dependencies:
   - drupal:user
   - drupal:path
 
-# Information added by Drupal.org packaging script on 2024-05-22
-version: '6.0.6'
+# Information added by Drupal.org packaging script on 2026-10-09
+version: '7.2.0'
 project: 'better_exposed_filters'
-datestamp: 1716397543
+datestamp: 1791536369

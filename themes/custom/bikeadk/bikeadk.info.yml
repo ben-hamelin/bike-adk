@@ -19,5 +19,3 @@ regions:
   sponsors: 'Sponsors'
   footer: 'Footer'
 
-libraries-override:
-  core/modernizr: false

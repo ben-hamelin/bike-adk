@@ -30,7 +30,7 @@ class UploadedFile extends BaseUploadedFile
         $error = $psrUploadedFile->getError();
         $path = '';
 
-        if (\UPLOAD_ERR_NO_FILE !== $error) {
+        if (\UPLOAD_ERR_OK === $error) {
             $path = $psrUploadedFile->getStream()->getMetadata('uri') ?? '';
 
             if ($this->test = !\is_string($path) || !is_uploaded_file($path)) {
@@ -62,7 +62,7 @@ class UploadedFile extends BaseUploadedFile
             throw new FileException(\sprintf('Could not move the file "%s" to "%s" (%s).', $this->getPathname(), $target, $e->getMessage()), 0, $e);
         }
 
-        @chmod($target, 0666 & ~umask());
+        @chmod($target, 0o666 & ~umask());
 
         return $target;
     }

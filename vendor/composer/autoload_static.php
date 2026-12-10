@@ -25,6 +25,7 @@ class ComposerStaticInit50f050d95d844f5d535fe584088af040
         'f844ccf1d25df8663951193c3fc307c8' => __DIR__ . '/..' . '/twig/twig/src/Resources/string_loader.php',
         'def43f6c87e4f8dfd0c9e1b1bab14fe8' => __DIR__ . '/..' . '/symfony/polyfill-iconv/bootstrap.php',
         '2f69d3914119f042cca9e44442d5ce95' => __DIR__ . '/../..' . '/core/includes/bootstrap.inc',
+        '38a4a83ee9437fa4c0c7a481bbf0d2a0' => __DIR__ . '/../..' . '/core/includes/guzzle_file_cookie_jar_shim.php',
         '23c18046f52bef3eea034657bafda50f' => __DIR__ . '/..' . '/symfony/polyfill-php81/bootstrap.php',
         '9b38cf48e83f5d8f60375221cd213eee' => __DIR__ . '/..' . '/phpstan/phpstan/bootstrap.php',
         '801c31d8ed748cfa537fa45402288c95' => __DIR__ . '/..' . '/psy/psysh/src/functions.php',
@@ -113,6 +114,7 @@ class ComposerStaticInit50f050d95d844f5d535fe584088af040
         array (
             'Masterminds\\' => 12,
             'Mailchimp\\http\\' => 15,
+            'Mailchimp\\Tests\\' => 16,
             'Mailchimp\\' => 10,
         ),
         'L' =>
@@ -134,6 +136,7 @@ class ComposerStaticInit50f050d95d844f5d535fe584088af040
         'D' =>
         array (
             'Drush\\' => 6,
+            'Drupal\\rat\\' => 11,
             'Drupal\\Core\\' => 12,
             'Drupal\\Composer\\Plugin\\VendorHardening\\' => 39,
             'Drupal\\Composer\\Plugin\\Scaffold\\' => 32,
@@ -376,6 +379,10 @@ class ComposerStaticInit50f050d95d844f5d535fe584088af040
         array (
             0 => __DIR__ . '/..' . '/thinkshout/mailchimp-api-php/src/http',
         ),
+        'Mailchimp\\Tests\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/thinkshout/mailchimp-api-php/tests/src',
+        ),
         'Mailchimp\\' =>
         array (
             0 => __DIR__ . '/..' . '/thinkshout/mailchimp-api-php/src',
@@ -411,6 +418,10 @@ class ComposerStaticInit50f050d95d844f5d535fe584088af040
         'Drush\\' =>
         array (
             0 => __DIR__ . '/..' . '/drush/drush/src',
+        ),
+        'Drupal\\rat\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/drupal/rat/src',
         ),
         'Drupal\\Core\\' =>
         array (

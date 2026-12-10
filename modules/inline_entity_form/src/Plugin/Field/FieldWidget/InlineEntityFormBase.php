@@ -112,7 +112,7 @@ abstract class InlineEntityFormBase extends WidgetBase implements ContainerFacto
   /**
    * {@inheritdoc}
    */
-  public function __sleep() {
+  public function __sleep(): array {
     $keys = array_diff(parent::__sleep(), ['inlineFormHandler']);
     return $keys;
   }
@@ -120,7 +120,7 @@ abstract class InlineEntityFormBase extends WidgetBase implements ContainerFacto
   /**
    * {@inheritdoc}
    */
-  public function __wakeup() {
+  public function __wakeup(): void {
     parent::__wakeup();
     $this->createInlineFormHandler();
   }
@@ -325,10 +325,14 @@ abstract class InlineEntityFormBase extends WidgetBase implements ContainerFacto
   }
 
   /**
-   * Gets the entity type managed by this handler.
+   * Retrieves the labels for the entity type.
    *
-   * @return \Drupal\Core\Entity\EntityTypeInterface
-   *   The entity type.
+   * If the admin has specified custom labels, it returns them. Otherwise, it
+   * delegates to the inline form handler to retrieve the entity type labels.
+   *
+   * @return array
+   *   An associative array, keyed by 'singular' and 'plural', where the values
+   *   are the corresponding entity type labels.
    */
   protected function getEntityTypeLabels() {
     // The admin has specified the exact labels that should be used.
@@ -474,6 +478,7 @@ abstract class InlineEntityFormBase extends WidgetBase implements ContainerFacto
     if (\Drupal::hasService('content_translation.manager') && TranslationHelper::isTranslating($form_state)) {
       // @phpstan-ignore-next-line
       $translation_manager = \Drupal::service('content_translation.manager');
+      //phpcs:enable
       $target_type = $this->getFieldSetting('target_type');
       foreach ($this->getTargetBundles() as $bundle) {
         if ($translation_manager->isEnabled($target_type, $bundle)) {

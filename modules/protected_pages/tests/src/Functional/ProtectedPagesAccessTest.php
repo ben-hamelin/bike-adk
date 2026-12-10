@@ -262,4 +262,40 @@ class ProtectedPagesAccessTest extends BrowserTestBase {
     $this->drupalLogout();
   }
 
+  /**
+   * Tests wildcard protection when the matching entry is past page one.
+   */
+  public function testWildcardPathProtectionAfterTwentyEntries() {
+    // Insert the wildcard first so that it falls after the 20 newer records in
+    // the administrative listing, which is ordered by descending ID.
+    $wildcard_pid = $this->protectedPagesStorage->insertProtectedPage([
+      'path' => '/content/*',
+      'password' => bin2hex(random_bytes(9)),
+      'title' => 'Wildcard protected path beyond the first page',
+    ]);
+
+    for ($i = 1; $i <= 20; $i++) {
+      $this->protectedPagesStorage->insertProtectedPage([
+        'path' => "/unrelated-path-$i",
+        'password' => bin2hex(random_bytes(9)),
+        'title' => "Unrelated protected path $i",
+      ]);
+    }
+
+    $this->drupalLogin($this->user);
+    $this->drupalGet('/content/page1');
+
+    $this->assertSession()->statusCodeEquals(200);
+    // Omit '/web' locally; GitLab CI still needs it due to core path handling.
+    // @todo Remove '/web' when CI no longer adds it to destinations.
+    $this->assertSession()->addressEquals(
+      Url::fromUri('internal:/protected-page', [
+        'query' => [
+          'destination' => '/web/content/page1',
+          'protected_page' => $wildcard_pid,
+        ],
+      ])
+    );
+  }
+
 }

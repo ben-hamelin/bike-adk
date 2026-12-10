@@ -2,8 +2,12 @@
 
 namespace mglaman\PHPStanDrupal\Type;
 
+use mglaman\PHPStanDrupal\Drupal\ContainerParameterMap;
+use mglaman\PHPStanDrupal\Drupal\ContainerParameterResultCacheValueExtension;
 use mglaman\PHPStanDrupal\Drupal\ServiceMap;
+use mglaman\PHPStanDrupal\Drupal\ServiceResultCacheValueExtension;
 use PhpParser\Node\Expr\MethodCall;
+use PHPStan\Analyser\DependencyTracker;
 use PHPStan\Analyser\Scope;
 use PHPStan\Reflection\MethodReflection;
 use PHPStan\Reflection\ParametersAcceptorSelector;
@@ -22,6 +26,7 @@ class ContainerDynamicReturnTypeExtension implements DynamicMethodReturnTypeExte
 
     public function __construct(
         private ServiceMap $serviceMap,
+        private ContainerParameterMap $parameterMap,
         private bool $containerHasAlwaysTrue,
     ) {
     }
@@ -33,9 +38,12 @@ class ContainerDynamicReturnTypeExtension implements DynamicMethodReturnTypeExte
 
     public function isMethodSupported(MethodReflection $methodReflection): bool
     {
-        return in_array($methodReflection->getName(), ['get', 'has'], true);
+        return in_array($methodReflection->getName(), ['get', 'has', 'getParameter'], true);
     }
 
+    /**
+     * @param Scope&DependencyTracker $scope
+     */
     public function getTypeFromMethodCall(
         MethodReflection $methodReflection,
         MethodCall $methodCall,
@@ -59,12 +67,19 @@ class ContainerDynamicReturnTypeExtension implements DynamicMethodReturnTypeExte
 
             foreach ($argType->getConstantStrings() as $constantStringType) {
                 $serviceId = $constantStringType->getValue();
+                $scope->trackValueDependency(ServiceResultCacheValueExtension::class, $serviceId);
                 $service = $this->serviceMap->getService($serviceId);
                 if (!$this->containerHasAlwaysTrue && $service !== null) {
                     $types[] = new BooleanType();
                 } else {
                     $types[] = new ConstantBooleanType($service !== null);
                 }
+            }
+
+            // A dynamic service ID has no constant strings; unioning zero
+            // types would produce `never`.
+            if ($types === []) {
+                return $returnType;
             }
 
             return TypeCombinator::union(...$types);
@@ -89,10 +104,38 @@ class ContainerDynamicReturnTypeExtension implements DynamicMethodReturnTypeExte
 
             $argType = $scope->getType($args[0]->value);
 
-            foreach ($argType->getConstantStrings() as $constantStringType) {
+            $constantStrings = $argType->getConstantStrings();
+            foreach ($constantStrings as $constantStringType) {
                 $serviceId = $constantStringType->getValue();
+                $scope->trackValueDependency(ServiceResultCacheValueExtension::class, $serviceId);
                 $service = $this->serviceMap->getService($serviceId);
                 $types[] = $service !== null ? $service->getType() : $returnType;
+            }
+
+            // A dynamic service ID has no constant strings; fall back to the
+            // declared return type so the union cannot collapse to `never`,
+            // while keeping any null added for NULL_ON_INVALID_REFERENCE.
+            if ($constantStrings === []) {
+                $types[] = $returnType;
+            }
+
+            return TypeCombinator::union(...$types);
+        } elseif ($methodName === 'getParameter') {
+            $args = $methodCall->getArgs();
+            if (count($args) === 0) {
+                return $returnType;
+            }
+
+            $constantStrings = $scope->getType($args[0]->value)->getConstantStrings();
+            if ($constantStrings === []) {
+                return $returnType;
+            }
+
+            $types = [];
+            foreach ($constantStrings as $constantStringType) {
+                $name = $constantStringType->getValue();
+                $scope->trackValueDependency(ContainerParameterResultCacheValueExtension::class, $name);
+                $types[] = $this->parameterMap->getType($name) ?? $returnType;
             }
 
             return TypeCombinator::union(...$types);

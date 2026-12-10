@@ -90,7 +90,7 @@ class ProtectedPagesSettingForm extends ConfigFormBase {
   }
 
   /**
-   * Form element validation handler to validate session expire time value..
+   * Form element validation handler to validate session expire time value.
    */
   public function protectedPagesValidateIntegerPositive($element, FormStateInterface $form_state) {
     $value = $element['#value'];

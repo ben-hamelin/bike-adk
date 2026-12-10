@@ -5,7 +5,7 @@ namespace Drupal\protected_pages\Form;
 use Drupal\Component\Utility\Html;
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Core\Messenger\Messenger;
+use Drupal\Core\Messenger\MessengerInterface;
 use Drupal\Core\Password\PasswordInterface;
 use Drupal\Core\Path\PathValidatorInterface;
 use Drupal\path_alias\AliasManagerInterface;
@@ -41,7 +41,7 @@ class ProtectedPagesEditForm extends FormBase {
   /**
    * Provides messenger service.
    *
-   * @var \Drupal\Core\Messenger\Messenger
+   * @var \Drupal\Core\Messenger\MessengerInterface
    */
   protected $messenger;
 
@@ -61,12 +61,12 @@ class ProtectedPagesEditForm extends FormBase {
    *   The password hashing service.
    * @param \Drupal\protected_pages\ProtectedPagesStorage $protectedPagesStorage
    *   The protected pages storage.
-   * @param \Drupal\Core\Messenger\Messenger $messenger
+   * @param \Drupal\Core\Messenger\MessengerInterface $messenger
    *   The messenger service.
    * @param \Drupal\path_alias\AliasManager $aliasManager
    *   The path alias manager service.
    */
-  public function __construct(PathValidatorInterface $path_validator, PasswordInterface $password, ProtectedPagesStorage $protectedPagesStorage, Messenger $messenger, AliasManagerInterface $aliasManager) {
+  public function __construct(PathValidatorInterface $path_validator, PasswordInterface $password, ProtectedPagesStorage $protectedPagesStorage, MessengerInterface $messenger, AliasManagerInterface $aliasManager) {
     $this->pathValidator = $path_validator;
     $this->password = $password;
     $this->protectedPagesStorage = $protectedPagesStorage;

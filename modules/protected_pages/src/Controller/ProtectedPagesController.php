@@ -69,7 +69,7 @@ class ProtectedPagesController extends ControllerBase {
       $this->t('Operations'),
     ];
     $count = 1;
-    $result = $this->protectedPagesStorage->loadAllProtectedPages();
+    $result = $this->protectedPagesStorage->listAllProtectedPages();
     foreach ($result as $page) {
       $operation_drop_button = [
         [

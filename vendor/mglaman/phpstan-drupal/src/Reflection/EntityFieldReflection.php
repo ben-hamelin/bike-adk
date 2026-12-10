@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 
 namespace mglaman\PHPStanDrupal\Reflection;
 
@@ -8,7 +8,6 @@ use Drupal\Core\Entity\EntityInterface;
 use Drupal\Core\Field\FieldItemListInterface;
 use PHPStan\Reflection\ClassReflection;
 use PHPStan\Reflection\PropertyReflection;
-use PHPStan\Reflection\ReflectionProvider;
 use PHPStan\TrinaryLogic;
 use PHPStan\Type\MixedType;
 use PHPStan\Type\ObjectType;
@@ -22,19 +21,10 @@ use PHPStan\Type\Type;
 class EntityFieldReflection implements PropertyReflection
 {
 
-  /** @var ClassReflection */
-    private $declaringClass;
-
-  /** @var string */
-    private $propertyName;
-
-    private ReflectionProvider $reflectionProvider;
-
-    public function __construct(ClassReflection $declaringClass, string $propertyName, ReflectionProvider $reflectionProvider)
-    {
-        $this->declaringClass = $declaringClass;
-        $this->propertyName = $propertyName;
-        $this->reflectionProvider = $reflectionProvider;
+    public function __construct(
+        private readonly ClassReflection $declaringClass,
+        private readonly string $propertyName
+    ) {
     }
 
     public function getReadableType(): Type
@@ -60,12 +50,12 @@ class EntityFieldReflection implements PropertyReflection
 
     private function isContentEntityType(): bool
     {
-        return $this->declaringClass->isSubclassOfClass($this->reflectionProvider->getClass(ContentEntityInterface::class));
+        return $this->declaringClass->is(ContentEntityInterface::class);
     }
 
     private function isConfigEntityType(): bool
     {
-        return $this->declaringClass->isSubclassOfClass($this->reflectionProvider->getClass(ConfigEntityInterface::class));
+        return $this->declaringClass->is(ConfigEntityInterface::class);
     }
 
     public function getWritableType(): Type
@@ -81,18 +71,14 @@ class EntityFieldReflection implements PropertyReflection
             return new ObjectType($objectType);
         }
 
-        // @todo Drupal allows $entity->field_myfield = 'string'; does this break that?
-        if ($this->isContentEntityType()) {
-            // Assume the property is a field.
-            return new ObjectType(FieldItemListInterface::class);
-        }
-
+        // ContentEntityBase::__set() passes the value to the field's
+        // setValue(), so $entity->field_myfield = 'string' is valid.
         return new MixedType();
     }
 
     public function canChangeTypeAfterAssignment(): bool
     {
-        return true;
+        return $this->propertyName === 'original' || !$this->isContentEntityType();
     }
 
     public function getDeclaringClass(): ClassReflection
