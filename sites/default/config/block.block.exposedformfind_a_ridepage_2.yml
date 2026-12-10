@@ -2,8 +2,11 @@ uuid: 2f45fd8e-8140-4ec1-84ef-3b24de103033
 langcode: en
 status: false
 dependencies:
+  config:
+    - views.view.find_a_ride
   module:
     - system
+    - views
   theme:
     - bikeadk
 id: exposedformfind_a_ridepage_2

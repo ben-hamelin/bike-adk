@@ -13,11 +13,8 @@ settings:
     items:
       - bold
       - italic
-      - strikethrough
-      - superscript
-      - subscript
-      - removeFormat
       - '|'
+      - drupalMedia
       - link
       - '|'
       - bulletedList
@@ -32,6 +29,10 @@ settings:
       - codeBlock
       - '|'
       - sourceEditing
+      - strikethrough
+      - superscript
+      - subscript
+      - removeFormat
   plugins:
     ckeditor5_codeBlock:
       languages:
@@ -93,11 +94,13 @@ settings:
       multiBlock: true
     ckeditor5_sourceEditing:
       allowed_tags: {  }
+    media_media:
+      allow_view_mode_override: false
 image_upload:
   status: true
   scheme: public
   directory: inline-images
-  max_size: ''
+  max_size: null
   max_dimensions:
-    width: 0
-    height: 0
+    width: null
+    height: null

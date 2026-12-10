@@ -7,7 +7,7 @@ dependencies:
 id: by_title
 label: 'By Title'
 type: 'canonical_entities:node'
-pattern: '[node:title]'
+pattern: '/[node:title]'
 selection_criteria:
   e80e9ebd-c6f8-435d-bbb2-c5ad54d7b9a0:
     id: 'entity_bundle:node'

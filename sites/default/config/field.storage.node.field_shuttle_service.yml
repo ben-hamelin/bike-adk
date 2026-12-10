@@ -4,13 +4,7 @@ status: true
 dependencies:
   module:
     - node
-    - sfds
     - text
-third_party_settings:
-  sfds:
-    enabled: false
-    mode: bundle
-    bundle: blog
 id: node.field_shuttle_service
 field_name: field_shuttle_service
 entity_type: node

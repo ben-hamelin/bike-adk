@@ -6,12 +6,6 @@ dependencies:
     - entity_reference_revisions
     - node
     - paragraphs
-    - sfds
-third_party_settings:
-  sfds:
-    enabled: true
-    mode: bundle
-    bundle: blog
 id: node.field_panels
 field_name: field_panels
 entity_type: node

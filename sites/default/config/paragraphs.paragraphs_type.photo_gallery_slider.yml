@@ -1,0 +1,10 @@
+uuid: 426fc73b-8f94-4dca-8c65-700c7d87222f
+langcode: en
+status: true
+dependencies: {  }
+id: photo_gallery_slider
+label: 'Photo Gallery Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -4,14 +4,10 @@ status: true
 dependencies:
   config:
     - field.storage.node.field_event_schedule
+    - filter.format.basic_html
     - node.type.signature_events
   module:
-    - allowed_formats
     - text
-third_party_settings:
-  allowed_formats:
-    allowed_formats:
-      - basic_html
 id: node.signature_events.field_event_schedule
 field_name: field_event_schedule
 entity_type: node
@@ -22,5 +18,7 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings:
+  allowed_formats:
+    - basic_html
 field_type: text_long

@@ -12,8 +12,8 @@ dependencies:
     - 'taxonomy_term:blog_tags:763f9b36-83fc-4b41-81fc-42010639588b'
   module:
     - better_exposed_filters
-    - image
     - node
+    - svg_image
     - taxonomy
     - text
     - user
@@ -283,6 +283,7 @@ display:
             offset: false
             offset_label: Offset
           quantity: 9
+          pagination_heading_level: h4
       exposed_form:
         type: bef
         options:

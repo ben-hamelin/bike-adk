@@ -25,7 +25,7 @@ function isSecure() {
 */
 
 // Redirect the no access items to the root.
-if (0 === strpos($_SERVER['REQUEST_URI'], '/no-full-display')) {
+if (0 === strpos(($_SERVER['REQUEST_URI'] ?? ''), '/no-full-display')) {
   header('HTTP/1.0 301 Moved Permanently');
   header('Location: /');
   exit();

@@ -17,12 +17,13 @@ provider: null
 plugin: webform_block
 settings:
   id: webform_block
-  label: Webform
+  label: 'Webform - contact'
   label_display: '0'
   provider: webform
   webform_id: contact
   default_data: ''
   redirect: false
+  lazy: false
 visibility:
   request_path:
     id: request_path

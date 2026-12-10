@@ -1,5 +1,6 @@
 _core:
   default_config_hash: x8k6uOqmSHPqpp71jYGxHF3_SAs3U-Pha3YCntQIhPU
+langcode: en
 api_key: 897942b776354ea5787a2e133b046889-us4
 api_timeout: 10
 cron: false

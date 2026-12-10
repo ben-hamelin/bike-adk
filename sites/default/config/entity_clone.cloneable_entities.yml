@@ -42,3 +42,7 @@ cloneable_entities:
   - entity_form_display
   - entity_view_display
   - date_format
+  - media
+  - media_type
+  - media_bulk_config
+  - unmanaged_files

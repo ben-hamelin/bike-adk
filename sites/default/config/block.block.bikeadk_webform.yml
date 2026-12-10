@@ -1,0 +1,31 @@
+uuid: 8cad9fe5-034a-43ea-b6c2-f3233c83e1ea
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.wholesale_order_form
+  module:
+    - system
+    - webform
+  theme:
+    - bikeadk
+id: bikeadk_webform
+theme: bikeadk
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Webform - Wholesale order'
+  label_display: '0'
+  provider: webform
+  webform_id: wholesale_order_form
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /wholesale-order-form

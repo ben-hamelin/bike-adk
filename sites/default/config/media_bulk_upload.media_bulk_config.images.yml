@@ -1,0 +1,16 @@
+uuid: 36f91992-c410-4bc8-b991-026a9483f0aa
+langcode: en
+status: true
+dependencies: {  }
+id: images
+label: Images
+media_types:
+  image: image
+  audio: 0
+  document: 0
+  remote_video: 0
+  video: 0
+form_mode: ''
+upload_location: 'public://tmp'
+show_alt: null
+show_title: null

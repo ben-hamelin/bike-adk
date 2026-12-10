@@ -8,7 +8,8 @@ dependencies:
   module:
     - file
     - filter
-    - honeypot
+    - media
+    - protected_pages
     - search
     - shortcut
     - system
@@ -21,9 +22,9 @@ is_admin: false
 permissions:
   - 'access content'
   - 'access shortcuts'
-  - 'administer honeypot'
-  - 'bypass honeypot protection'
+  - 'administer protected pages configuration'
   - 'delete own files'
   - 'search content'
   - 'use text format basic_html'
   - 'use text format iframe_embed'
+  - 'view media'

@@ -21,13 +21,13 @@ dependencies:
     - field.field.node.signature_events.field_sub_heading
     - field.field.node.signature_events.field_tags
     - field.field.node.signature_events.field_tracking_scripts
-    - image.style.1440x1000
+    - image.style.600x400
     - node.type.signature_events
   module:
     - datetime
     - entity_reference_revisions
-    - image
     - link
+    - svg_image
     - text
     - user
 id: node.signature_events.default
@@ -75,6 +75,10 @@ content:
       image_style: medium
       image_loading:
         attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
     third_party_settings: {  }
     weight: 18
     region: content
@@ -102,6 +106,10 @@ content:
       image_style: 1440x1000
       image_loading:
         attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
     third_party_settings: {  }
     weight: 15
     region: content
@@ -110,9 +118,13 @@ content:
     label: hidden
     settings:
       image_link: ''
-      image_style: 1440x1000
+      image_style: 600x400
       image_loading:
         attribute: lazy
+      svg_attributes:
+        width: null
+        height: null
+      svg_render_as_image: true
     third_party_settings: {  }
     weight: 16
     region: content

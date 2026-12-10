@@ -1,0 +1,982 @@
+uuid: 5dc508d5-f0a0-4304-bf60-783a20151b30
+langcode: en
+status: open
+dependencies: {  }
+weight: 0
+open: null
+close: null
+uid: 1
+template: false
+archive: false
+id: wholesale_order_form
+title: 'Wholesale Order Form'
+description: ''
+categories: {  }
+elements: |-
+  markup_intro:
+    '#type': webform_markup
+    '#markup': '<h2>2026 BIKE ADIRONDACKS WHOLESALE ORDER FORM</h2><p>Enter each product variation and total you need below. Use the "Add More" or "+" buttons to add rows for each unique product combination you want to order. Use the "-" button to remove a row. You can add as many rows for each product as you need to cover your order. Once completed, BikeADK will send you a formal estimate for approval before order is finalized.&nbsp;</p><p class="p1"><em><strong>NOTE:</strong> Volume is the total order of an item, regardless of fit, color or size.&nbsp;</em></p>'
+  enter_product_information:
+    '#type': webform_wizard_page
+    '#title': 'Enter Product Information'
+    '#next_button_label': Next
+    main_product_container:
+      '#type': container
+      jerseys:
+        '#type': fieldset
+        '#title': Jerseys
+        container:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_01:
+            '#type': webform_markup
+            '#markup': '<h3>Roadie Jersey (Men)</h3>'
+          processed_text:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_back.png" data-entity-uuid="50bffbf7-147b-4621-8ac3-180aa8d29411" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_front.png" data-entity-uuid="c844ee04-687b-4d31-a458-9479d082b51d" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_left.png" data-entity-uuid="c66467b5-4439-4b51-adab-52a00c8fa00d" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_right.png" data-entity-uuid="f4bb4a90-38c2-4d94-b85f-7a4d273a0c79" data-entity-type="file" width="1230" height="1230"></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_back.png" data-entity-uuid="50bffbf7-147b-4621-8ac3-180aa8d29411" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_front.png" data-entity-uuid="c844ee04-687b-4d31-a458-9479d082b51d" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_left.png" data-entity-uuid="c66467b5-4439-4b51-adab-52a00c8fa00d" data-entity-type="file" width="1230" height="1230"></div><div class="swiper-slide"><img src="/sites/default/files/inline-images/SS_Green_Spread_right.png" data-entity-uuid="f4bb4a90-38c2-4d94-b85f-7a4d273a0c79" data-entity-type="file" width="1230" height="1230"></div></div></div><p>Inspired by the forever wild landscape of the Adirondacks and produced by the pros at Primal these 2026 limited edition products are made with the highest quality materials in the business. <a href="https://bikeadirondacks.square.site/product/roadie-jersey-men-s/6RB2CYXUM6TXRMLDYTEJ2DN2">Complete Product Info</a>.<br><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;"><strong>MSRP:</strong> $80/SS</span></p>'
+            '#format': full_html
+          roadie_jersey:
+            '#type': webform_custom_composite
+            '#title': "Roadie Jersey - Men's"
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add more Roadies!'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  xs: XS
+                  sm: SM
+                  md: MD
+                  lg: LG
+                  xl: XL
+                  2xl: 2X
+                  3xl: 3X
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': '<p style="text-align:justify;"><strong>Price/Units (SS)</strong><br><span style="font-size:11.0pt;">0-24:&nbsp;$58</span><br><span style="font-size:11.0pt;">25-49:&nbsp;$55</span><br><span style="font-size:11.0pt;">50-99:&nbsp;$52</span><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">100+:&nbsp;$48</span><br><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">'
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_14:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_15:
+            '#type': webform_markup
+            '#markup': '<h3>Roadie Jersey (Women)</h3>'
+          processed_text_14:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="46c8da40-de51-4dd5-a4b3-ad59f24872ae">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="c1b372b6-8c6f-4d89-b33a-5a095b626336">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="958390a1-46e3-4baa-b92e-52a3fd5de2fb">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="8aa0b380-234f-4e20-a032-3535da4caccf">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="46c8da40-de51-4dd5-a4b3-ad59f24872ae">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="c1b372b6-8c6f-4d89-b33a-5a095b626336">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="958390a1-46e3-4baa-b92e-52a3fd5de2fb">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="8aa0b380-234f-4e20-a032-3535da4caccf">&nbsp;</drupal-media></div></div></div><p>Inspired by the forever wild landscape of the Adirondacks and produced by the pros at Primal these 2026 limited edition products are made with the highest quality materials in the business. <a href="https://bikeadirondacks.square.site/product/roadie-jersey-women-s/D6VBB7VSXFUNLUSIWJ56JDMS">Complete Product Info</a>.<br><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;"><strong>MSRP:</strong> $80/SS</span></p>'
+            '#format': full_html
+          roadie_jersey_women_s:
+            '#type': webform_custom_composite
+            '#title': "Roadie Jersey - Women's"
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add more Roadies!'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  xs: XS
+                  sm: SM
+                  md: MD
+                  lg: LG
+                  xl: XL
+                  2xl: 2X
+                  3xl: 3X
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': '<p style="text-align:justify;"><strong>Price/Units (SS)</strong><br><span style="font-size:11.0pt;">0-24:&nbsp;$58</span><br><span style="font-size:11.0pt;">25-49:&nbsp;$55</span><br><span style="font-size:11.0pt;">50-99:&nbsp;$52</span><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">100+:&nbsp;$48</span><br><br><span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">'
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_01:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_02:
+            '#type': webform_markup
+            '#markup': '<h3>MTB Jersey (Women)</h3>'
+          processed_text_01:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="8a7231ea-1003-4658-8c86-37fd9ce97e5a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="f753cf30-d923-4c10-ad1e-ad00b9e97ba1">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e5e71e12-52f9-4ec9-bc12-aa562fa095e2">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="5318449c-9000-4684-9f56-4a201b25814b">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="8a7231ea-1003-4658-8c86-37fd9ce97e5a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="f753cf30-d923-4c10-ad1e-ad00b9e97ba1">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e5e71e12-52f9-4ec9-bc12-aa562fa095e2">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="5318449c-9000-4684-9f56-4a201b25814b">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>Artfully drawn by Dan Cash Designs of Lake Placid and featuring the Barkeater Trails Alliance logo on the left sleeve, this loose fitting Primal Illex jersey is constructed with durable Q3 lite fabric that provides a high-caliber sweat wicking experience to keep you cool and dry. <a href="https://bikeadirondacks.square.site/product/MTB-Jersey/E4CET4HTEOSDNFLKT4ZVKHLK">Complete Product Details</a></p><p><strong>MSRP:</strong> $80<br>&nbsp;</p></div>'
+            '#format': full_html
+          mtb_jersey:
+            '#type': webform_custom_composite
+            '#title': "MTB (Women's)"
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'More MTB please'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  xs: XS
+                  sm: SM
+                  md: MD
+                  lg: LG
+                  xl: XL
+                  2xl: 2X
+                  3xl: 3X
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |2-
+                   <p>
+                          <strong>Price/Units</strong><br>
+                          <span style="font-size:11.0pt;">0-24:&nbsp;$58</span><br>
+                          <span style="font-size:11.0pt;">25-49:&nbsp;$55</span><br>
+                          <span style="font-size:11.0pt;">50-99:&nbsp;$52</span><br>
+                          <span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">100+:&nbsp;$48</span><br>
+                      </p>
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_15:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_16:
+            '#type': webform_markup
+            '#markup': '<h3>MTB Jersey (Men)</h3>'
+          processed_text_15:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="9815d6cb-e260-464d-93df-1188f8a0dc40">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="eb988ee5-152a-43c7-8255-0d59ab69890a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="b7982aca-6c86-4bb2-ab56-93d367a5f2f4">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="23c1e99b-7c75-45bc-9b37-8a50b5a8b4dc">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="9815d6cb-e260-464d-93df-1188f8a0dc40">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="eb988ee5-152a-43c7-8255-0d59ab69890a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="b7982aca-6c86-4bb2-ab56-93d367a5f2f4">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="23c1e99b-7c75-45bc-9b37-8a50b5a8b4dc">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>Artfully drawn by Dan Cash Designs of Lake Placid and featuring the Barkeater Trails Alliance logo on the left sleeve, this loose fitting Primal Illex jersey is constructed with durable Q3 lite fabric that provides a high-caliber sweat wicking experience to keep you cool and dry. <a href="https://bikeadirondacks.square.site/product/mtb-jersey-men-s/ZVOYPGF3IG4ZLRLOVQPUCHSB">Complete Product Details</a></p><p><strong>MSRP:</strong> $80<br>&nbsp;</p></div>'
+            '#format': full_html
+          mtb_men:
+            '#type': webform_custom_composite
+            '#title': "MTB (Men's)"
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'More MTB please'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  xs: XS
+                  sm: SM
+                  md: MD
+                  lg: LG
+                  xl: XL
+                  2xl: 2X
+                  3xl: 3X
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |2-
+                   <p>
+                          <strong>Price/Units</strong><br>
+                          <span style="font-size:11.0pt;">0-24:&nbsp;$58</span><br>
+                          <span style="font-size:11.0pt;">25-49:&nbsp;$55</span><br>
+                          <span style="font-size:11.0pt;">50-99:&nbsp;$52</span><br>
+                          <span style="font-family:&quot;Calibri&quot;,sans-serif;font-size:11.0pt;">100+:&nbsp;$48</span><br>
+                      </p>
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+      t_shirts:
+        '#type': fieldset
+        '#title': T-Shirts
+        container_02:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_03:
+            '#type': webform_markup
+            '#markup': '<h3>Bikes Make Me Happy Tee</h3>'
+          processed_text_02:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="d23deba8-0968-44b0-8111-ea82f11fc758">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e15afd2c-8e9b-47e9-a085-306b488afa49">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="d23deba8-0968-44b0-8111-ea82f11fc758">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e15afd2c-8e9b-47e9-a085-306b488afa49">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>Facts are facts, bikes make you happy. So will this super soft tee featuring this custom designed BMMH graphic on the front and the classic BikeADK brand on the back.</p><p><strong>MSRP:</strong> $25<br><strong>Features:</strong>&nbsp;Side-seamed. Classic fit. Shoulder taping.<br><strong>Materials:</strong>&nbsp;100% Airlume combed and ring-spun cotton, 32 singles, 4.2 oz.&nbsp;</p></div>'
+            '#format': full_html
+          t_grit_gravel:
+            '#type': webform_custom_composite
+            '#title': 'Bikes Make Me Happy Tee'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Make more Happy'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  asphalt: Asphalt
+                  evergreen: Evergreen
+                '#title': Color
+              size:
+                '#type': select
+                '#options':
+                  sm: S
+                  md: M
+                  lg: L
+                  xl: XL
+                  2xl: 2XL
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15<br>
+                  50-99: $13<br>
+                  100+: $11
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_04:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_05:
+            '#type': webform_markup
+            '#markup': '<h3>BikeADK Logo</h3>'
+          processed_text_04:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="d40b5d97-5611-48e4-913c-db9859874222">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="493edfc9-9982-442c-8c65-0cc86a9c9469">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="b2ae8bb9-cea3-43ad-ac62-5da20120a225">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="764c8abd-8374-4517-bc46-9459d1cf50b5">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="d40b5d97-5611-48e4-913c-db9859874222">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="493edfc9-9982-442c-8c65-0cc86a9c9469">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="b2ae8bb9-cea3-43ad-ac62-5da20120a225">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="764c8abd-8374-4517-bc46-9459d1cf50b5">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>This ultra soft tee features the classic BikeADK logo on the front and a relaxed logo twist on the back.<br><br><strong>MSRP:</strong> $25<br><strong>Features:&nbsp;</strong>Side-seamed. Classic fit. Shoulder taping.<br><strong>Materials:</strong>&nbsp;100% Airlume combed and ring-spun cotton, 32 singles, 4.2 oz.&nbsp;</p></div>'
+            '#format': full_html
+          bikeadk_logo:
+            '#type': webform_custom_composite
+            '#title': 'BikeADK Logo'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add another'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  orchid: Orchid
+                  slate: Slate
+                '#title': Color
+              size:
+                '#type': select
+                '#options':
+                  sm: S
+                  md: M
+                  lg: L
+                  xl: XL
+                  2xl: 2XL
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15<br>
+                  50-99: $13
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_06:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_07:
+            '#type': webform_markup
+            '#markup': '<h3>Rail Trail</h3>'
+          processed_text_06:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e544a077-922a-4fc3-9041-3b993c5ba47a">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="e544a077-922a-4fc3-9041-3b993c5ba47a">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>We teamed up with Dan Cash Designs of Lake Placid to create this unique design celebrating the Adirondack Rail Trail and the work of <a style="box-sizing:border-box;color:var(--inline-link-color);cursor:pointer;" href="https://www.adirondackrailtrail.org/" target="_blank" rel="noreferrer noopener nofollow">Adirondack Rail Trail Association</a>, who helped make it happen. When finished, the 34-mile multi-use trail will connect Lake Placid, Saranac Lake and Tupper Lake. And best of all is we''re donating proceeds from the sales of this shirt to fund youth bicycling programs in communities along the corridor.<br><br><strong>MSRP:</strong> $25<br><strong>Features:</strong>&nbsp;Side-seamed. Classic fit. Shoulder taping.<br><strong>Materials:&nbsp;</strong>100% Airlume combed and ring-spun cotton, 32 singles, 4.2 oz.&nbsp;</p></div>'
+            '#format': full_html
+          rail_trail:
+            '#type': webform_custom_composite
+            '#title': 'Rail Trail'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add RT'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  sm: S
+                  md: M
+                  lg: L
+                  xl: XL
+                  2xl: 2XL
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15<br>
+                  50-99: $13
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+      hoodies:
+        '#type': fieldset
+        '#title': Sweatshirts/Hoodies
+        container_07:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_08:
+            '#type': webform_markup
+            '#markup': '<h3>Blue Line Crew</h3>'
+          processed_text_07:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="95038eb3-8d4a-49c2-baa4-bd37ec777805">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="4fc39604-e080-44ba-9931-d83f80840807">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="57050493-39a0-4ba6-abdb-b56b72b2de26">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="61856944-d767-4c6c-8cb5-2cdc8f027add">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="95038eb3-8d4a-49c2-baa4-bd37ec777805">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="4fc39604-e080-44ba-9931-d83f80840807">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="57050493-39a0-4ba6-abdb-b56b72b2de26">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="61856944-d767-4c6c-8cb5-2cdc8f027add">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>This super-soft combed ringspun blend feels like butter! A cool raglan style with a custom designed BikeADK twist, gives this midweight crewneck sweatshirt serious style points. <a href="https://bikeadirondacks.square.site/product/blue-line-crew/200">Complete Product Details</a><br><br><strong>MSRP:</strong> $55</p></div>'
+            '#format': full_html
+          grit_gravel_full_zip:
+            '#type': webform_custom_composite
+            '#title': 'Blue Line Crew'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add more Crews'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  blue_storm: 'Blue Storm'
+                  ash: Ash
+                '#title': Color
+              size:
+                '#type': select
+                '#options':
+                  sm: S
+                  md: M
+                  lg: L
+                  xl: XL
+                  2xl: 2XL
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $35<br>
+                  25-49: $33<br>
+                  50-99: $30
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_08:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_09:
+            '#type': webform_markup
+            '#markup': '<h3>Icon Hoodie</h3>'
+          processed_text_08:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="84b1c81f-cad3-4e8a-8e0f-6f99ac55650c">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="6c668251-0ccb-461b-8050-4b1d22cd16cc">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="5ed10979-5270-46ef-b7db-8aa0ee5b358e">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="c7bfb103-2131-4b84-8765-5c8b3f6abf68">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="84b1c81f-cad3-4e8a-8e0f-6f99ac55650c">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="6c668251-0ccb-461b-8050-4b1d22cd16cc">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="5ed10979-5270-46ef-b7db-8aa0ee5b358e">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="c7bfb103-2131-4b84-8765-5c8b3f6abf68">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>We dare you to find a softer pullover hoodie! This soft, midweight hoodie offers year-round casual style and convenience for your group! Crafted with a cotton/poly blend for comfort, it also features a white drawcord for contrast and a kangaroo pocket to keep hands warm or carry essentials. <a href="https://bikeadirondacks.square.site/product/icon-hoodie/6EX4UZIPPSI3LMDMETUODBCD">Complete Product Details</a><br><br><strong>MSRP:</strong> $60<br>&nbsp;</p></div>'
+            '#format': full_html
+          logo_hoodie_pullover:
+            '#type': webform_custom_composite
+            '#title': 'Icon Hoodie'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add hoodies'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  sand: Sand
+                  deep_heather: 'Deep Heather'
+                '#title': Color
+              size:
+                '#type': select
+                '#options':
+                  sm: S
+                  md: M
+                  lg: L
+                  xl: XL
+                  2xl: 2XL
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $40<br>
+                  25-49: $38<br>
+                  50-99: $35
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+      hats:
+        '#type': fieldset
+        '#title': Hats
+        container_09:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_10:
+            '#type': webform_markup
+            '#markup': '<h3>Carhartt Dad</h3>'
+          processed_text_09:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="beddb2bd-b61a-444d-82f0-bd566a8708cd">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="1348d803-1d73-401d-934a-6055501e7f31">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="776e41e0-057b-4e8a-a77e-a7ac231eaae8">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="beddb2bd-b61a-444d-82f0-bd566a8708cd">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="1348d803-1d73-401d-934a-6055501e7f31">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="776e41e0-057b-4e8a-a77e-a7ac231eaae8">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>No better way to say it. This is the classic dad hat with BikeADK style and Carhartt quality. Plus with its sweat-wicking, odor-fighting sweatband, this cap is ready to get to work.<br><br><strong>MSRP:</strong> $30<br><strong>Fabric: </strong>100% cotton washed canvas&nbsp;</p></div>'
+            '#format': full_html
+          carhartt_dad:
+            '#type': webform_custom_composite
+            '#title': 'Carhartt Dad'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add dad hats'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  navy: Navy
+                  gravel: Gravel
+                  brown: Brown
+                '#title': Color
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $25<br>
+                  25-49: $22
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_10:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_11:
+            '#type': webform_markup
+            '#markup': '<h3>Trucker - Bikes Make Me Happy</h3>'
+          processed_text_10:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="92ec80c4-bf5a-4193-b5a3-a55b969acb6a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="33ff943c-dba3-4fa0-a5c2-8fd319e58e4d">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="baae6cbe-1059-409a-8fd5-1103d465b903">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="92ec80c4-bf5a-4193-b5a3-a55b969acb6a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="33ff943c-dba3-4fa0-a5c2-8fd319e58e4d">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="baae6cbe-1059-409a-8fd5-1103d465b903">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>The Richardson Snapback Trucker Hat is a stylish hat that''s sure to please any group. It comes with a pre-curved, contrast-stitched visor, and has an adjustable snap back for easy one size fits all adjustment.<br><br><strong>MSRP:</strong> $30</p></div>'
+            '#format': full_html
+          camper_cap:
+            '#type': webform_custom_composite
+            '#title': 'Trucker - Bikes Make Me Happy'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add caps'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  charcoal: Charcoal/Columbia
+                  heather: 'Heather Gray/Light Gray'
+                '#title': Color
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_11:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_12:
+            '#type': webform_markup
+            '#markup': '<h3>Trucker - Ride Wild</h3>'
+          processed_text_11:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="42f844b2-7a9c-4bd5-b793-4c54faa78981">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="2a7d5826-3e1d-48ff-ba5d-57725d70197a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="ecb3a067-9e2f-4e76-bc1a-db72c6fbec3b">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="42f844b2-7a9c-4bd5-b793-4c54faa78981">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="2a7d5826-3e1d-48ff-ba5d-57725d70197a">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="ecb3a067-9e2f-4e76-bc1a-db72c6fbec3b">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>The Richardson Snapback Trucker Hat is a stylish hat that''s sure to please any group. It comes with a pre-curved, contrast-stitched visor, and has an adjustable snap back for easy fit adjustment.<br><br><strong>MSRP:</strong> $30</p></div>'
+            '#format': full_html
+          trucker_snapback:
+            '#type': webform_custom_composite
+            '#title': 'Trucker - Wild Ride'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'More snapbacks!'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  carmel: Carmel/Black
+                  loden: Loden/Black
+                '#title': Color
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_16:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_17:
+            '#type': webform_markup
+            '#markup': '<h3>Camper Hat</h3>'
+          processed_text_16:
+            '#type': processed_text
+            '#text': '<div class="swiper-container swiper gallery-top"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="6157ab2b-8abf-44e2-84be-a971419cacb8">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="ecc3b1df-25d2-46ae-8346-8e3f6fc08dca">&nbsp;</drupal-media></div></div></div><div class="swiper-container swiper gallery-thumbs thumbs-class"><div class="swiper-wrapper"><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="6157ab2b-8abf-44e2-84be-a971419cacb8">&nbsp;</drupal-media></div><div class="swiper-slide"><drupal-media data-entity-type="media" data-entity-uuid="ecc3b1df-25d2-46ae-8346-8e3f6fc08dca">&nbsp;</drupal-media></div></div></div><div class="product-description"><p>Stay cool and comfortable in this Brushed Cotton Camper Hat featuring the classic BikeADK icon. Crafted with durable brushed cotton canvas, this unstructured and mid-profile hat offers a relaxed look. The slightly curved bill adds a touch of style, while the adjustable buckled closure ensures a secure and customizable fit. This custom hat is perfect for any outdoor adventure and combines functionality with a friendly vibe!<br><br><strong>MSRP:</strong> $30</p></div>'
+            '#format': full_html
+          camper_hat:
+            '#type': webform_custom_composite
+            '#title': 'Camper Hat'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'More campers!'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              color:
+                '#type': select
+                '#options':
+                  navy: Navy
+                  smoke: 'Deep Smoke'
+                '#title': Color
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $17<br>
+                  25-49: $15
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+      socks:
+        '#type': fieldset
+        '#title': Socks
+        container_12:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_13:
+            '#type': webform_markup
+            '#markup': '<h3>6-inch Cuff</h3>'
+          processed_text_12:
+            '#type': processed_text
+            '#text': '<drupal-media data-entity-type="media" data-entity-uuid="daf4f03f-a77f-472b-955e-1dfc0eef77b8">&nbsp;</drupal-media><div class="product-description"><p>These socks are known for their high-performance features, including moisture-wicking materials, durable construction, and comfortable, secure fits for cycling.<br><br><strong>MSRP:</strong> $22<br><br><strong>DETAILS</strong><br>- Cuff Height: 6"<br>- Made with: Micro-Denier Acrylic<br>- Style: Crew<br><br><strong>SIZING</strong><br>SM/MD Women: 6-10<br>LG/XL Women: 10-14<br>SM/MD Men: 5-9<br>LG/XL Men: 9-13</p></div>'
+            '#format': full_html
+          six_inch_cup:
+            '#type': webform_custom_composite
+            '#title': '6 Inch Cuff'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add more'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  sm_md: 'SM/MD (M 5-9, W 6-10)'
+                  lg_xl: 'LG/XL (M 9-13, W 10-14)'
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $13<br>
+                  25-49: $12<br>
+                  50-99: $11<br>
+                  100+ $10
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+        container_13:
+          '#type': container
+          '#attributes':
+            class:
+              - wholesale-item--wrapper
+          markup_14:
+            '#type': webform_markup
+            '#markup': '<h3>4-inch Cuff</h3>'
+          processed_text_13:
+            '#type': processed_text
+            '#text': '<drupal-media data-entity-type="media" data-entity-uuid="b46568ae-c35e-4160-b13d-a80497d69051">&nbsp;</drupal-media><div class="product-description"><p>These socks are known for their high-performance features, including moisture-wicking materials, durable construction, and comfortable, secure fits for cycling.<br><br><strong>MSRP:</strong> $20<br><br><strong>DETAILS</strong><br>- Cuff Height: 4"<br>- Made with: Micro-Denier Acrylic<br>- Style: Crew<br><br><strong>SIZING</strong><br>SM/MD Women: 6-10<br>LG/XL Women: 10-14<br>SM/MD Men: 5-9<br>LG/XL Men: 9-13</p></div>'
+            '#format': full_html
+          4_inch_cuff:
+            '#type': webform_custom_composite
+            '#title': '4 Inch Cuff'
+            '#multiple__sorting': false
+            '#multiple__add_more_input': false
+            '#multiple__add_more_button_label': 'Add more'
+            '#wrapper_attributes':
+              class:
+                - product-row
+            '#element':
+              size:
+                '#type': select
+                '#options':
+                  sm_md: 'SM/MD (M 5-9, W 6-10)'
+                  lg_xl: 'LG/XL (M 9-13, W 10-14)'
+                '#title': Size
+              total_units:
+                '#type': number
+                '#title': 'Total Units'
+                '#description': |-
+                  Volume<br>
+                  0-24: $11<br>
+                  25-49: $10<br>
+                  50-99: $9<br>
+                  100+ $8
+              total_cost:
+                '#type': textfield
+                '#title': 'Total Cost'
+                '#readonly': true
+    grand_total:
+      '#type': textfield
+      '#title': 'Estimated Total'
+      '#autocomplete': 'off'
+      '#readonly': true
+      '#attributes':
+        id: grand-total
+  enter_contact_info:
+    '#type': webform_wizard_page
+    '#title': 'Enter Contact Info'
+    '#prev_button_label': 'Return to Products'
+    '#next_button_label': Submit
+    main_contact_info:
+      '#type': container
+      '#format': details
+      contact_info:
+        '#type': webform_contact
+        '#title': 'Contact Info'
+        '#title_display': before
+        '#name__required': true
+        '#email__required': true
+        '#phone__required': true
+        '#address__required': true
+        '#city__required': true
+        '#state_province__required': true
+        '#postal_code__required': true
+        '#country__required': true
+css: " .progress-tracker {\r\n  display: flex;\r\n  margin: 60px auto;\r\n  padding: 0;\r\n  list-style: none;\r\n}\r\n\r\n.progress-step {\r\n  flex: 1 1 0%;\r\n  margin: 0;\r\n  padding: 0;\r\n  min-width: 24px;\r\n  list-style-type: none\r\n}\r\n.progress-step:last-child {\r\n  flex-grow: 0;\r\n}\r\n.progress-step:last-child .progress-marker::after {\r\n  display: none;\r\n}\r\n\r\n.progress-link {\r\n  display: block;\r\n  position: relative;\r\n}\r\n\r\n.progress-marker {\r\n  display: block;\r\n  position: relative;\r\n}\r\n.progress-marker::before {\r\n  content: attr(data-text);\r\n  display: flex;\r\n  justify-content: center;\r\n  align-items: center;\r\n  position: relative;\r\n  z-index: 20;\r\n  width: 24px;\r\n  height: 24px;\r\n  padding-bottom: 2px;\r\n  border-radius: 50%;\r\n  transition: background-color, border-color;\r\n  transition-duration: 0.3s;\r\n}\r\n.progress-marker::after {\r\n  content: \"\";\r\n  display: block;\r\n  position: absolute;\r\n  z-index: -10;\r\n  top: 10px;\r\n  right: -12px;\r\n  width: 100%;\r\n  height: 4px;\r\n  transition: background-color 0.3s, background-position 0.3s;\r\n}\r\n\r\n.progress-text {\r\n  display: block;\r\n  padding: 8px 8px;\r\n  overflow: hidden;\r\n  text-overflow: ellipsis;\r\n}\r\n\r\n.progress-title {\r\n  margin-top: 0;\r\n  font-family: \"trade-gothic-next-condensed\", sans-serif;\r\n  font-weight: normal;\r\n  font-weight: 600;\r\n}\r\n\r\n.progress-step .progress-marker {\r\n  color: #fff;\r\n  font-family: \"trade-gothic-next-condensed\", sans-serif;\r\n  font-weight: normal;\r\n  font-weight: 600;\r\n}\r\n.progress-step .progress-marker::before {\r\n  background-color: #246F80;\r\n}\r\n.progress-step .progress-marker::after {\r\n  background-color: #b6b6b6;\r\n}\r\n.progress-step .progress-text {\r\n  color: #333;\r\n}\r\n.progress-step.is-active .progress-marker::before {\r\n  background-color: #074747;\r\n}\r\n.progress-step.is-complete .progress-marker::before, .progress-step.is-progress .progress-marker::before {\r\n  background-color: #b6b6b6;\r\n}\r\n.progress-step.is-complete .progress-marker::after, .progress-step.is-progress .progress-marker::after {\r\n  background-color: #b6b6b6;\r\n}\r\n.progress-step.is-progress-10 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 10%, #b6b6b6 10%);\r\n}\r\n.progress-step.is-progress-20 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 20%, #b6b6b6 20%);\r\n}\r\n.progress-step.is-progress-30 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 30%, #b6b6b6 30%);\r\n}\r\n.progress-step.is-progress-40 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 40%, #b6b6b6 40%);\r\n}\r\n.progress-step.is-progress-50 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 50%, #b6b6b6 50%);\r\n}\r\n.progress-step.is-progress-60 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 60%, #b6b6b6 60%);\r\n}\r\n.progress-step.is-progress-70 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 70%, #b6b6b6 70%);\r\n}\r\n.progress-step.is-progress-80 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 80%, #b6b6b6 80%);\r\n}\r\n.progress-step.is-progress-90 .progress-marker::after {\r\n  background-image: linear-gradient(to right, #868686 90%, #b6b6b6 90%);\r\n}\r\n.progress-step:hover .progress-marker::before {\r\n  background-color: #55acc0;\r\n}\r\n.progress-tracker--text .progress-step:last-child, .progress-tracker--center .progress-step:last-child, .progress-tracker--right .progress-step:last-child {\r\n  flex-grow: 1;\r\n}\r\n\r\n.progress-tracker--center {\r\n  text-align: center;\r\n}\r\n.progress-tracker--center .progress-marker::before, .progress-tracker--center .progress-text--dotted::before {\r\n  margin-left: auto;\r\n  margin-right: auto;\r\n}\r\n.progress-tracker--center .progress-marker::after {\r\n  right: -50%;\r\n}\r\n\r\n.progress-tracker--right {\r\n  text-align: right;\r\n}\r\n.progress-tracker--right .progress-marker::before, .progress-tracker--right .progress-text--dotted::before {\r\n  margin-left: auto;\r\n}\r\n.progress-tracker--right .progress-marker::after {\r\n  right: calc(-100% + 12px);\r\n}\r\n\r\n.progress-tracker--spaced .progress-marker::after {\r\n  width: calc(100% - 40px);\r\n  margin-left: 20px;\r\n  margin-right: 20px;\r\n}\r\n\r\n.progress-tracker--border {\r\n  padding: 4px;\r\n  border: 2px solid #333;\r\n  border-radius: 32px;\r\n}\r\n\r\n.progress-tracker--theme-red .progress-step .progress-marker {\r\n  color: #fff;\r\n}\r\n.progress-tracker--theme-red .progress-step .progress-marker::before {\r\n  background-color: #666;\r\n}\r\n.progress-tracker--theme-red .progress-step .progress-marker::after {\r\n  background-color: #666;\r\n}\r\n.progress-tracker--theme-red .progress-step .progress-text {\r\n  color: #333;\r\n}\r\n.progress-tracker--theme-red .progress-step.is-active .progress-marker::before {\r\n  background-color: #A62D24;\r\n}\r\n.progress-tracker--theme-red .progress-step.is-complete .progress-marker::before {\r\n  background-color: #D93B30;\r\n}\r\n.progress-tracker--theme-red .progress-step.is-complete .progress-marker::after {\r\n  background-color: #333;\r\n}\r\n.progress-tracker--theme-red .progress-step:hover .progress-marker::before {\r\n  background-color: #DF7B74;\r\n}\r\n.progress-text--dotted::before {\r\n  content: \"\";\r\n  display: block;\r\n  width: 12px;\r\n  height: 12px;\r\n  margin: 6px -2px;\r\n  background-size: 12px 18px;\r\n  background-image: repeating-radial-gradient(circle at center 6px, #b6b6b6, #b6b6b6 5px, rgba(182, 182, 182, 0.5) 5.5px, rgba(182, 182, 182, 0.01) 6px, transparent 100%);\r\n}\r\n\r\n.progress-text--dotted-1::before {\r\n  height: 12px;\r\n}\r\n\r\n.progress-text--dotted-2::before {\r\n  height: 30px;\r\n}\r\n\r\n.progress-text--dotted-3::before {\r\n  height: 48px;\r\n}\r\n\r\n.progress-text--dotted-4::before {\r\n  height: 66px;\r\n}\r\n\r\n.progress-text--dotted-5::before {\r\n  height: 84px;\r\n}\r\n\r\n.progress-text--dotted-6::before {\r\n  height: 102px;\r\n}\r\n\r\n.progress-text--dotted-7::before {\r\n  height: 120px;\r\n}\r\n\r\n.progress-text--dotted-8::before {\r\n  height: 138px;\r\n}\r\n\r\n.progress-text--dotted-9::before {\r\n  height: 156px;\r\n}\r\n\r\n.progress-text--dotted-10::before {\r\n  height: 174px;\r\n}\r\n\r\n.progress-text--dotted-11::before {\r\n  height: 192px;\r\n}\r\n\r\n.progress-text--dotted-12::before {\r\n  height: 210px;\r\n}\r\n\r\n.progress-tracker--text-top .progress-text {\r\n  height: 100%;\r\n}\r\n.progress-tracker--text-top .progress-marker {\r\n  top: -24px;\r\n}\r\n\r\n.progress-tracker--text-inline {\r\n  overflow: hidden;\r\n}\r\n.progress-tracker--text-inline .progress-step, .progress-tracker--text-inline .progress-marker {\r\n  display: flex;\r\n  align-items: center;\r\n}\r\n.progress-tracker--text-inline .progress-marker {\r\n  flex-grow: 1;\r\n}\r\n.progress-tracker--text-inline .progress-marker::after {\r\n  top: auto;\r\n}\r\n.progress-tracker--text-inline .progress-text {\r\n  position: relative;\r\n  z-index: 30;\r\n  max-width: 70%;\r\n  white-space: nowrap;\r\n  padding-top: 0;\r\n  padding-bottom: 0;\r\n  background-color: #fff;\r\n}\r\n.progress-tracker--text-inline .progress-marker .progress-text {\r\n  display: inline-block;\r\n}\r\n.progress-tracker--text-inline .progress-title {\r\n  margin: 0;\r\n}\r\n\r\n.progress-tracker--square .progress-marker::before {\r\n  border-radius: 0;\r\n}\r\n.progress-tracker--square .progress-marker::after {\r\n  top: auto;\r\n  bottom: 0;\r\n}\r\n\r\n@media (max-width: 575px) {\r\n  .progress-tracker-wrapper {\r\n    overflow-x: auto;\r\n    scroll-snap-type: x proximity;\r\n  }\r\n  .progress-tracker-wrapper .progress-step {\r\n    min-width: 50%;\r\n    scroll-snap-align: start;\r\n  }\r\n}\r\n.progress-tracker--vertical {\r\n  flex-direction: column;\r\n}\r\n.progress-tracker--vertical .progress-step {\r\n  display: flex;\r\n  flex: 1 1 auto;\r\n}\r\n.progress-tracker--vertical.progress-tracker--right .progress-step {\r\n  flex-direction: row-reverse;\r\n}\r\n.progress-tracker--vertical .progress-marker::after {\r\n  right: auto;\r\n  top: 12px;\r\n  left: 10px;\r\n  width: 4px;\r\n  height: 100%;\r\n}\r\n.progress-tracker--vertical .progress-text {\r\n  padding: 0 12px 24px 12px;\r\n}\r\n\r\n@keyframes scale-up {\r\n  from {\r\n    opacity: 1;\r\n    transform: translate(-50%, -50%) scale(0);\r\n  }\r\n  to {\r\n    opacity: 0;\r\n    transform: translate(-50%, -50%) scale(1);\r\n  }\r\n}\r\n.anim-ripple .progress-link::before, .anim-ripple-large .progress-link::before, .anim-ripple-splash .progress-link::before {\r\n  content: \"\";\r\n  display: block;\r\n  width: 24px;\r\n  height: 24px;\r\n  position: absolute;\r\n  top: 12px;\r\n  left: 12px;\r\n  z-index: 30;\r\n  background: rgba(0, 0, 0, 0.3);\r\n  border-radius: 50%;\r\n  transform: translate(-50%, -50%) scale(0);\r\n  visibility: hidden;\r\n}\r\n.anim-ripple .progress-link:not(:active)::before, .anim-ripple-large .progress-link:not(:active)::before, .anim-ripple-splash .progress-link:not(:active)::before {\r\n  animation: scale-up 0.3s ease-out;\r\n}\r\n.anim-ripple .progress-link:focus::before, .anim-ripple-large .progress-link:focus::before, .anim-ripple-splash .progress-link:focus::before {\r\n  visibility: visible;\r\n}\r\n\r\n.anim-ripple.progress-tracker--center .progress-link::before, .anim-ripple.progress-tracker--center .progress-link::after, .progress-tracker--center .anim-ripple .progress-link::before, .progress-tracker--center .anim-ripple .progress-link::after, .anim-ripple-large.progress-tracker--center .progress-link::before, .anim-ripple-large.progress-tracker--center .progress-link::after, .progress-tracker--center .anim-ripple-large .progress-link::before, .progress-tracker--center .anim-ripple-large .progress-link::after, .anim-ripple-splash.progress-tracker--center .progress-link::before, .anim-ripple-splash.progress-tracker--center .progress-link::after, .progress-tracker--center .anim-ripple-splash .progress-link::before, .progress-tracker--center .anim-ripple-splash .progress-link::after, .anim-ripple-double.progress-tracker--center .progress-link::before, .anim-ripple-double.progress-tracker--center .progress-link::after, .progress-tracker--center .anim-ripple-double .progress-link::before, .progress-tracker--center .anim-ripple-double .progress-link::after {\r\n  left: 50%;\r\n}\r\n.anim-ripple.progress-tracker--right .progress-link::before, .anim-ripple.progress-tracker--right .progress-link::after, .progress-tracker--right .anim-ripple .progress-link::before, .progress-tracker--right .anim-ripple .progress-link::after, .anim-ripple-large.progress-tracker--right .progress-link::before, .anim-ripple-large.progress-tracker--right .progress-link::after, .progress-tracker--right .anim-ripple-large .progress-link::before, .progress-tracker--right .anim-ripple-large .progress-link::after, .anim-ripple-splash.progress-tracker--right .progress-link::before, .anim-ripple-splash.progress-tracker--right .progress-link::after, .progress-tracker--right .anim-ripple-splash .progress-link::before, .progress-tracker--right .anim-ripple-splash .progress-link::after, .anim-ripple-double.progress-tracker--right .progress-link::before, .anim-ripple-double.progress-tracker--right .progress-link::after, .progress-tracker--right .anim-ripple-double .progress-link::before, .progress-tracker--right .anim-ripple-double .progress-link::after {\r\n  left: calc(100% - 12px);\r\n}\r\n\r\n.anim-ripple-splash .progress-link::before {\r\n  width: 48px;\r\n  height: 48px;\r\n  box-shadow: 0 0 6px 6px rgba(0, 0, 0, 0.35);\r\n}\r\n\r\n.anim-ripple-double .progress-link::before, .anim-ripple-double .progress-link::after {\r\n  content: \"\";\r\n  display: block;\r\n  width: 24px;\r\n  height: 24px;\r\n  position: absolute;\r\n  top: 12px;\r\n  left: 12px;\r\n  z-index: 30;\r\n  background: rgba(0, 0, 0, 0.3);\r\n  border-radius: 50%;\r\n  transform: translate(-50%, -50%) scale(0);\r\n  visibility: hidden;\r\n  background: none;\r\n  border: 3px solid rgba(0, 0, 0, 0.3);\r\n}\r\n.anim-ripple-double .progress-link:not(:active)::before, .anim-ripple-double .progress-link:not(:active)::after {\r\n  animation: scale-up 0.3s ease-out 0s;\r\n}\r\n.anim-ripple-double .progress-link:not(:active)::after {\r\n  animation-delay: 0.15s;\r\n}\r\n.anim-ripple-double .progress-link:focus::before, .anim-ripple-double .progress-link:focus::after {\r\n  visibility: visible;\r\n}\r\n\r\n.anim--large .progress-link::before, .anim--large .progress-link::after {\r\n  width: 48px;\r\n  height: 48px;\r\n}\r\n\r\n.anim--path .progress-marker::after {\r\n  background-image: linear-gradient(to right, #b6b6b6 50%, #868686 50%);\r\n  background-size: 200% 100%;\r\n  background-position: 0% 100%;\r\n  transition: background-position 0.3s ease-out;\r\n}\r\n.progress-step.is-complete .anim--path .progress-marker::after {\r\n  background-position: -100% 100%;\r\n}\r\n.anim--path .progress-step.is-complete .progress-marker::after {\r\n  background-position: -100% 100%;\r\n}\r\n\r\n[dir=rtl] .progress-marker::after {\r\n  right: auto;\r\n  left: -12px;\r\n}\r\n[dir=rtl] .progress-tracker--center .progress-marker::after {\r\n  left: -50%;\r\n}\r\n\r\n /*Toogle Accordions****************************/\r\n\r\n .webform-submission-form fieldset {\r\n  padding: 20px 15px 0;\r\n  width: 100%;\r\n  height: auto;\r\n  position: relative;\r\n  margin-bottom: 20px;\r\n  border:2px solid #bdd0d0;\r\n  background:#fff;\r\n  clear: both;\r\n\r\n  .fieldset-wrapper {\r\n    margin-top:30px;\r\n  }\r\n}\r\n\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset {\r\n    padding: 30px 10px 0px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset legend {\r\n  float:left;\r\n  width:100%;\r\n  border: none;\r\n  padding:0;\r\n  padding-bottom: 10px;\r\n}\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset legend {\r\n    padding-left: 30px;\r\n    padding-bottom: 20px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset legend:after {\r\n  display:block;\r\n  content:'remove';\r\n  position:absolute;\r\n  right:20px;\r\n  top:15px;\r\n  font-family: 'Material Icons';\r\n  font-size:25px;\r\n  color:#074747;\r\n}\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset legend:after {\r\n    right:30px;\r\n    top:25px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset.collapse legend:after {\r\n  display:block;\r\n  content:'add';\r\n  position:absolute;\r\n  right:20px;\r\n  top:15px;\r\n  font-family: 'Material Icons';\r\n  font-size:25px;\r\n  color:#074747;\r\n}\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset.collapse legend:after {\r\n    right:30px;\r\n    top:25px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset legend span {\r\n  display:block;\r\n  width:100%;\r\n  font-family: \"trade-gothic-next-condensed\", sans-serif;\r\n  line-height: 1.2em;\r\n  color: #074747;\r\n  font-size:24px;\r\n}\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset legend span {\r\n    font-size:30px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset.collapse {\r\n  padding: 20px 15px 10px;\r\n  border:2px solid transparent;\r\n  background:#f9f9f9;\r\n\r\n  .fieldset-wrapper {\r\n    display:none;\r\n  }\r\n}\r\n\r\n@media (min-width: 960px) {\r\n  .webform-submission-form fieldset.collapse {\r\n    padding: 30px 40px 20px;\r\n  }\r\n}\r\n\r\n.webform-submission-form fieldset.collapse legend {\r\n  padding:0;\r\n}\r\n\r\n@media (min-width: 960px) {\r\n  .wholesale-item--container {\r\n    padding: 40px;\r\n    margin-bottom:30px;\r\n  }\r\n}\r\n\r\n/**************************************************/\r\n\r\n.wholesale-item--container {\r\n  background: #fcfbfb;\r\n  padding: 30px;\r\n  margin-bottom:20px;\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--container {\r\n    padding: 40px;\r\n    margin-bottom:30px;\r\n  }\r\n}\r\n\r\n.wholesale-item--wrapper {\r\n  display:block;\r\n  width:100%;\r\n  background:#f9f9f9;\r\n  padding:30px;\r\n  margin-bottom:20px;\r\n  clear: both;\r\n\r\n  img {\r\n    width:100%;\r\n    height:auto;\r\n  }\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--wrapper {\r\n    display: -webkit-box;\r\n    display: -moz-box;\r\n    display: -ms-flexbox;\r\n    display: -webkit-flex;\r\n    display:flex;\r\n    flex-wrap: wrap;\r\n    flex-direction: row;\r\n    align-content: flex-start;\r\n    align-items: flex-start;\r\n    gap: 3%;\r\n    padding:3%;\r\n    margin-bottom:10px;\r\n  }\r\n}\r\n\r\n.wholesale-item--wrapper > div {\r\n  background: #ffffff;\r\n  padding: 30px;\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--wrapper > div {\r\n    box-shadow: rgba(0, 0, 0, 0.06) 0px 0px 10px;\r\n  }\r\n}\r\n\r\n.wholesale-item--wrapper > div:nth-child(1) {\r\n  width:100%;\r\n  background: #064748;\r\n  padding: 15px 30px 1px;\r\n  box-shadow: none;\r\n  margin-bottom:0;\r\n  h3 {\r\n    color:#fff;\r\n  }\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--wrapper > div:nth-child(1) {\r\n    padding: 13px 20px 0;\r\n    margin-bottom:15px;\r\n  }\r\n}\r\n\r\n\r\n.wholesale-item--wrapper > div:nth-child(2) {\r\n  width:100%;\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--wrapper > div:nth-child(2) {\r\n    width:45%;\r\n  }\r\n}\r\n\r\n.wholesale-item--wrapper > div:nth-child(3) {\r\n  width:100%;\r\n}\r\n@media (min-width: 960px) {\r\n  .wholesale-item--wrapper > div:nth-child(3) {\r\n    flex:1;\r\n  }\r\n}\r\n\r\n.webform-submission-form .webform-multiple-table-responsive thead {\r\n  display:none;\r\n}\r\n\r\n.webform-submission-form .webform-multiple-table-responsive td > div > label.visually-hidden {\r\n  position: inherit !important;\r\n  display: block;\r\n  overflow: inherit;\r\n  clip: inherit;\r\n  width: inherit;\r\n  height: inherit;\r\n  margin: 0.2em 0;\r\n}\r\n\r\n.webform-submission-form .webform-multiple-table-responsive td {\r\n  display: block;\r\n  width: inherit;\r\n  padding: 0;\r\n  text-align: inherit;\r\n  border: 0;\r\n  background: transparent;\r\n  margin-top: 15px;\r\n}\r\n\r\n.webform-submission-form .product-row table {\r\n  width:100%;\r\n}\r\n\r\n.webform-submission-form .product-row table tbody > tr {\r\n  display:block;\r\n}\r\n\r\n.webform-submission-form .product-row table tbody > tr:not(:first-child) {\r\n  border-top: 10px solid #e4e4e4;\r\n  margin-top: 25px;\r\n  padding-top: 20px;\r\n}\r\n\r\n.webform-submission-form .product-row label {\r\n  font-size:15px;\r\n  font-weight: 800;\r\n  color:#111;\r\n  margin: 0;\r\n}\r\n\r\n.webform-submission-form .product-row p {\r\n  font-size:15px;\r\n  width: 100%;\r\n  line-height: 1.5;\r\n}\r\n\r\n#edit-contact-info--wrapper {\r\n  padding: 50px;\r\n  border: none;\r\n  background:#f9f9f9;\r\n}\r\n\r\n#edit-contact-info--wrapper legend {\r\n  padding-left:0;\r\n}\r\n\r\n#edit-contact-info--wrapper legend:after {\r\n  display:none;\r\n}\r\n\r\n#edit-contact-info--wrapper .fieldset-wrapper > div {\r\n  margin-top:20px;\r\n}\r\n\r\n#edit-contact-info--wrapper .fieldset-wrapper input {\r\n  max-width:100%;\r\n}\r\n\r\n/**************************************************/\r\n\r\n.webform-submission-form input[type=\"number\"],\r\n.webform-submission-form input[type=\"text\"] {\r\n  margin:0;\r\n}\r\n\r\n.webform-submission-form input[type=\"text\"] {\r\n  background: #ffffff;\r\n  border: 1px solid #85b6b6;\r\n}\r\n\r\n.webform-submission-form .form-item-grand-total {\r\n  border-top:3px solid #e4e4e4;\r\n  padding-top:30px;\r\n  margin-top:40px;\r\n  margin-bottom:20px;\r\n}\r\n.webform-submission-form label {\r\n  display:block;\r\n}\r\n.webform-submission-form input {\r\n  max-width:500px;\r\n}\r\n\r\n.webform-submission-form .form-item-grand-total label {\r\n  font-size:26px;\r\n  font-family: \"trade-gothic-next-condensed\", sans-serif;\r\n  line-height: 1.2em;\r\n  font-weight: 700;\r\n  color: #074747;\r\n}\r\n\r\n/**************************************************/\r\n\r\n.swiper-container {\r\n  width: 100%;\r\n  height: auto;\r\n  margin-left: auto;\r\n  margin-right: auto;\r\n}\r\n\r\n.swiper-slide {}\r\n\r\n.gallery-top {\r\n  height: auto;\r\n  width: 100%;\r\n}\r\n\r\n.gallery-thumbs {\r\n  height: 20%;\r\n  box-sizing: border-box;\r\n  padding: 10px 0;\r\n}\r\n\r\n.gallery-thumbs .swiper-slide {\r\n  width: 25%;\r\n  height: 100%;\r\n  opacity: 0.4;\r\n\r\n  margin:0 3px !important;\r\n}\r\n\r\n.gallery-thumbs .swiper-wrapper {\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.gallery-thumbs .swiper-slide-thumb-active {\r\n  opacity: 1;\r\n}\r\n"
+javascript: "// Standard quantity ranges for all products\r\nconst QUANTITY_RANGES = [\r\n  { min: 1, max: 24 },\r\n  { min: 25, max: 49 },\r\n  { min: 50, max: 99 },\r\n  { min: 100, max: Infinity }\r\n];\r\n\r\n// Updated product pricing data to include variations\r\n// Format: { productId: { default: [prices], variations: { variation1: [prices], variation2: [prices] } } }\r\nconst PRODUCT_PRICES = {\r\n  'roadie-jersey': {\r\n    default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES\r\n    /*variations: No variations in 2026. {\r\n      'short-sleeve': [58, 55, 52, 48],\r\n      'long-sleeve': [65, 62, 59, 52]\r\n    }*/\r\n  },\r\n  'roadie-jersey-women-s': {\r\n    default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'mtb-jersey': {\r\n    default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'mtb-men': {\r\n    default: [58, 55, 52, 48],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  't-grit-gravel': {\r\n    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'bikeadk-logo': {\r\n    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'rail-trail': {\r\n    default: [17, 15, 13, 11],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'grit-gravel-full-zip': {\r\n    default: [35, 33, 30, 30],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'logo-hoodie-pullover': {\r\n    default: [40, 38, 35, 35],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'carhartt-dad': {\r\n    default: [25, 22, 22, 22],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'camper-cap': {\r\n    default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'camper-hat': {\r\n    default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'trucker-snapback': {\r\n    default: [17, 15, 15, 15],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  'six-inch-cup': {\r\n    default: [13, 12, 11, 10],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n  '4-inch-cuff': {\r\n    default: [11, 10, 9, 8],  // Default prices correspond to QUANTITY_RANGES\r\n  },\r\n};\r\n\r\nclass OrderCalculator {\r\n  constructor(formSelector) {\r\n    this.form = document.querySelector(formSelector);\r\n    this.productRows = new Map(); // Stores product rows by product ID\r\n    this.debug = true;\r\n    this.boundInputHandler = this.handleInput.bind(this);\r\n  }\r\n\r\n  log(...args) {\r\n    if (this.debug) {\r\n      console.log(...args);\r\n    }\r\n  }\r\n\r\n  getProductId(row) {\r\n    const table = row.closest('table[data-drupal-selector]');\r\n    if (!table) return null;\r\n\r\n    const selector = table.getAttribute('data-drupal-selector');\r\n    const match = selector.match(/edit-(.*)-items/);\r\n    return match ? match[1] : null;\r\n  }\r\n\r\n  // Get the variation for a specific row based on the select field naming convention\r\n  getProductVariation(row) {\r\n    const productId = this.getProductId(row);\r\n    if (!productId) return 'default';\r\n\r\n    // Find variation select fields using the naming pattern PRODUCT_NAME[items][0][variation_SOMETHING]\r\n    const variationPattern = new RegExp(`[a-z\\-_]\\\\[items\\\\]\\\\[\\\\d+\\\\]\\\\[variation_`);\r\n    const selects = row.querySelectorAll('select');\r\n\r\n    for (const select of selects) {\r\n      if (select.name && variationPattern.test(select.name)) {\r\n        const value = select.value;\r\n        this.log(`Found variation for ${productId}: ${value}`);\r\n        return value || 'default';\r\n      }\r\n    }\r\n\r\n    return 'default'; // Return default if no variation is found\r\n  }\r\n\r\n  // Reset and rebuild product rows mapping\r\n  rebuildProductRows() {\r\n    this.productRows.clear();\r\n    const rows = this.form.querySelectorAll('div.product-row table tr');\r\n    rows.forEach(row => {\r\n      const productId = this.getProductId(row);\r\n      if (productId) {\r\n        if (!this.productRows.has(productId)) {\r\n          this.productRows.set(productId, []);\r\n        }\r\n        this.productRows.get(productId).push(row);\r\n      }\r\n    });\r\n    this.log('Rebuilt product rows:', Array.from(this.productRows.keys()));\r\n  }\r\n\r\n  // Initialize the calculator\r\n  initialize() {\r\n    this.removeEventListeners();\r\n    this.rebuildProductRows();\r\n    this.attachEventListeners();\r\n    this.updatePriceDisplay();\r\n  }\r\n\r\n  removeEventListeners() {\r\n    const quantityInputs = this.form.querySelectorAll('.form-number');\r\n    quantityInputs.forEach(input => {\r\n      input.removeEventListener('input', this.boundInputHandler);\r\n      input.removeEventListener('change', this.boundInputHandler);\r\n    });\r\n\r\n    // Also remove variation selectors event listeners\r\n    const variationSelects = this.form.querySelectorAll('select');\r\n    variationSelects.forEach(select => {\r\n      if (select.name && select.name.includes('[variation_')) {\r\n        select.removeEventListener('change', this.boundInputHandler);\r\n      }\r\n    });\r\n\r\n    if (this.observer) {\r\n      this.observer.disconnect();\r\n    }\r\n  }\r\n\r\n  handleInput(event) {\r\n    this.log('Input event triggered:', event.type);\r\n    this.updatePriceDisplay();\r\n  }\r\n\r\n  attachEventListeners() {\r\n    // Attach to all quantity inputs\r\n    const quantityInputs = this.form.querySelectorAll('.form-number');\r\n    quantityInputs.forEach(input => {\r\n      input.addEventListener('input', this.boundInputHandler);\r\n      input.addEventListener('change', this.boundInputHandler);\r\n      this.log('Attached listeners to input:', input);\r\n    });\r\n\r\n    // Attach to variation selectors - using the naming pattern\r\n    const variationSelects = this.form.querySelectorAll('select');\r\n    variationSelects.forEach(select => {\r\n      if (select.name && select.name.includes('[variation_')) {\r\n        select.addEventListener('change', this.boundInputHandler);\r\n        this.log('Attached listeners to variation selector:', select);\r\n      }\r\n    });\r\n\r\n    // Handle newly added rows\r\n    this.observer = new MutationObserver(mutations => {\r\n      let hasNewRows = false;\r\n      let hasVariationChanges = false;\r\n\r\n      mutations.forEach(mutation => {\r\n        mutation.addedNodes.forEach(node => {\r\n          if (node.nodeType === Node.ELEMENT_NODE) {\r\n            // Check if this node or any of its children are new rows\r\n            const newRows = node.matches('div.product-row table tr') ?\r\n              [node] :\r\n              Array.from(node.querySelectorAll('div.product-row table tr'));\r\n\r\n            if (newRows.length > 0) {\r\n              hasNewRows = true;\r\n            }\r\n\r\n            // Check for new variation selectors\r\n            if (node.querySelectorAll) {\r\n              const selects = node.querySelectorAll('select');\r\n              for (const select of selects) {\r\n                if (select.name && select.name.includes('[variation_')) {\r\n                  hasVariationChanges = true;\r\n                  break;\r\n                }\r\n              }\r\n            }\r\n          }\r\n        });\r\n\r\n        // Check for changes to select elements (like value changes)\r\n        if (mutation.type === 'attributes' &&\r\n          mutation.attributeName === 'value' &&\r\n          mutation.target.tagName === 'SELECT' &&\r\n          mutation.target.name &&\r\n          mutation.target.name.includes('[variation_')) {\r\n          hasVariationChanges = true;\r\n        }\r\n      });\r\n\r\n      if (hasNewRows || hasVariationChanges) {\r\n        this.log('New rows or variation changes detected, rebuilding and reattaching event listeners');\r\n        this.rebuildProductRows();\r\n\r\n        // Reattach event listeners to all quantity inputs\r\n        const allQuantityInputs = this.form.querySelectorAll('.form-number');\r\n        allQuantityInputs.forEach(input => {\r\n          input.removeEventListener('input', this.boundInputHandler);\r\n          input.removeEventListener('change', this.boundInputHandler);\r\n          input.addEventListener('input', this.boundInputHandler);\r\n          input.addEventListener('change', this.boundInputHandler);\r\n        });\r\n\r\n        // Reattach event listeners to all variation selectors\r\n        const allVariationSelects = this.form.querySelectorAll('select');\r\n        allVariationSelects.forEach(select => {\r\n          if (select.name && select.name.includes('[variation_')) {\r\n            select.removeEventListener('change', this.boundInputHandler);\r\n            select.addEventListener('change', this.boundInputHandler);\r\n          }\r\n        });\r\n\r\n        this.updatePriceDisplay();\r\n      }\r\n    });\r\n\r\n    this.observer.observe(this.form, {\r\n      childList: true,\r\n      subtree: true,\r\n      attributes: true,\r\n      attributeFilter: ['value']\r\n    });\r\n  }\r\n\r\n  getPriceForQuantity(productId, quantity, variation = 'default') {\r\n    const productData = PRODUCT_PRICES[productId];\r\n    if (!productData) {\r\n      this.log(`No pricing found for product: ${productId}`);\r\n      return 0;\r\n    }\r\n\r\n    // Get the appropriate price list - either for the specific variation or the default\r\n    let prices;\r\n    if (variation !== 'default' && productData.variations && productData.variations[variation]) {\r\n      prices = productData.variations[variation];\r\n      this.log(`Using variation pricing for ${productId}, variation: ${variation}`);\r\n    } else {\r\n      prices = productData.default;\r\n      this.log(`Using default pricing for ${productId}`);\r\n    }\r\n\r\n    const rangeIndex = QUANTITY_RANGES.findIndex(range =>\r\n      quantity >= range.min && quantity <= range.max\r\n    );\r\n\r\n    const price = rangeIndex !== -1 ? prices[rangeIndex] : 0;\r\n    this.log(`Price for ${productId} (variation: ${variation}, quantity: ${quantity}): $${price}`);\r\n    return price;\r\n  }\r\n\r\n  calculateProductPrice(productId) {\r\n    const rows = this.productRows.get(productId) || [];\r\n\r\n    // First, calculate the total quantity across all variations\r\n    let totalQuantity = 0;\r\n\r\n    // Create variation groups\r\n    const variationGroups = {};\r\n\r\n    // First pass: organize rows by variation and sum up total quantity\r\n    rows.forEach(row => {\r\n      const variation = this.getProductVariation(row);\r\n      const quantityInput = row.querySelector('.form-number');\r\n      const quantity = parseInt(quantityInput?.value) || 0;\r\n\r\n      totalQuantity += quantity;\r\n\r\n      if (!variationGroups[variation]) {\r\n        variationGroups[variation] = {\r\n          quantity: 0,\r\n          rows: []\r\n        };\r\n      }\r\n\r\n      variationGroups[variation].quantity += quantity;\r\n      variationGroups[variation].rows.push({\r\n        row,\r\n        quantity\r\n      });\r\n    });\r\n\r\n    this.log(`Total quantity for ${productId} across all variations: ${totalQuantity}`);\r\n\r\n    // Determine the price tier based on the total quantity\r\n    const rangeIndex = QUANTITY_RANGES.findIndex(range =>\r\n      totalQuantity >= range.min && totalQuantity <= range.max\r\n    );\r\n\r\n    // Now calculate prices for each variation group using the SAME quantity tier\r\n    let totalPrice = 0;\r\n\r\n    for (const [variation, group] of Object.entries(variationGroups)) {\r\n      // Use the total quantity to determine the price tier, but apply it to this variation's specific pricing\r\n      const pricePerUnit = this.getPriceForQuantity(productId, totalQuantity, variation);\r\n      group.pricePerUnit = pricePerUnit;\r\n      group.totalPrice = group.quantity * pricePerUnit;\r\n\r\n      totalPrice += group.totalPrice;\r\n\r\n      // Update the price for each row in this variation\r\n      group.rows.forEach(({ row, quantity }) => {\r\n        const rowTotal = quantity * pricePerUnit;\r\n        const totalCostInput = row.querySelector('input[name$=\"[total_cost]\"]');\r\n        if (totalCostInput) {\r\n          totalCostInput.value = rowTotal.toFixed(2);\r\n          this.log(`Updated row total for ${productId} (${variation}): $${rowTotal.toFixed(2)}`);\r\n        }\r\n      });\r\n    }\r\n\r\n    return {\r\n      quantity: totalQuantity,\r\n      variationGroups,\r\n      totalPrice\r\n    };\r\n  }\r\n\r\n  calculateTotalPrice() {\r\n    this.log('Calculating total price...');\r\n\r\n    let orderSummary = {\r\n      products: {},\r\n      totalPrice: 0\r\n    };\r\n\r\n    for (const [productId, rows] of this.productRows) {\r\n      const productCalc = this.calculateProductPrice(productId);\r\n      orderSummary.products[productId] = productCalc;\r\n      orderSummary.totalPrice += productCalc.totalPrice;\r\n    }\r\n\r\n    this.log('Order summary:', orderSummary);\r\n    return orderSummary;\r\n  }\r\n\r\n  updatePriceDisplay() {\r\n    const summary = this.calculateTotalPrice();\r\n\r\n    const grandTotalElement = this.form.querySelector('#grand-total');\r\n    if (grandTotalElement) {\r\n      grandTotalElement.value = `$${summary.totalPrice.toFixed(2)}`;\r\n      this.log('Updated grand total:', summary.totalPrice.toFixed(2));\r\n    }\r\n  }\r\n}\r\n\r\nlet calculator; // Declare calculator in the outer scope\r\n// Usage: When testing the webform stand alone, it uses first id. Page embed is the other.\r\nif (document.getElementById(\"webform-submission-wholesale-order-form-add-form\") != null) {\r\n  calculator = new OrderCalculator('#webform-submission-wholesale-order-form-add-form');\r\n} else {\r\n  calculator = new OrderCalculator('#webform-submission-wholesale-order-form-node-554-add-form');\r\n}\r\ncalculator.initialize();\r\n\r\n\r\njQuery(document).ready(function() {\r\n\r\n  /**\r\n   * FIELDSET TOGGLE\r\n   */\r\n   jQuery( '#edit-main-product-container fieldset').addClass('collapse');\r\n  jQuery( '#edit-main-product-container legend' ).click(function() {\r\n    jQuery( this ).closest( '#edit-main-product-container fieldset' ).toggleClass( 'collapse' );\r\n  });\r\n\r\n}); // document ready\r\n\r\nfunction loadScript(src, type = 'script') {\r\n    return new Promise((resolve, reject) => {\r\n        let element;\r\n        \r\n        if (type === 'stylesheet') {\r\n            element = document.createElement('link');\r\n            element.rel = 'stylesheet';\r\n            element.href = src;\r\n            element.onload = () => resolve(src);\r\n        } else {\r\n            element = document.createElement('script');\r\n            element.src = src;\r\n            element.async = true;\r\n        }\r\n\r\n        element.onerror = () => reject(new Error(`Failed to load ${src}`));\r\n        \r\n        if (type === 'script') {\r\n            element.onload = () => resolve(src);\r\n        }\r\n\r\n        document.head.appendChild(element);\r\n    });\r\n}\r\n\r\n\r\n// Initialize Swiper image gallery\r\nfunction swiperInit() {\r\n  \r\n  // Code that depends on Swiper.js\r\n    if (window.Swiper) {\r\nconst myCustomSlider = document.querySelectorAll('.gallery-top');\r\nconst myCustomGalleryThumbs = document.querySelectorAll('.thumbs-class');\r\n\r\nfor (i = 0; i < myCustomSlider.length; i++) {\r\n\r\n  myCustomSlider[i].classList.add('gallery-top-' + i);\r\n  myCustomGalleryThumbs[i].classList.add('thumbs-class-' + i);\r\n\r\n  var galleryThumbs = new Swiper('.thumbs-class-' + i , {\r\n    spaceBetween: 10,\r\n    slidesPerView: 4,\r\n    freeMode: true,\r\n    watchSlidesVisibility: true,\r\n    watchSlidesProgress: true,\r\n  });\r\n\r\n  var galleryTop = new Swiper('.gallery-top-' + i, {\r\n    spaceBetween: 10,\r\n    thumbs: {\r\n      swiper: galleryThumbs\r\n    }\r\n    }); \r\n   }\r\n  }\r\n}\r\n\r\n\r\nasync function loadDependencies() {\r\n    try {\r\n        // Load CSS first\r\n        await loadScript('https://unpkg.com/swiper/swiper-bundle.min.css', 'stylesheet');\r\n        \r\n        // Then load JS files in sequence\r\n        await loadScript('https://unpkg.com/swiper/swiper-bundle.min.js');\r\n        \r\n        // Confirm all scripts are loaded\r\n        console.log('All dependencies loaded successfully');\r\n        \r\n        // Run your dependent code here\r\n        swiperInit();\r\n    } catch (error) {\r\n        console.error('Error loading dependencies:', error);\r\n    }\r\n}\r\n\r\n// Start loading dependencies when DOM is ready\r\ndocument.addEventListener('DOMContentLoaded', loadDependencies);\r\n"
+settings:
+  ajax: false
+  ajax_scroll_top: form
+  ajax_progress_type: ''
+  ajax_effect: ''
+  ajax_speed: null
+  page: true
+  page_submit_path: ''
+  page_confirm_path: ''
+  page_theme_name: ''
+  form_title: both
+  form_submit_once: false
+  form_open_message: ''
+  form_close_message: ''
+  form_exception_message: ''
+  form_previous_submissions: true
+  form_confidential: false
+  form_confidential_message: ''
+  form_disable_remote_addr: false
+  form_convert_anonymous: false
+  form_prepopulate: false
+  form_prepopulate_source_entity: false
+  form_prepopulate_source_entity_required: false
+  form_prepopulate_source_entity_type: ''
+  form_unsaved: false
+  form_disable_back: false
+  form_submit_back: false
+  form_disable_autocomplete: false
+  form_novalidate: false
+  form_disable_inline_errors: false
+  form_required: false
+  form_autofocus: false
+  form_details_toggle: false
+  form_reset: false
+  form_access_denied: default
+  form_access_denied_title: ''
+  form_access_denied_message: ''
+  form_access_denied_attributes: {  }
+  form_file_limit: ''
+  form_attributes: {  }
+  form_method: ''
+  form_action: ''
+  share: false
+  share_node: false
+  share_theme_name: ''
+  share_title: true
+  share_page_body_attributes: {  }
+  submission_label: ''
+  submission_exception_message: ''
+  submission_locked_message: ''
+  submission_log: false
+  submission_excluded_elements: {  }
+  submission_exclude_empty: false
+  submission_exclude_empty_checkbox: false
+  submission_views: {  }
+  submission_views_replace: {  }
+  submission_user_columns: {  }
+  submission_user_duplicate: false
+  submission_access_denied: default
+  submission_access_denied_title: ''
+  submission_access_denied_message: ''
+  submission_access_denied_attributes: {  }
+  previous_submission_message: ''
+  previous_submissions_message: ''
+  autofill: false
+  autofill_message: ''
+  autofill_excluded_elements: {  }
+  wizard_progress_bar: true
+  wizard_progress_pages: false
+  wizard_progress_percentage: false
+  wizard_progress_link: false
+  wizard_progress_states: false
+  wizard_start_label: ''
+  wizard_preview_link: false
+  wizard_confirmation: true
+  wizard_confirmation_label: ''
+  wizard_auto_forward: true
+  wizard_auto_forward_hide_next_button: false
+  wizard_keyboard: true
+  wizard_track: ''
+  wizard_prev_button_label: ''
+  wizard_next_button_label: ''
+  wizard_toggle: false
+  wizard_toggle_show_label: ''
+  wizard_toggle_hide_label: ''
+  wizard_page_type: container
+  wizard_page_title_tag: h2
+  preview: 0
+  preview_label: ''
+  preview_title: ''
+  preview_message: ''
+  preview_attributes: {  }
+  preview_excluded_elements: {  }
+  preview_exclude_empty: true
+  preview_exclude_empty_checkbox: false
+  draft: none
+  draft_multiple: false
+  draft_auto_save: false
+  draft_saved_message: ''
+  draft_loaded_message: ''
+  draft_pending_single_message: ''
+  draft_pending_multiple_message: ''
+  confirmation_type: page
+  confirmation_url: ''
+  confirmation_title: ''
+  confirmation_message: ''
+  confirmation_attributes: {  }
+  confirmation_back: true
+  confirmation_back_label: ''
+  confirmation_back_attributes: {  }
+  confirmation_exclude_query: false
+  confirmation_exclude_token: false
+  confirmation_update: false
+  limit_total: null
+  limit_total_interval: null
+  limit_total_message: ''
+  limit_total_unique: false
+  limit_user: null
+  limit_user_interval: null
+  limit_user_message: ''
+  limit_user_unique: false
+  entity_limit_total: null
+  entity_limit_total_interval: null
+  entity_limit_user: null
+  entity_limit_user_interval: null
+  purge: none
+  purge_days: null
+  results_disabled: false
+  results_disabled_ignore: false
+  results_customize: false
+  token_view: false
+  token_update: false
+  token_delete: false
+  serial_disabled: false
+access:
+  create:
+    roles:
+      - anonymous
+      - authenticated
+    users: {  }
+    permissions: {  }
+  view_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  purge_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  view_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  administer:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  test:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  configuration:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+handlers:
+  email:
+    id: email
+    handler_id: email
+    label: 'BikeADK Wholesale Order - Admin'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      states:
+        - completed
+      to_mail: doug@bikeadk.com
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: 'BikeADK Wholesale Order Submission'
+      body: _default
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+  email_1:
+    id: email
+    handler_id: email_1
+    label: 'Wholesale Order - Customer'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      states:
+        - completed
+      to_mail: '[webform_submission:values:contact_info:email:raw]'
+      to_options: {  }
+      bcc_mail: ''
+      bcc_options: {  }
+      cc_mail: ''
+      cc_options: {  }
+      from_mail: _default
+      from_options: {  }
+      from_name: _default
+      reply_to: ''
+      return_path: ''
+      sender_mail: ''
+      sender_name: ''
+      subject: 'BikeADK Wholesale Order Received'
+      body: '<div style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(29, 29, 29);font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:13px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:1.5;orphans:2;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Thanks so much for your support of Bike Adirondacks. We’ve received your order and will send a formal estimate for approval shortly.&nbsp;</div><div style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(29, 29, 29);font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:13px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:1.5;orphans:2;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><br>&nbsp;</div><div style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(29, 29, 29);font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:13px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:1.5;orphans:2;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Clip In, Ride On &amp; Be Kind</div><div style="-webkit-text-stroke-width:0px;background-color:rgb(255, 255, 255);color:rgb(29, 29, 29);font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif;font-size:13px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:1.5;orphans:2;text-align:left;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"><div style="line-height:1.5;"><div style="color:rgb(0, 0, 0);font-family:Helvetica;font-size:12px;font-weight:normal;letter-spacing:normal;line-height:1.5;text-decoration:none;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;"><div style="color:rgb(0, 0, 0);font-family:Helvetica;font-size:12px;font-weight:normal;letter-spacing:normal;line-height:1.5;text-decoration:none;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;"><div style="color:rgb(0, 0, 0);letter-spacing:normal;line-height:1.5;text-decoration:none;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;"><div style="line-height:1.5;"><div style="color:rgb(0, 0, 0);font-family:Helvetica;font-size:12px;letter-spacing:normal;line-height:1.5;text-decoration:none;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;">&nbsp;</div><div style="color:rgb(0, 0, 0);font-family:Helvetica;font-size:12px;letter-spacing:normal;line-height:1.5;text-decoration:none;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;"><strong>Doug Haney</strong><br>Bike Adirondacks<br>518.524.4674<span class="yiv4631595846Apple-converted-space"><strong>&nbsp;</strong></span><strong>|</strong>&nbsp;<a style="color:rgb(75, 93, 255);font-weight:normal;text-decoration:none;" href="mailto:doug@bikeadk.com" rel="nofollow noopener noreferrer" ymailto="mailto:doug@bikeadk.com" target="_blank">doug@bikeadk.com</a>&nbsp;</div></div></div></div></div></div></div>'
+      excluded_elements: {  }
+      ignore_access: false
+      exclude_empty: true
+      exclude_empty_checkbox: false
+      exclude_attachments: false
+      html: true
+      attachments: false
+      twig: false
+      theme_name: ''
+      parameters: {  }
+      debug: false
+variants: {  }

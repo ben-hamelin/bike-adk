@@ -5,7 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_panels
     - node.type.page
-    - paragraphs.paragraphs_type.faqs
+    - paragraphs.paragraphs_type.faq
   module:
     - entity_reference_revisions
 id: node.page.field_panels
@@ -22,7 +22,7 @@ settings:
   handler: 'default:paragraph'
   handler_settings:
     target_bundles:
-      faqs: faqs
+      faq: faq
     negate: 1
     target_bundles_drag_drop:
       50_50_promotion:
@@ -33,14 +33,23 @@ settings:
         enabled: false
       faq:
         weight: 9
-        enabled: false
+        enabled: true
       faqs:
         weight: 10
-        enabled: true
+        enabled: false
+      full_width_image:
+        weight: 14
+        enabled: false
+      photo_gallery_slider:
+        weight: 15
+        enabled: false
       promotion:
         weight: 6
         enabled: false
       ride_with_gps_embed:
         weight: 12
+        enabled: false
+      search_panel:
+        weight: 18
         enabled: false
 field_type: entity_reference_revisions

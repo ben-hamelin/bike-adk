@@ -7,7 +7,7 @@ dependencies:
 id: no_full_display
 label: 'No Full Display'
 type: 'canonical_entities:node'
-pattern: 'no-full-display/[node:nid]'
+pattern: '/no-full-display/[node:nid]'
 selection_criteria:
   9503bc79-4f42-44e6-af6d-b27d04e571d9:
     id: 'entity_bundle:node'

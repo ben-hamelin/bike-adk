@@ -6,12 +6,6 @@ dependencies:
     - file
     - image
     - node
-    - sfds
-third_party_settings:
-  sfds:
-    enabled: true
-    mode: global
-    bundle: signature_events
 id: node.field_event_logo
 field_name: field_event_logo
 entity_type: node

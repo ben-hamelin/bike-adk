@@ -9,3 +9,4 @@ entity_type_groups:
     signature_events:
       basic: basic
       advanced: advanced
+tag_trim_end: '|.,-:;/+&([{"'''
