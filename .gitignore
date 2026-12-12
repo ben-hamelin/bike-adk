@@ -62,3 +62,6 @@ Thumbs.db
 
 #IDE cache files
 .idea
+
+# Composer-installed PHP dependencies
+/vendor/
