@@ -19,7 +19,7 @@
     "cweagans/composer-patches": "^1.6",
     "drupal/admin_toolbar": "^3.4",
     "drupal/allowed_formats": "^3.0",
-    "drupal/better_exposed_filters": "^7",
+    "drupal/better_exposed_filters": "^8.0",
     "drupal/captcha": "^1.1",
     "drupal/core-composer-scaffold": "^11.4",
     "drupal/core-recommended": "^11.4",
