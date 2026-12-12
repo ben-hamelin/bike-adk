@@ -1,0 +1,61 @@
+<?php
+
+/**
+ * @file
+ * Install, update and uninstall functions for the Ban module.
+ */
+
+/**
+ * Implements hook_schema().
+ */
+function ban_schema(): array {
+  $schema['ban_ip'] = [
+    'description' => 'Stores banned IP addresses.',
+    'fields' => [
+      'iid' => [
+        'description' => 'Primary Key: unique ID for IP addresses.',
+        'type' => 'serial',
+        'unsigned' => TRUE,
+        'not null' => TRUE,
+      ],
+      'ip' => [
+        'description' => 'IP address',
+        'type' => 'varchar_ascii',
+        'length' => 40,
+        'not null' => TRUE,
+        'default' => '',
+      ],
+    ],
+    'indexes' => [
+      'ip' => ['ip'],
+    ],
+    'primary key' => ['iid'],
+  ];
+  return $schema;
+}
+
+/**
+ * Initiate new "allowlist" ban setting.
+ */
+function ban_update_11001(): void {
+  $config = \Drupal::configFactory()->getEditable('ban.settings');
+  $config->set('allowlist', [])->save();
+}
+
+/**
+ * Remove the deprecated ban config.
+ *
+ * The newly introduced "ban_allowlist" config can be set through the
+ * settings.php (see README).
+ */
+function ban_update_11002(): string {
+  $config = \Drupal::configFactory()->getEditable('ban.settings');
+  $allowlist = $config->get('allowlist');
+  $config->delete();
+  if (!empty($allowlist)) {
+    return t('The following ips are on your allowlist: %ips. Make sure to move them to your "settings.php" "ban_allowlist" setting.', [
+      '%ips' => implode(', ', $allowlist),
+    ]);
+  }
+  return '';
+}

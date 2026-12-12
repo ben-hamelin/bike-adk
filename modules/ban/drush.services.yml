@@ -1,0 +1,21 @@
+services:
+  ban.command.ban_ip:
+    class: Drupal\ban\Command\BanIpCommand
+    arguments: ['@Drupal\ban\BanIpManagerInterface']
+    tags:
+      - { name: console.command }
+  ban.command.unban_ip:
+    class: Drupal\ban\Command\UnbanIpCommand
+    arguments: ['@Drupal\ban\BanIpManagerInterface']
+    tags:
+      - { name: console.command }
+  ban.command.flush:
+    class: Drupal\ban\Command\FlushCommand
+    arguments: ['@Drupal\ban\BanIpManagerInterface']
+    tags:
+      - { name: console.command }
+  ban.command.list:
+    class: Drupal\ban\Command\ListCommand
+    arguments: ['@Drupal\ban\BanIpManagerInterface']
+    tags:
+      - { name: console.command }

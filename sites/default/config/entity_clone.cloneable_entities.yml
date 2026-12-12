@@ -46,3 +46,4 @@ cloneable_entities:
   - media_type
   - media_bulk_config
   - unmanaged_files
+  - design_token

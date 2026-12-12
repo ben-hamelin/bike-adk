@@ -15,8 +15,8 @@ dependencies:
     - node.type.blog
   module:
     - entity_reference_revisions
-    - image
     - metatag
+    - svg_image
     - text
     - user
 id: node.blog.default

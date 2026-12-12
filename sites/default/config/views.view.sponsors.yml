@@ -8,8 +8,8 @@ dependencies:
     - image.style.medium
     - node.type.sponsors
   module:
-    - image
     - node
+    - svg_image
     - user
 id: sponsors
 label: Sponsors

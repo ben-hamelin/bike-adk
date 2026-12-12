@@ -1,0 +1,49 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method Drupal\\ban\\BanIpManager\:\:banIp\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/BanIpManager.php
+
+		-
+			message: '#^Method Drupal\\ban\\BanIpManager\:\:findAll\(\) should return Drupal\\Core\\Database\\StatementInterface but returns Drupal\\Core\\Database\\StatementInterface\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: src/BanIpManager.php
+
+		-
+			message: '#^Method Drupal\\ban\\BanIpManager\:\:unbanIp\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/BanIpManager.php
+
+		-
+			message: '#^Method Drupal\\ban\\BanIpManagerInterface\:\:banIp\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/BanIpManagerInterface.php
+
+		-
+			message: '#^Method Drupal\\ban\\BanIpManagerInterface\:\:unbanIp\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/BanIpManagerInterface.php
+
+		-
+			message: '#^Method Drupal\\ban\\Form\\BanAdmin\:\:submitForm\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Form/BanAdmin.php
+
+		-
+			message: '#^Method Drupal\\ban\\Form\\BanAdmin\:\:validateForm\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Form/BanAdmin.php
+
+		-
+			message: '#^Method Drupal\\ban\\Form\\BanDelete\:\:submitForm\(\) has no return type specified\.$#'
+			identifier: missingType.return
+			count: 1
+			path: src/Form/BanDelete.php

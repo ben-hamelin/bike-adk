@@ -65,3 +65,4 @@ Thumbs.db
 
 # Composer-installed PHP dependencies
 /vendor/
+/autoload_runtime.php

@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.route.field_tags
     - node.type.route
   module:
-    - text
+    - text_with_summary
     - user
 id: node.route.teaser
 targetEntityType: node

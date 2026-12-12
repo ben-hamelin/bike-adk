@@ -1,0 +1,14 @@
+{
+    "name": "drupal/ban",
+    "description": "Allows banning visits from specific IP addresses.",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/ban",
+    "support": {
+        "issues": "https://www.drupal.org/project/issues/ban",
+        "source": "https://git.drupalcode.org/project/ban"
+    },
+    "require": {
+        "drupal/core": "^11 || ^12"
+    }
+}

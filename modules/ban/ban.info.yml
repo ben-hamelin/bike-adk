@@ -1,0 +1,10 @@
+name: Ban
+type: module
+description: 'Allows banning visits from specific IP addresses.'
+core_version_requirement: ^11.2 || ^12
+configure: ban.admin_page
+
+# Information added by Drupal.org packaging script on 2026-11-19
+version: '1.1.1'
+project: 'ban'
+datestamp: 1795080392

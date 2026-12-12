@@ -1,0 +1,4 @@
+ban.admin_page:
+  title: 'Ban list'
+  route_name: ban.admin_page
+  base_route: ban.admin_page

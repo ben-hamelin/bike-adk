@@ -25,13 +25,14 @@ dependencies:
     - node.type.signature_events
   module:
     - datetime
-    - image
     - image_widget_crop
     - inline_entity_form
     - link
     - paragraphs
     - path
+    - svg_image
     - text
+    - text_with_summary
 id: node.signature_events.default
 targetEntityType: node
 bundle: signature_events
