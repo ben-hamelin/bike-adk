@@ -4,6 +4,10 @@ if (getenv('DDEV_PROJECT') !== 'bike-adk-test') {
 }
 // These changes belong only to the disposable database, after config import.
 $factory = \Drupal::configFactory();
+$mail = $factory->getEditable('system.mail');
+$interfaces = array_fill_keys(array_keys($mail->get('interface') ?? []), 'test_mail_collector');
+$interfaces['default'] = 'test_mail_collector';
+$mail->set('interface', $interfaces)->save();
 // Fixture photos are downsized; production pixel-coordinate crops cannot be reused.
 $cropStorage = \Drupal::entityTypeManager()->getStorage('crop');
 $cropStorage->delete($cropStorage->loadMultiple());

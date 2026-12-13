@@ -83,6 +83,7 @@ test('photo lightbox opens and closes', async ({ page }) => {
   await expect(photo).toBeVisible();
   await photo.click();
   await expect(page.locator('.fslightbox-container')).toBeVisible();
+  await expect.poll(() => page.locator('.fslightbox-container img').first().evaluate((image: HTMLImageElement) => image.naturalWidth)).toBeGreaterThan(0);
   await page.keyboard.press('Escape');
   await expect(page.locator('.fslightbox-container')).toBeHidden();
 });
