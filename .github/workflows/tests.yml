@@ -12,7 +12,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: site-tests-${{ github.head_ref || github.ref_name }}-${{ inputs.upgrade && 'upgrade' || github.event_name == 'workflow_dispatch' && 'manual' || 'current' }}
+  group: site-tests-${{ github.event_name }}-${{ github.head_ref || github.ref_name }}-${{ inputs.upgrade && 'upgrade' || 'current' }}
   cancel-in-progress: true
 jobs:
   quality:
