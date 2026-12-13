@@ -26,6 +26,6 @@ The fixture includes a separately sanitized `database-d10.sql.gz`. `npm run test
 
 ## GitHub and launch
 
-Develop on feature branches and open a PR into `main`. Source checks and Visitor acceptance feed the required Release test gate. Pushes and PRs run the suite automatically. A fork PR cannot access private fixtures and requires a maintainer to review and import the changes onto a trusted repository branch. A skipped acceptance job does not pass the release gate.
+Develop on feature branches and open a PR into `main`. Source checks and Visitor acceptance feed the required Release test gate on PRs and pushes to main. Branch pushes report a separate Branch test gate, and manual current-fixture runs report a Manual test gate. This prevents a cancelled branch run from leaving a duplicate failed required check on a passing PR. Pushes and PRs run the suite automatically. A fork PR cannot access private fixtures and requires a maintainer to review and import the changes onto a trusted repository branch. A skipped acceptance job does not pass the release gate.
 
 Before deploying, run the manual upgrade rehearsal on the proposed release commit and complete editorial and integration acceptance checks. Automated checks exercise the fixture content and visitor workflows. Production operations still require explicit permission.

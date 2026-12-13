@@ -12,7 +12,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: site-tests-${{ github.head_ref || github.ref_name }}-${{ inputs.upgrade && 'upgrade' || 'current' }}
+  group: site-tests-${{ github.head_ref || github.ref_name }}-${{ inputs.upgrade && 'upgrade' || github.event_name == 'workflow_dispatch' && 'manual' || 'current' }}
   cancel-in-progress: true
 jobs:
   quality:
@@ -87,7 +87,7 @@ jobs:
             test-results/
           retention-days: 7
   gate:
-    name: ${{ inputs.upgrade && 'Upgrade rehearsal gate' || 'Release test gate' }}
+    name: ${{ inputs.upgrade && 'Upgrade rehearsal gate' || github.event_name == 'workflow_dispatch' && 'Manual test gate' || github.event_name == 'push' && github.ref != 'refs/heads/main' && 'Branch test gate' || 'Release test gate' }}
     if: always()
     needs: [quality, acceptance]
     runs-on: ubuntu-24.04
