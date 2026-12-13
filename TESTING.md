@@ -12,7 +12,9 @@ Re-run `npm run test:prepare` after changing app source or exported config when 
 
 Browsers run in the version-pinned official Linux Playwright image. Apple Silicon uses native Linux ARM browsers because x86 emulation can crash Chromium. GitHub runs Linux x86. Review CI screenshot differences when architecture or browser versions change. Screenshot baselines cover the first viewport on the homepage, road search, event detail, and contact form at desktop and mobile widths.
 
-Use `npm run test:visual:update` to deliberately regenerate baselines, inspect the changed images, and commit accepted changes. Normal CI never updates baselines. View failures with `npm run test:report`; traces, screenshots, and logs are retained for seven days in GitHub Actions. A test passing only after a retry still fails the gate.
+Use `npm run test:visual:update` to deliberately regenerate baselines, inspect the changed images, and commit accepted changes. Visual checks let jQuery startup animations finish before pausing the browser clock. Freezing `Date.now()` during startup leaves menu animations unfinished. Normal CI never updates baselines. View failures with `npm run test:report`; traces, screenshots, and logs are retained for seven days in GitHub Actions. A test passing only after a retry still fails the gate.
+
+The project's Mutagen configuration excludes temporary test reports, runtime state, and browser crash dumps. After changing that configuration, run `ddev mutagen reset` and `ddev start` to recreate the file-sync cache. Database volumes are preserved.
 
 ## Fixtures
 

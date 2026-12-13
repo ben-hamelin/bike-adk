@@ -25,3 +25,27 @@
 # Local editor metadata and Composer-generated recipe scaffolding
 /.idea/
 /recipes/
+/libraries/
+/profiles/*
+!/profiles/custom/
+*.core
+
+# Drupal Composer scaffold files
+/.csslintrc
+/.editorconfig
+/.eslintignore
+/.eslintrc.json
+/.gitattributes
+/.ht.router.php
+/.htaccess
+/INSTALL.txt
+/autoload.php
+/example.gitignore
+/index.php
+/robots.txt
+/update.php
+/sites/README.txt
+/sites/example.sites.php
+/sites/example.settings.local.php
+/sites/default/default.services.yml
+/sites/default/default.settings.php
