@@ -9,5 +9,6 @@
     "/find-ride/gravel",
     "/find-ride/mountain",
     "/find-ride/region"
-  ]
+  ],
+  "lightbox": "/page-gallery-test"
 }

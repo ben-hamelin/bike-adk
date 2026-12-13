@@ -1,0 +1,2 @@
+# Fixture maintenance only. Browser test runs do not need Pillow.
+Pillow==11.1.0

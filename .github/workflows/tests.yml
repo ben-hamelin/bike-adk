@@ -28,6 +28,8 @@ jobs:
       - run: npm ci
       - run: npm run test:check
       - run: composer validate --no-check-publish
+      - name: Check custom PHP syntax
+        run: find modules/custom themes/custom tests/drupal -type f \( -name '*.php' -o -name '*.module' -o -name '*.theme' \) -print0 | xargs -0 -n1 php -l
   acceptance:
     name: Visitor acceptance
     runs-on: ubuntu-24.04

@@ -65,3 +65,24 @@ test('contact validation and successful locally captured submission', async ({ p
   await form.getByRole('button', { name: 'Send message' }).click();
   await expect(page.locator('body')).toContainText(/Thanks for reaching out! We'll get in touch with you soon\./);
 });
+
+
+test('empty ride results remain usable', async ({ page }) => {
+  await page.goto('/find-ride/road');
+  const form = page.locator('form[id^="views-exposed-form-find-a-ride"]');
+  for (const box of await form.locator('input[type="checkbox"]').all()) await box.check();
+  await form.locator('input[type="submit"]').click();
+  await expect(page.getByRole('heading', { name: 'Your Rides', exact: true })).toBeVisible();
+  await expect(page.locator('.tab__component .tab-toggle')).toHaveCount(0);
+  await expect(form).toBeVisible();
+});
+
+test('photo lightbox opens and closes', async ({ page }) => {
+  await page.goto(fixture.lightbox);
+  const photo = page.locator('a[data-fslightbox]').first();
+  await expect(photo).toBeVisible();
+  await photo.click();
+  await expect(page.locator('.fslightbox-container')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.locator('.fslightbox-container')).toBeHidden();
+});

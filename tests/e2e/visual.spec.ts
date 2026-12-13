@@ -10,6 +10,12 @@ for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road',
       document.querySelectorAll<HTMLImageElement>('img').forEach(image => image.loading = 'eager');
       await document.fonts.ready;
       await Promise.all([...document.images].map(image => image.decode().catch(() => undefined)));
+      for (const element of document.querySelectorAll('.slick-initialized')) {
+        const slider = (element as HTMLElement & { slick: { slickPause(): void; slickGoTo(index: number, skipAnimation: boolean): void; setPosition(): void } }).slick;
+        slider.slickPause();
+        slider.slickGoTo(0, true);
+        slider.setPosition();
+      }
     });
     const broken = await page.locator('img').evaluateAll(images => images.filter(image => {
       const rect = image.getBoundingClientRect();
