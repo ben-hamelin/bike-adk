@@ -13,7 +13,7 @@ dependencies:
     - metatag
     - paragraphs
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: sb0qCkzU_8mNq29NehYAU8jCBXWPLeX0UN8sYFVGVcw
 id: node.page.default

@@ -1,0 +1,14 @@
+{
+  "repository": "ben-hamelin/bike-adk-test-fixtures",
+  "release": "fixture-2026-12-13-v1",
+  "manifestSha256": "5ea9e891331820e0bb9a86e53d3dab7d333334cef8ae5d802f618da0382d8a42",
+  "event": "/events/weekender-paul-smiths-college",
+  "contact": "/form/contact",
+  "rides": [
+    "/find-ride/road",
+    "/find-ride/gravel",
+    "/find-ride/mountain",
+    "/find-ride/region"
+  ],
+  "lightbox": "/blog/stratton-ride-raises-9000-area-youth-programs"
+}

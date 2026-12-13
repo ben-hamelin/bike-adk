@@ -8,7 +8,7 @@ dependencies:
     - image.style.1440x1000
     - paragraphs.paragraphs_type.full_width_image
   module:
-    - image
+    - svg_image
 id: paragraph.full_width_image.default
 targetEntityType: paragraph
 bundle: full_width_image

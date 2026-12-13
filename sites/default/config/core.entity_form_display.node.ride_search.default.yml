@@ -11,10 +11,10 @@ dependencies:
     - image.style.thumbnail
     - node.type.ride_search
   module:
-    - image
     - paragraphs
     - path
-    - text
+    - svg_image
+    - text_with_summary
 id: node.ride_search.default
 targetEntityType: node
 bundle: ride_search
@@ -108,6 +108,11 @@ content:
       match_limit: 10
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
+    region: content
+    settings: {  }
     third_party_settings: {  }
 hidden:
   promote: true

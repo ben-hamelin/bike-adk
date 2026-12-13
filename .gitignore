@@ -15,3 +15,9 @@
 *.gz
 *.key
 .DS_Store
+/node_modules/
+/playwright-report/
+/test-results/
+/.test-runtime/
+/.env.test.local
+/autoload_runtime.php

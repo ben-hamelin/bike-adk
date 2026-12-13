@@ -1,5 +1,5 @@
 custom-css:
-  version: 1.x
+  version: 1.1.0
   css:
     theme:
       assets/css/style.css: {}
@@ -28,7 +28,7 @@ custom-js:
     assets/js/app.js: {}
 
 slick:
-  version: 1.x
+  version: 1.9.0-d11.1
   css:
     theme:
       assets/js/plugins/slick/slick.css: {}

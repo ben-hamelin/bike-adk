@@ -24,7 +24,7 @@ dependencies:
     - field.field.node.signature_events.field_tracking_scripts
     - node.type.signature_events
   module:
-    - text
+    - text_with_summary
     - user
 id: node.signature_events.teaser
 targetEntityType: node

@@ -207,3 +207,8 @@ div.faq-text > ul {
   margin-left: 2em;
   list-style: disc;
 }
+
+/* Keep the contact form's first label below the fixed site header. */
+.webform-submission-contact-form {
+  padding-top: 2rem;
+}

@@ -1,0 +1,26 @@
+{
+  "name": "bike-adk-tests",
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test:check": "tsc --noEmit && node --check tests/scripts/environment.mjs && node --check tests/scripts/browser.mjs",
+    "test:smoke": "playwright test --project=smoke",
+    "test:prepare": "node tests/scripts/environment.mjs prepare",
+    "test:local": "node tests/scripts/environment.mjs prepare && node tests/scripts/browser.mjs acceptance",
+    "test:acceptance": "node tests/scripts/browser.mjs acceptance",
+    "test:ui": "node tests/scripts/browser.mjs ui",
+    "test:visual": "node tests/scripts/browser.mjs visual",
+    "test:visual:update": "node tests/scripts/browser.mjs visual-update",
+    "test:upgrade": "node tests/scripts/environment.mjs prepare --upgrade && node tests/scripts/browser.mjs acceptance",
+    "test:health": "node tests/scripts/environment.mjs health",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3"
+  },
+  "type": "module"
+}
