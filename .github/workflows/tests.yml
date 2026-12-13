@@ -43,7 +43,8 @@ jobs:
       - run: npm ci
       - uses: ddev/github-action-setup-ddev@fdf2f5c97943bae638f31df6df86f1defa6210c0 # v1
         with:
-          version: v1.25.5
+          version: 1.25.5
+          autostart: false
       - name: Restore private fixture and prepare disposable site
         env:
           FIXTURE_SSH_KEY: ${{ secrets.FIXTURE_SSH_KEY }}
