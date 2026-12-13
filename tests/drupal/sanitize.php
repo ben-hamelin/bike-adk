@@ -10,8 +10,16 @@ $factory = \Drupal::configFactory();
 foreach (['webform_submission_data', 'webform_submission', 'sessions', 'watchdog', 'queue', 'protected_pages', 'users_data', 'key_value_expire', 'captcha_sessions', 'honeypot_user', 'config_export', 'config_import', 'config_snapshot'] as $table) {
   if ($database->schema()->tableExists($table)) $database->truncate($table)->execute();
 }
-// Drupal's schema/update registries are required. Other key/value data is runtime state.
-$database->delete('key_value')->condition('collection', ['system.schema', 'post_update'], 'NOT IN')->execute();
+// Installed entity/schema definitions and update registries are required by upgrade hooks.
+$migrationCollections = [
+  'system.schema',
+  'post_update',
+  'core.equivalent_updates',
+  'entity.definitions.installed',
+  'entity.storage_schema.sql',
+  'entity.definitions.bundle_field_map',
+];
+$database->delete('key_value')->condition('collection', $migrationCollections, 'NOT IN')->execute();
 foreach ($database->schema()->findTables('cache%') as $table) $database->truncate($table)->execute();
 foreach ($manager->getStorage('user')->loadMultiple() as $user) {
   if (!$user->id()) continue;

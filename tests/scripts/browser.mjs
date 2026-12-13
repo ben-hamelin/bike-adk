@@ -6,6 +6,8 @@ const mode = process.argv[2] || 'acceptance';
 if (!existsSync(join(runtime, 'environment.json'))) throw new Error('Run npm run test:prepare first.');
 const state = JSON.parse(readFileSync(join(runtime, 'environment.json')));
 if (state.workspace !== workspace) throw new Error('Prepared workspace differs from the selected workspace.');
+const pin = JSON.parse(readFileSync(join(root, 'tests/fixture.json')));
+if (state.fixture !== pin.release || state.manifestSha256 !== pin.manifestSha256) throw new Error('Fixture pin changed. Run npm run test:prepare before reusing this workspace.');
 const version = JSON.parse(readFileSync(join(root, 'package.json'))).devDependencies['@playwright/test'];
 const args = ['run', '--rm', '--init', '--ipc=host', '--ulimit=core=0', `--platform=linux/${process.arch === 'arm64' ? 'arm64' : 'amd64'}`,
   '--network=ddev-bike-adk-test_default', '-v', `${root}:/work`, '-w', '/work',

@@ -8,7 +8,7 @@ Use Node 24 (`nvm use`), DDEV, Docker, and `npm ci`. Install the smoke browser o
 
 The default disposable workspace is `~/.cache/bike-adk-acceptance/site`. `BIKE_TEST_WORKSPACE` can select a different empty directory. A populated directory must already identify itself as `bike-adk-test`. The fixture cache is `~/.cache/bike-adk-acceptance/fixture`; `BIKE_TEST_FIXTURE` can select an existing verified fixture directory. A pinned manifest and per-file checksums prevent using an unintended database.
 
-After preparation, use `npm run test:acceptance`, `npm run test:ui`, or `npm run test:visual`. UI mode is available at `http://localhost:9323`. Full tests submit synthetic contact messages only in the isolated project. Mail is captured through Drupal's test mail collector. CAPTCHA, marketing requests, and external handlers receive test-only treatment. External payment and registration services need separate manual checks.
+Re-run `npm run test:prepare` after changing app source or exported config when using the reuse/UI commands. After preparation, use `npm run test:acceptance`, `npm run test:ui`, or `npm run test:visual`. UI mode is available at `http://localhost:9323`. Full tests submit synthetic contact messages only in the isolated project. Mail is captured through Drupal's test mail collector. CAPTCHA, marketing requests, and external handlers receive test-only treatment. External payment and registration services need separate manual checks.
 
 Browsers run in the version-pinned official Linux Playwright image. Apple Silicon uses native Linux ARM browsers because x86 emulation can crash Chromium. GitHub runs Linux x86. Review CI screenshot differences when architecture or browser versions change. Screenshot baselines cover the first viewport on the homepage, road search, event detail, and contact form at desktop and mobile widths.
 
@@ -20,7 +20,7 @@ The private `ben-hamelin/bike-adk-test-fixtures` repository publishes tagged fix
 
 Fixture maintenance runs against a disposable clone. Copy `tests/drupal/sanitize.php` and `audit.php` into that clone, import an authorized backup, and run both with `ddev drush php:script`. The sanitizer replaces accounts and credentials, removes submissions and private content, and emits `.ddev/fixture-media.json`. Export the sanitized database, then use `tests/scripts/build-fixture.py` with the pinned Pillow version from `tests/fixture-requirements.txt` to package allowlisted public media and permitted licensed assets. `--extra-media` supplies a directory of public images missing from the local source. Photos are downsized and metadata removed. Test setup clears pixel-coordinate crop records and uses centered image-style crops for those resized photos. Editorial crop placement requires separate manual acceptance. Review the resulting database, missing-media manifest, and assets before publishing a new immutable release and updating its checksum.
 
-The fixture includes a separately sanitized `database-d10.sql.gz`. `npm run test:upgrade` starts with that database, applies the checked-out Drupal 11 updates, and runs the suite. The manual GitHub workflow exposes the same upgrade option.
+The fixture includes a separately sanitized `database-d10.sql.gz`. `npm run test:upgrade` starts with that database, applies the checked-out Drupal 11 updates, and runs the suite. The manual GitHub workflow exposes the same upgrade option and reports a separate Upgrade rehearsal gate, so it can run alongside the normal release check.
 
 ## GitHub and launch
 

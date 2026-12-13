@@ -21,3 +21,7 @@
 /.test-runtime/
 /.env.test.local
 /autoload_runtime.php
+
+# Local editor metadata and Composer-generated recipe scaffolding
+/.idea/
+/recipes/

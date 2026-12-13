@@ -91,7 +91,7 @@ function prepare() {
   ddev(['drush', 'php:script', 'tests/drupal/verify-config.php']);
   ddev(['drush', 'php:script', 'tests/drupal/prepare.php']);
   ddev(['drush', 'cr']);
-  writeFileSync(join(runtime, 'environment.json'), JSON.stringify({ workspace, baseURL: 'http://ddev-bike-adk-test-web', fixture: pin.release }));
+  writeFileSync(join(runtime, 'environment.json'), JSON.stringify({ workspace, fixture: pin.release, manifestSha256: pin.manifestSha256 }));
   health();
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
