@@ -2,10 +2,18 @@ import { test, expect, fixture } from './support.js';
 for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road', event: fixture.event, contact: fixture.contact })) {
   test(`${name} visual baseline`, async ({ page }, info) => {
     expect(process.env.BIKE_TEST_DISPOSABLE).toBe('1');
-    await page.clock.setFixedTime(new Date('2026-12-13T12:00:00Z'));
+    // jQuery measures animation progress with Date.now(), so let time advance
+    // during startup and pause only after the menu animation has completed.
+    await page.clock.install({ time: new Date('2026-12-13T11:59:00Z') });
     await page.goto(String(path));
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.addStyleTag({ content: '*,*::before,*::after { animation:none!important; transition:none!important; }' });
+    await page.waitForFunction(() => {
+      const jquery = (window as unknown as {
+        jQuery: ((selector: string) => { length: number }) & { isReady: boolean };
+      }).jQuery;
+      return jquery?.isReady && jquery(':animated').length === 0;
+    });
     await page.evaluate(async () => {
       document.querySelectorAll<HTMLImageElement>('img').forEach(image => image.loading = 'eager');
       await document.fonts.ready;
@@ -17,6 +25,7 @@ for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road',
         slider.setPosition();
       }
     });
+    await page.clock.pauseAt(new Date('2026-12-13T12:00:00Z'));
     const broken = await page.locator('img').evaluateAll(images => images.filter(image => {
       const rect = image.getBoundingClientRect();
       return rect.width > 0 && rect.height > 0 && rect.top < innerHeight && rect.bottom > 0 && (image as HTMLImageElement).naturalWidth === 0;

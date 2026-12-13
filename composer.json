@@ -71,10 +71,12 @@
   },
   "extra": {
     "drupal-scaffold": {
+      "gitignore": false,
       "locations": {
         "web-root": "./"
       },
       "file-mapping": {
+        "[web-root]/README.md": false,
         "[web-root]/sites/development.services.yml": false
       }
     },
