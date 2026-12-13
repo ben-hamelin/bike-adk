@@ -1,6 +1,13 @@
 <?php
 if (getenv('DDEV_PROJECT') !== 'bike-adk-test') throw new \RuntimeException('Test project required.');
 $db = \Drupal::database();
+$definitionCount = (int) $db->select('key_value', 'k')
+  ->condition('collection', 'entity.definitions.installed')
+  ->condition('name', 'path_alias.entity_type')
+  ->countQuery()->execute()->fetchField();
+if ($definitionCount !== 1) {
+  throw new \RuntimeException('Fixture lacks the installed path_alias schema definition required by upgrade hooks.');
+}
 $checks = [
   'submissions' => (int) $db->select('webform_submission')->countQuery()->execute()->fetchField(),
   'sessions' => (int) $db->select('sessions')->countQuery()->execute()->fetchField(),
