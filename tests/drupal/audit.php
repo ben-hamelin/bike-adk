@@ -10,6 +10,20 @@ $checks = [
 foreach (['config_export', 'config_import', 'config_snapshot'] as $table) {
   if ($db->schema()->tableExists($table)) $checks[$table] = (int) $db->select($table)->countQuery()->execute()->fetchField();
 }
+$secretCount = 0;
+$inspect = function ($value, $key = '') use (&$inspect, &$secretCount) {
+  if (is_array($value)) {
+    foreach ($value as $name => $item) $inspect($item, (string) $name);
+  }
+  elseif (is_string($value) && $value !== '' && preg_match('/(?:password|api.?key|secret.?key|private.?key|secret|access.?token|refresh.?token|client.?id|merchant.?id|location.?id)$/i', $key)) {
+    $secretCount++;
+  }
+};
+$storage = \Drupal::service('config.storage');
+foreach ($storage->listAll() as $name) $inspect($storage->read($name));
+$checks['secret_values'] = $secretCount;
+$checks['unpublished_nodes'] = (int) $db->select('node_field_data', 'n')->condition('status', 0)->countQuery()->execute()->fetchField();
+$checks['active_accounts'] = (int) $db->select('users_field_data', 'u')->condition('uid', 0, '>')->condition('status', 1)->countQuery()->execute()->fetchField();
 foreach ($checks as $name => $count) {
   if ($count) throw new \RuntimeException("Fixture audit failed: $name ($count)");
 }

@@ -1,6 +1,6 @@
 import { test, expect, fixture } from './support.js';
 for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road', event: fixture.event, contact: fixture.contact })) {
-  test(`${name} visual baseline`, async ({ page }) => {
+  test(`${name} visual baseline`, async ({ page }, info) => {
     expect(process.env.BIKE_TEST_DISPOSABLE).toBe('1');
     await page.clock.setFixedTime(new Date('2026-12-13T12:00:00Z'));
     await page.goto(String(path));
@@ -22,6 +22,9 @@ for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road',
       return rect.width > 0 && rect.height > 0 && rect.top < innerHeight && rect.bottom > 0 && (image as HTMLImageElement).naturalWidth === 0;
     }).map(image => image.getAttribute('src')));
     expect(broken, 'Visible fixture images must load before approving a baseline').toEqual([]);
+    const candidate = info.outputPath('baseline-candidate.png');
+    await page.screenshot({ path: candidate, scale: 'css', animations: 'disabled', mask: [page.locator('#instafeed')] });
+    await info.attach('baseline-candidate', { path: candidate, contentType: 'image/png' });
     await expect(page).toHaveScreenshot(`${name}.png`, { fullPage: false, mask: [page.locator('#instafeed')] });
   });
 }

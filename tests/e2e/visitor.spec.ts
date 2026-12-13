@@ -16,6 +16,11 @@ test('navigation and mobile menu', async ({ page, isMobile }) => {
   }
   await expect(menu.getByRole('link', { name: /Events/, exact: false, includeHidden: true }).first()).toBeAttached();
   await expect(page.locator('a[href="/find-ride/road"]').first()).toBeAttached();
+  if (isMobile) await page.locator('.mobileBtnWrapper__icon').click();
+  const navigation = page.waitForResponse(response => response.url().endsWith('/signature-events') && response.request().isNavigationRequest());
+  await menu.getByRole('link', { name: 'Events', exact: true }).click();
+  expect((await navigation).status()).toBe(200);
+  await expect(page).toHaveURL(/\/signature-events$/);
 });
 
 for (const path of fixture.rides as string[]) {
@@ -25,6 +30,9 @@ for (const path of fixture.rides as string[]) {
     await expect(form).toBeVisible();
     const boxes = form.locator('input[type="checkbox"]');
     expect(await boxes.count()).toBeGreaterThan(0);
+    const map = page.locator('iframe[src*="ridewithgps.com"], iframe[src*="trailforks.com"]').first();
+    await expect(map).toBeAttached();
+    await expect(map).toHaveAttribute('src', /(?:id|rid)=\d+/);
     const initial = await page.locator('.tab__component .tab-toggle').allTextContents();
     await boxes.first().check();
     const submit = form.locator('input[type="submit"]');
@@ -72,7 +80,7 @@ test('empty ride results remain usable', async ({ page }) => {
   const form = page.locator('form[id^="views-exposed-form-find-a-ride"]');
   for (const box of await form.locator('input[type="checkbox"]').all()) await box.check();
   await form.locator('input[type="submit"]').click();
-  await expect(page.getByRole('heading', { name: 'Your Rides', exact: true })).toBeVisible();
+  await expect(page.getByText("Sorry, we couldn't find any rides to match your search.", { exact: true })).toBeVisible();
   await expect(page.locator('.tab__component .tab-toggle')).toHaveCount(0);
   await expect(form).toBeVisible();
 });
