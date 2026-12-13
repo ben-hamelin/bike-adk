@@ -1,0 +1,100 @@
+name: Site tests
+on:
+  push:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      upgrade:
+        description: Rehearse the Drupal 10 database upgrade
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: site-tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  quality:
+    name: Source checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run test:check
+      - run: composer validate --no-check-publish
+  acceptance:
+    name: Visitor acceptance
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    # Fork code cannot receive the private fixture credential. A missing acceptance run blocks the gate below.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - uses: ddev/github-action-setup-ddev@fdf2f5c97943bae638f31df6df86f1defa6210c0 # v1
+        with:
+          version: v1.25.5
+      - name: Restore private fixture and prepare disposable site
+        env:
+          FIXTURE_SSH_KEY: ${{ secrets.FIXTURE_SSH_KEY }}
+          UPGRADE: ${{ inputs.upgrade || false }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$FIXTURE_SSH_KEY" || { echo 'FIXTURE_SSH_KEY is required for visitor acceptance'; exit 1; }
+          fixture_key="$RUNNER_TEMP/fixture-key"
+          printf '%s\n' "$FIXTURE_SSH_KEY" > "$fixture_key"
+          chmod 600 "$fixture_key"
+          trap 'rm -f "$fixture_key"' EXIT
+          export GIT_SSH_COMMAND="ssh -i $fixture_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$GITHUB_WORKSPACE/tests/github-known-hosts"
+          if [ "$UPGRADE" = true ]; then
+            node tests/scripts/environment.mjs prepare --upgrade
+          else
+            npm run test:prepare
+          fi
+      - name: Run visitor and screenshot tests
+        run: npm run test:acceptance
+      - name: Collect disposable logs
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p test-results
+          test_site="$HOME/.cache/bike-adk-acceptance/site"
+          if [ -f "$test_site/.ddev/config.yaml" ]; then
+            cd "$test_site"
+            ddev logs > "$GITHUB_WORKSPACE/test-results/ddev.log" 2>&1 || true
+            ddev drush watchdog:show --count=30 > "$GITHUB_WORKSPACE/test-results/drupal.log" 2>&1 || true
+          fi
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: visitor-test-results
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+  gate:
+    name: Release test gate
+    if: always()
+    needs: [quality, acceptance]
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require both successful checks
+        env:
+          QUALITY: ${{ needs.quality.result }}
+          ACCEPTANCE: ${{ needs.acceptance.result }}
+        run: |
+          test "$QUALITY" = success && test "$ACCEPTANCE" = success || {
+            echo 'Source checks and visitor acceptance must both succeed. Fork PRs need a maintainer-controlled branch run.'
+            exit 1
+          }

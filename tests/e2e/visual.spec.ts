@@ -1,0 +1,21 @@
+import { test, expect, fixture } from './support.js';
+for (const [name, path] of Object.entries({ home: '/', rides: '/find-ride/road', event: fixture.event, contact: fixture.contact })) {
+  test(`${name} visual baseline`, async ({ page }) => {
+    expect(process.env.BIKE_TEST_DISPOSABLE).toBe('1');
+    await page.clock.setFixedTime(new Date('2026-12-13T12:00:00Z'));
+    await page.goto(String(path));
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.addStyleTag({ content: '*,*::before,*::after { animation:none!important; transition:none!important; }' });
+    await page.evaluate(async () => {
+      document.querySelectorAll<HTMLImageElement>('img').forEach(image => image.loading = 'eager');
+      await document.fonts.ready;
+      await Promise.all([...document.images].map(image => image.decode().catch(() => undefined)));
+    });
+    const broken = await page.locator('img').evaluateAll(images => images.filter(image => {
+      const rect = image.getBoundingClientRect();
+      return rect.width > 0 && rect.height > 0 && rect.top < innerHeight && rect.bottom > 0 && image.naturalWidth === 0;
+    }).map(image => image.getAttribute('src')));
+    expect(broken, 'Visible fixture images must load before approving a baseline').toEqual([]);
+    await expect(page).toHaveScreenshot(`${name}.png`, { fullPage: false, mask: [page.locator('#instafeed')] });
+  });
+}

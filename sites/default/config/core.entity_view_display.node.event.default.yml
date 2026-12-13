@@ -14,8 +14,8 @@ dependencies:
     - node.type.event
   module:
     - datetime
-    - image
     - options
+    - svg_image
     - text
     - user
 id: node.event.default

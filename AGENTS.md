@@ -15,6 +15,10 @@ Drupal Composer legacy layout with the repository root as the webroot. Custom co
 
 Production operations require explicit permission before any write, including config exports, cache rebuilds, database updates, or deployments. Read-only SSH inspection and downloads are permitted. Local private connection details and backups live in `../bike-adk-private/OPERATIONS.md`.
 
-The Pantheon `origin` is historical. The public GitHub remote is named `github`. Review every publication for secrets and private data. Keep database dumps, private settings, credentials, and uploaded content outside Git. Preserve existing local work before refreshing production files.
+The primary remote `origin` points to `git@github.com:ben-hamelin/bike-adk.git`. Review every publication for secrets and private data. Keep database dumps, private settings, credentials, and uploaded content outside Git. Preserve existing local work before refreshing production files.
 
-The local `production-refresh` and `drupal11-preparation` branches retain historical private configuration. Public `github/main` has independent reviewed history. Publish updates through the reviewed snapshot checkout at `../bike-adk-private/public-snapshot`, clearing secrets and excluding licensed assets before committing there. Never push local private-history branches to GitHub.
+Use reviewed source on `main` and feature branches in this checkout. Require the Release test gate before merging. Keep private fixtures and licensed assets in `ben-hamelin/bike-adk-test-fixtures`. Historical branches retain private configuration and must not be merged into the reviewed public main history.
+
+## Tests
+
+Use Node 24 and `npm ci`. `npm run test:smoke` is read-only against the current local site. `npm run test:local` restores fixtures only into the isolated `bike-adk-test` DDEV project and tests the current working tree. `npm run test:upgrade` rehearses the Drupal 10 database upgrade there. See TESTING.md for fixture maintenance, UI mode, visual baselines, and CI. Never update screenshot baselines automatically to conceal a failure.

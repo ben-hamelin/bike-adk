@@ -1,0 +1,16 @@
+<?php
+if (getenv('DDEV_PROJECT') !== 'bike-adk-test') throw new \RuntimeException('Test project required.');
+$db = \Drupal::database();
+$checks = [
+  'submissions' => (int) $db->select('webform_submission')->countQuery()->execute()->fetchField(),
+  'sessions' => (int) $db->select('sessions')->countQuery()->execute()->fetchField(),
+  'private_files' => (int) $db->select('file_managed', 'f')->condition('uri', 'private://%', 'LIKE')->countQuery()->execute()->fetchField(),
+  'real_accounts' => (int) $db->select('users_field_data', 'u')->condition('uid', 0, '>')->condition('mail', '%@example.test', 'NOT LIKE')->countQuery()->execute()->fetchField(),
+];
+foreach (['config_export', 'config_import', 'config_snapshot'] as $table) {
+  if ($db->schema()->tableExists($table)) $checks[$table] = (int) $db->select($table)->countQuery()->execute()->fetchField();
+}
+foreach ($checks as $name => $count) {
+  if ($count) throw new \RuntimeException("Fixture audit failed: $name ($count)");
+}
+echo json_encode($checks) . PHP_EOL;

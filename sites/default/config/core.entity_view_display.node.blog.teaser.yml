@@ -15,8 +15,8 @@ dependencies:
     - image.style.600x400
     - node.type.blog
   module:
-    - image
-    - text
+    - svg_image
+    - text_with_summary
     - user
 id: node.blog.teaser
 targetEntityType: node

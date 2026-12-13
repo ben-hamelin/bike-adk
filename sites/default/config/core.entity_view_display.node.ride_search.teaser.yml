@@ -11,7 +11,7 @@ dependencies:
     - field.field.node.ride_search.field_search_type
     - node.type.ride_search
   module:
-    - text
+    - text_with_summary
     - user
 id: node.ride_search.teaser
 targetEntityType: node

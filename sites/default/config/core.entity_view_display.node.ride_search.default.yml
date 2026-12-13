@@ -12,7 +12,7 @@ dependencies:
     - node.type.ride_search
   module:
     - entity_reference_revisions
-    - image
+    - svg_image
     - text
     - user
 id: node.ride_search.default

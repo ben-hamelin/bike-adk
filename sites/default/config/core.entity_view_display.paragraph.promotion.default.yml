@@ -10,8 +10,8 @@ dependencies:
     - image.style.1440x1000
     - paragraphs.paragraphs_type.promotion
   module:
-    - image
     - link
+    - svg_image
 id: paragraph.promotion.default
 targetEntityType: paragraph
 bundle: promotion

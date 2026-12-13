@@ -1,0 +1,28 @@
+<?php
+if (getenv('DDEV_PROJECT') !== 'bike-adk-test') {
+  throw new \RuntimeException('Refusing to change a non-test database.');
+}
+// These changes belong only to the disposable database, after config import.
+$factory = \Drupal::configFactory();
+foreach ($factory->listAll('captcha.captcha_point.') as $name) {
+  $factory->getEditable($name)->set('status', FALSE)->save();
+}
+foreach (\Drupal::entityTypeManager()->getStorage('webform')->loadMultiple() as $webform) {
+  foreach ($webform->getHandlers() as $handler) {
+    if ($handler->getPluginId() === 'email') {
+      $configuration = $handler->getConfiguration();
+      $configuration['settings']['to_mail'] = 'contact@example.test';
+      $configuration['settings']['cc_mail'] = '';
+      $configuration['settings']['bcc_mail'] = '';
+      $handler->setConfiguration($configuration);
+    }
+    else {
+      $handler->disable();
+    }
+  }
+  $webform->save();
+}
+\Drupal::state()->set('system.test_mail_collector', []);
+// Start the error check at the end of setup, not at the historical log contents.
+\Drupal::database()->truncate('watchdog')->execute();
+echo "Test-only CAPTCHA, handlers, and local mail capture configured.\n";
