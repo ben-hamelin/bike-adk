@@ -13,3 +13,5 @@ Production's database dump identifies MySQL 5.7. The installed mysql57 contribut
 Public config and theme integration secrets have been cleared. FSLightbox Pro is supplied privately under its license.
 
 After the Drupal 11 restart, the homepage, event page, road and gravel ride searches, contact form, and login page returned HTTP 200 with rendered forms. Composer validation passed, config sync matched active config, and no database updates remained. External integration submissions and full editorial acceptance testing remain pending.
+
+Visitor acceptance and screenshot checks are now maintained in the Playwright suite described in TESTING.md. The fixture uses normalized image crops and synthetic contact submissions with captured mail. Editorial workflows, exact production crop placement, and external registration/payment services require manual acceptance before deployment.
