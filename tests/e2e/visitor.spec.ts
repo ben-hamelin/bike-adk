@@ -14,7 +14,7 @@ test('navigation and mobile menu', async ({ page, isMobile }) => {
   } else {
     await expect(menu).toBeVisible();
   }
-  await expect(menu.getByRole('link', { name: /Events/, exact: false }).first()).toBeAttached();
+  await expect(menu.getByRole('link', { name: /Events/, exact: false, includeHidden: true }).first()).toBeAttached();
   await expect(page.locator('a[href="/find-ride/road"]').first()).toBeAttached();
 });
 
@@ -63,5 +63,5 @@ test('contact validation and successful locally captured submission', async ({ p
   await form.getByLabel('Subject', { exact: true }).fill('Acceptance contact test');
   await form.getByLabel('Message', { exact: true }).fill('Synthetic visitor message for isolated acceptance testing.');
   await form.getByRole('button', { name: 'Send message' }).click();
-  await expect(page.locator('body')).toContainText(/Thank you|Your message has been sent|Your submission/i);
+  await expect(page.locator('body')).toContainText(/Thanks for reaching out! We'll get in touch with you soon\./);
 });

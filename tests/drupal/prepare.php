@@ -4,6 +4,9 @@ if (getenv('DDEV_PROJECT') !== 'bike-adk-test') {
 }
 // These changes belong only to the disposable database, after config import.
 $factory = \Drupal::configFactory();
+// Fixture photos are downsized; production pixel-coordinate crops cannot be reused.
+$cropStorage = \Drupal::entityTypeManager()->getStorage('crop');
+$cropStorage->delete($cropStorage->loadMultiple());
 foreach ($factory->listAll('captcha.captcha_point.') as $name) {
   $factory->getEditable($name)->set('status', FALSE)->save();
 }

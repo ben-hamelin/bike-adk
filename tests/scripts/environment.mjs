@@ -28,6 +28,10 @@ function getFixture() {
       `git@github.com:${pin.repository}.git`, fixture]);
   }
   const manifestFile = join(fixture, 'manifest.json');
+  if (existsSync(join(fixture, '.git')) && hash(manifestFile) !== pin.manifestSha256) {
+    run('git', ['fetch', '--depth=1', 'origin', 'tag', pin.release], fixture);
+    run('git', ['checkout', '--detach', pin.release], fixture);
+  }
   if (hash(manifestFile) !== pin.manifestSha256) throw new Error('Fixture manifest checksum mismatch.');
   const manifest = JSON.parse(readFileSync(manifestFile));
   for (const [file, checksum] of Object.entries(manifest.files)) {
@@ -81,6 +85,7 @@ function prepare() {
   ddev(['import-db', '--file=' + join(fixture, database)]);
   run('tar', ['-xzf', join(fixture, 'media.tar.gz'), '-C', workspace]);
   ddev(['drush', 'updatedb', '-y']);
+  ddev(['drush', 'php:script', 'tests/drupal/audit.php']);
   ddev(['drush', 'config:import', '-y']);
   // Verify source configuration before applying deliberate test-only overrides.
   ddev(['drush', 'php:script', 'tests/drupal/verify-config.php']);

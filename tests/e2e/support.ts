@@ -15,7 +15,7 @@ export const test = base.extend<{ runtimeChecks: void }>({
     });
     // Analytics and marketing widgets have no bearing on local visitor behavior.
     await page.route(/google-analytics\.com|googletagmanager\.com|facebook\.net|graph\.instagram\.com/, route => route.fulfill({ status: 204, body: '' }));
-    await page.route(/ridewithgps\.com\/embeds/, route => route.fulfill({ status: 200, contentType: 'text/html', body: '<p>Route map preview</p>' }));
+    await page.route(/ridewithgps\.com\/embeds|trailforks\.com\/widgets\/region_map/, route => route.fulfill({ status: 200, contentType: 'text/html', body: '<p>Route map preview</p>' }));
     await use();
     expect(errors, 'Unexpected JS errors or missing first-party assets').toEqual([]);
   }, { auto: true }],
