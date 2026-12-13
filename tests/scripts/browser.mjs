@@ -13,7 +13,7 @@ const args = ['run', '--rm', '--init', '--ipc=host', '--ulimit=core=0', `--platf
   '-e', `CI=${process.env.CI || ''}`, '-e', 'PLAYWRIGHT_HTML_OPEN=never'];
 if (mode === 'ui') args.push('-p', '127.0.0.1:9323:9323');
 args.push(`mcr.microsoft.com/playwright:v${version}-noble`, 'npx', 'playwright', 'test');
-if (mode === 'acceptance') args.push('--project=chromium', '--project=mobile', '--project=firefox', '--project=webkit', '--project=visual-desktop', '--project=visual-mobile');
+if (mode === 'acceptance') args.push('--project=smoke', '--project=chromium', '--project=mobile', '--project=firefox', '--project=webkit', '--project=visual-desktop', '--project=visual-mobile');
 else if (mode.startsWith('visual')) args.push('--project=visual-desktop', '--project=visual-mobile');
 else if (mode === 'ui') args.push('--ui', '--ui-host=0.0.0.0', '--ui-port=9323');
 else throw new Error(`Unknown mode: ${mode}`);
