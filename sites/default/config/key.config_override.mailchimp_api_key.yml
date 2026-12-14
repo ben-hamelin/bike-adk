@@ -1,0 +1,14 @@
+uuid: 2ddac7b2-4af1-417e-8fb2-f07025fbcad8
+langcode: en
+status: true
+dependencies:
+  config:
+    - key.key.mailchimp_api_key
+    - mailchimp.settings
+id: mailchimp_api_key
+label: 'Mailchimp API key'
+config_type: system.simple
+config_prefix: ''
+config_name: mailchimp.settings
+config_item: api_key
+key_id: mailchimp_api_key

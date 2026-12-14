@@ -33,6 +33,7 @@
     "drupal/jquery_ui_datepicker": "^2",
     "drupal/jquery_ui_slider": "^2.0",
     "drupal/jquery_ui_touch_punch": "^1.1",
+    "drupal/key": "^1",
     "drupal/mailchimp": "^3",
     "drupal/media_bulk_upload": "^3.0",
     "drupal/metatag": "^2.1.0",
