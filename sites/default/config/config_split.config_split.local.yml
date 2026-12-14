@@ -1,0 +1,17 @@
+uuid: 997aef22-7fca-46ea-adab-3eb17bcea141
+langcode: en
+status: false
+dependencies: {  }
+id: local
+label: 'Local development'
+description: 'Local development modules for Bike Adirondacks.'
+weight: 0
+stackable: false
+no_patching: false
+storage: collection
+folder: ''
+module:
+  stage_file_proxy: 0
+theme: {  }
+complete_list: {  }
+partial_list: {  }
