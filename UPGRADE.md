@@ -1,5 +1,9 @@
 # Drupal 11 local upgrade
 
+## Drupal 11.5.1 security update — December 20, 2026
+
+Updated Drupal core from 11.5.0 to 11.5.1 with its required dependency updates. Also updated `composer/installers` to 2.4.0 and `symfony/cache` to 7.4.27 to clear three Composer security advisories. Composer validation and audit pass. The local site bootstraps on Drupal 11.5.1, has no pending database updates, and matches exported configuration. Node 24 source checks and eight local smoke checks pass. The isolated current-fixture suite and Drupal 10 database upgrade rehearsal each pass all 52 browser and visual checks. Production deployment outcome is recorded after release.
+
 Verified locally on December 10, 2026 with Drupal 10.6.23, PHP 8.3, MariaDB 10.11, and Drush 12.5.3. Database import, Drupal bootstrap, cache rebuild, configuration synchronization, and homepage/event HTTP responses pass.
 
 Updated Better Exposed Filters to 7.2.0, Image Widget Crop to 3.0.0, Inline Entity Form to 3.1.0, and Mailchimp to 3.1.6. Retained enabled jQuery UI Datepicker and Touch Punch as explicit Composer requirements. Exported the resulting Views configuration updates.
@@ -8,7 +12,7 @@ Removed the obsolete Modernizr override and deprecated Twig spaceless filter fro
 
 The full contributed-extension scan reports manual review findings, including contributed PHPStan compatibility findings and deprecated Webform jQuery UI libraries. Resolve these during upgrade testing. Composer resolution establishes dependency compatibility and was followed by a successful local database upgrade. Full editorial and external-integration acceptance testing remains before production deployment.
 
-Production's database dump identifies MySQL 5.7. The installed mysql57 contributed driver must be retained and tested if production stays on that platform, or production database hosting must be upgraded with owner permission. Production web PHP compatibility remains unverified. Uploaded media was outside the requested refresh and local media may differ from production.
+The December 2026 upgrade notes identified MySQL 5.7 in an earlier production dump. Production was subsequently upgraded to Drupal 11.5.0. On December 20, 2026, read-only production inspection confirmed Drupal 11.5.0, PHP 8.3.38 CLI, successful bootstrap, no pending database updates, and no configuration differences. Recheck the live database and web PHP compatibility before any future major upgrade. Uploaded media may differ from the local site.
 
 Public config and theme integration secrets have been cleared. FSLightbox Pro is supplied privately under its license.
 
