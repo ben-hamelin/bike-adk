@@ -2,7 +2,9 @@
 
 ## Drupal 11.5.1 security update — December 20, 2026
 
-Updated Drupal core from 11.5.0 to 11.5.1 with its required dependency updates. Also updated `composer/installers` to 2.4.0 and `symfony/cache` to 7.4.27 to clear three Composer security advisories. Composer validation and audit pass. The local site bootstraps on Drupal 11.5.1, has no pending database updates, and matches exported configuration. Node 24 source checks and eight local smoke checks pass. The isolated current-fixture suite and Drupal 10 database upgrade rehearsal each pass all 52 browser and visual checks. Production deployment outcome is recorded after release.
+Updated Drupal core from 11.5.0 to 11.5.1 with its required dependency updates. Also updated `composer/installers` to 2.4.0 and `symfony/cache` to 7.4.27 to clear three Composer security advisories. Composer validation and audit pass. The local site bootstraps on Drupal 11.5.1, has no pending database updates, and matches exported configuration. Node 24 source checks and eight local smoke checks pass. The isolated current-fixture suite and Drupal 10 database upgrade rehearsal each pass all 52 browser and visual checks.
+
+PR #4 passed the Release test gate and manual Upgrade rehearsal gate, then merged as `16e2aa12a9b2660e9f6b1f9f29208e64f5e2375c`. Production code and database backups were verified outside the webroot before deployment. Only the two reviewed Composer files were transferred; the production Composer install and Drush database/cache commands completed. Production reports Drupal 11.5.1 with no pending database updates, no config differences, and no Composer advisories. The homepage, event, road and gravel searches, contact page, and login each returned HTTP 200. Recent Drupal log entries showed only unrelated missing-page warnings.
 
 Verified locally on December 10, 2026 with Drupal 10.6.23, PHP 8.3, MariaDB 10.11, and Drush 12.5.3. Database import, Drupal bootstrap, cache rebuild, configuration synchronization, and homepage/event HTTP responses pass.
 
