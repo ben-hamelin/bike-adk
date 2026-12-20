@@ -13,7 +13,7 @@ Drupal Composer legacy layout with the repository root as the webroot. Custom co
 
 ## Production and publishing
 
-Production operations require explicit permission before any write, including config exports, cache rebuilds, database updates, or deployments. Read-only SSH inspection and downloads are permitted. Local private connection details and backups live in `../bike-adk-private/OPERATIONS.md`.
+Production operations require explicit permission before any write, including config exports, cache rebuilds, database updates, or deployments. Read-only SSH inspection and downloads are permitted. Follow the repeatable release procedure in `SITE-UPDATES.md`. Keep connection details and backups outside this public repository.
 
 The primary remote `origin` points to `git@github.com:ben-hamelin/bike-adk.git`. Review every publication for secrets and private data. Keep database dumps, private settings, credentials, and uploaded content outside Git. Preserve existing local work before refreshing production files.
 
